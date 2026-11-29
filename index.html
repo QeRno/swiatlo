@@ -6,7 +6,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Światło">
-<meta name="theme-color" content="#07090f">
+<meta name="theme-color" content="#0a0c13">
 <title>Światło · modlitwa</title>
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -20,9 +20,7 @@
    PICTURE: full-bleed sacred paintings (public domain, museum open access) fading into night
    COLOUR and TYPE: Marian blue + gold on cool white / deep night; Cormorant Garamond titles, Manrope text
    LAYOUT: painting hero → today's rosary → word of the day → week; player = painting above, prayer below */
-:root{--bg:#f2f4f9;--card:#fff;--ink:#121c36;--mute:#5d6984;--line:#e1e5ee;--blue:#1f4597;--blue2:#e8eefb;--gold:#b98622;--gold2:#e9c46a;--btn:#1f4597;--sh:0 1px 2px rgba(18,28,54,.06),0 8px 28px rgba(18,28,54,.07)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#07090f;--card:#11172a;--ink:#eef1f8;--mute:#9aa6c2;--line:#212c49;--blue:#93b4ff;--blue2:#17223f;--gold:#e2b759;--btn:#2c5ad0;--sh:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.3)}}
-:root[data-theme=dark]{--bg:#07090f;--card:#11172a;--ink:#eef1f8;--mute:#9aa6c2;--line:#212c49;--blue:#93b4ff;--blue2:#17223f;--gold:#e2b759;--btn:#2c5ad0;--sh:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.3)}
+:root{color-scheme:dark;--bg:#0a0c13;--card:#131826;--card2:#181e2f;--bd:rgba(233,196,106,.13);--ink:#f2eee5;--mute:#a4abbd;--line:#252d44;--blue:#f0d79a;--blue2:rgba(240,215,154,.1);--gold:#e2b759;--gold2:#e9c46a;--btn:linear-gradient(135deg,#f1d389,#c99a3c);--sh:0 1px 0 rgba(255,255,255,.04) inset,0 14px 34px rgba(0,0,0,.35)}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
@@ -47,17 +45,35 @@ a{color:var(--blue)}
 .cred{font-size:12px;opacity:.78;text-align:right;line-height:1.35;max-width:58%}
 .cred b{font-weight:600;display:block}
 .wrap{padding:0 16px}
-.card{background:var(--card);border-radius:22px;box-shadow:var(--sh);padding:20px;margin-top:16px}
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--bd);border-radius:24px;box-shadow:var(--sh);padding:20px;margin-top:16px;animation:rise .6s ease both}
+.card:nth-of-type(2){animation-delay:.06s}.card:nth-of-type(3){animation-delay:.12s}.card:nth-of-type(4){animation-delay:.18s}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
 .k{font-size:13px;font-weight:600;color:var(--gold);margin:0 0 6px}
 .card h2{font-size:30px}
 .mute{color:var(--mute)}
 .small{font-size:13.5px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:99px;background:var(--btn);color:#fff;font-weight:700;font-size:15.5px;text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:99px;background:var(--btn);color:#1d1606;font-weight:700;font-size:15.5px;text-decoration:none}
 .btn.ghost{background:var(--blue2);color:var(--blue)}
 .btn svg{width:18px;height:18px}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.lday{margin:6px 0 0;font-family:"Cormorant Garamond",serif;font-size:21px;font-style:italic;opacity:.95}
+.lit h2{font-size:32px}
+.saint{margin:6px 0 0;color:var(--mute);font-size:14.5px}
+.saint b{color:var(--ink);font-weight:600}
+.quote{margin:16px 0 14px;padding:14px 16px;border-left:3px solid var(--gold);background:rgba(233,196,106,.06);border-radius:0 14px 14px 0;font-family:"Cormorant Garamond",serif;font-size:22px;line-height:1.35}
+.quote small{display:block;font-family:Manrope,sans-serif;font-size:12.5px;color:var(--gold);margin-top:6px}
+.reads{list-style:none;margin:0 0 12px;padding:0;display:grid}
+.reads li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.reads li:last-child{border:0}.reads li span{color:var(--mute)}.reads li b{font-weight:600;text-align:right;white-space:nowrap}
+.colr{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px;vertical-align:1px}
+.rc{padding:0;overflow:hidden}
+.rc .ban{position:relative;height:190px;background:#1a1410}
+.rc .ban::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(10,12,19,.92))}
+.rc .ban .t{position:absolute;z-index:2;left:20px;right:20px;bottom:14px}
+.rc .ban h2{font-size:32px;color:#fff}
+.rc .bd{padding:14px 20px 20px}
 .today{display:grid;grid-template-columns:minmax(0,1fr) 116px;gap:16px;align-items:center}
-.mini{position:relative;height:140px;border-radius:16px;overflow:hidden;background:#1a1410;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.mini{display:none;position:relative;height:140px;border-radius:16px;overflow:hidden;background:#1a1410;box-shadow:0 6px 18px rgba(0,0,0,.18)}
 .mlist{list-style:none;padding:0;margin:12px 0 16px;display:grid;gap:4px;font-size:14.5px}
 .mlist li{display:flex;gap:10px;align-items:baseline}
 .mlist b{color:var(--gold);font-family:"Cormorant Garamond",serif;font-size:18px;width:14px;flex:none}
@@ -88,7 +104,7 @@ a{color:var(--blue)}
 .top{padding:calc(env(safe-area-inset-top) + 26px) 20px 4px}
 .top h1{font-size:44px}.top p{margin:6px 0 0;color:var(--mute)}
 .sets{display:grid;gap:14px;padding:0 16px;margin-top:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
-.set{background:var(--card);border-radius:22px;overflow:hidden;box-shadow:var(--sh);display:flex;flex-direction:column}
+.set{background:var(--card);border:1px solid var(--bd);border-radius:22px;overflow:hidden;box-shadow:var(--sh);display:flex;flex-direction:column}
 .set .art{position:relative;height:200px;background:#1a1410}
 .set .art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.62))}
 .set .art h3{position:absolute;z-index:2;left:18px;bottom:12px;color:#fff;font-size:32px}
@@ -97,7 +113,7 @@ a{color:var(--blue)}
 .set .b .mlist{margin:4px 0 14px;flex:1}
 .plist{padding:0 16px}
 .pg{margin:22px 4px 8px;font-size:13px;font-weight:700;color:var(--gold)}
-.pitem{display:flex;align-items:center;gap:14px;width:100%;background:var(--card);border-radius:18px;padding:12px 16px 12px 12px;margin-bottom:8px;box-shadow:var(--sh);text-align:left;min-height:68px}
+.pitem{border:1px solid var(--bd);display:flex;align-items:center;gap:14px;width:100%;background:var(--card);border-radius:18px;padding:12px 16px 12px 12px;margin-bottom:8px;box-shadow:var(--sh);text-align:left;min-height:68px}
 .pitem .ic{width:46px;height:46px;border-radius:12px;overflow:hidden;flex:none;background:#1a1410}
 .pitem .ic img{width:100%;height:100%;object-fit:cover}
 .pitem b{display:block;font-size:16px}.pitem small{color:var(--mute);font-size:13px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -107,7 +123,7 @@ a{color:var(--blue)}
 .set-row label{font-weight:600}
 .seg{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .seg button{min-height:42px;padding:0 14px;border-radius:99px;border:1.5px solid var(--line);font-weight:600;font-size:14px}
-.seg button.on{background:var(--btn);border-color:var(--btn);color:#fff}
+.seg button.on{background:var(--btn);border-color:transparent;color:#1d1606}
 select.inp{width:100%;appearance:none;-webkit-appearance:none}
 input[type=range]{width:100%;accent-color:var(--gold)}
 input[type=time].inp{flex:none;width:130px}
@@ -159,8 +175,20 @@ nav a.on{color:var(--blue)}
 .pref{font-size:13.5px;opacity:.65;margin:-4px 0 10px}
 .pmed{font-family:"Cormorant Garamond",serif;font-size:clamp(21px,5.4vw,24px);font-weight:500;line-height:1.45;margin:0 auto 12px;max-width:30em}
 .pfruit{display:inline-block;font-size:14px;padding:7px 14px;border-radius:99px;background:rgba(233,196,106,.14);color:var(--gold2)}
-.prog{height:3px;background:rgba(255,255,255,.14);border-radius:3px;overflow:hidden;margin:6px 0 12px;flex:none}
-.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,#e9c46a,#fff3cf);transition:width .4s}
+.seek{flex:none;margin:4px 0 8px}
+#pSeek{-webkit-appearance:none;appearance:none;width:100%;height:28px;background:transparent;margin:0;--p:0%}
+#pSeek::-webkit-slider-runnable-track{height:4px;border-radius:4px;background:linear-gradient(90deg,#e9c46a var(--p),rgba(255,255,255,.18) var(--p))}
+#pSeek::-moz-range-track{height:4px;border-radius:4px;background:linear-gradient(90deg,#e9c46a var(--p),rgba(255,255,255,.18) var(--p))}
+#pSeek::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;border-radius:50%;background:#fffaf0;margin-top:-7px;box-shadow:0 0 0 5px rgba(233,196,106,.25)}
+#pSeek::-moz-range-thumb{width:18px;height:18px;border:0;border-radius:50%;background:#fffaf0}
+.tm{display:flex;justify-content:space-between;gap:10px;font-size:12px;opacity:.7;font-variant-numeric:tabular-nums;margin-top:-2px}
+.tm #pTip{flex:1;text-align:center;color:var(--gold2);opacity:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.voices{display:grid;gap:8px;margin-top:8px}
+.vc{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:1.5px solid var(--line);border-radius:16px;padding:10px 12px;min-height:56px}
+.vc.on{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 10%,transparent)}
+.vc b{display:block;font-size:15.5px}.vc small{color:var(--mute);font-size:13px}
+.vc i{width:20px;height:20px;border-radius:50%;border:2px solid var(--line);flex:none}.vc.on i{border:6px solid var(--gold)}
+.vc div{flex:1}
 .ctr{display:flex;align-items:center;justify-content:center;gap:26px;flex:none}
 .play{width:76px;height:76px;border-radius:50%;background:#f4f1e9;color:#0b1226;display:grid;place-items:center;box-shadow:0 0 0 8px rgba(255,255,255,.07),0 12px 30px rgba(0,0,0,.4)}
 .play svg{width:30px;height:30px}
@@ -194,16 +222,24 @@ nav a.on{color:var(--blue)}
 <body>
 
 <section class="view" id="dzis">
-  <div class="hero" id="hero"><div class="in"><p class="hi" id="hi">Dzień dobry</p><h1 id="hdate">Niedziela</h1><div class="row2"><span class="chip" id="hseason"><i></i>Okres zwykły</span><span class="cred" id="hcred"></span></div></div></div>
+  <div class="hero" id="hero"><div class="in"><p class="hi" id="hi">Dzień dobry</p><h1 id="hdate">Niedziela</h1><p class="lday" id="hlday"></p><div class="row2"><span class="chip" id="hseason"><i></i>Okres zwykły</span><span class="cred" id="hcred"></span></div></div></div>
   <div class="wrap">
     <div class="banner" id="banner"><p><b>Czas na różaniec</b>Dziś jeszcze go nie odmówiłeś. Wystarczy kilkanaście minut.</p><button class="btn" data-go="today">Zacznij</button></div>
-    <div class="card">
-      <div class="today">
-        <div><p class="k" id="tdK">Dzisiejszy różaniec</p><h2 id="tdName">Tajemnice</h2></div>
-        <div class="mini" id="tdArt"></div>
-      </div>
+    <div class="card lit" id="lit" hidden>
+      <p class="k"><span class="colr" id="litCol"></span>Liturgia dnia</p>
+      <h2 id="litDay"></h2>
+      <p class="saint" id="litSaint"></p>
+      <div class="quote" id="litQuote"></div>
+      <ul class="reads" id="litReads"></ul>
+      <p class="small mute" id="litMeta" style="margin:0 0 14px"></p>
+      <div class="row"><a class="btn" href="https://liturgia.wiara.pl/" target="_blank" rel="noopener">Czytaj czytania</a><a class="btn ghost" id="litSaintLink" target="_blank" rel="noopener">O świętym</a></div>
+    </div>
+    <div class="card rc">
+      <div class="ban" id="tdArt"><div class="t"><p class="k" id="tdK">Dzisiejszy różaniec</p><h2 id="tdName">Tajemnice</h2></div></div>
+      <div class="bd">
       <ol class="mlist" id="tdList"></ol>
       <div class="row"><button class="btn" data-go="today" id="tdBtn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg><span>Rozpocznij z lektorem</span></button><button class="btn ghost" id="tdRestart" hidden>Od początku</button></div>
+      </div>
     </div>
     <div class="card">
       <p class="k">Słowo na dziś</p>
@@ -254,18 +290,20 @@ nav a.on{color:var(--blue)}
     </div>
     <div class="card">
       <p class="k">Lektor</p>
-      <p class="small mute" id="audInfo" style="margin:0 0 12px"></p>
+      <p class="small mute" id="audInfo" style="margin:0 0 4px"></p>
+      <label>Głos lektora</label><div class="voices" id="sVoices"></div>
+      <div style="height:14px"></div>
       <div><label for="sRate">Tempo: <b id="rateV">1.00×</b></label><input type="range" id="sRate" min="0.75" max="1.25" step="0.05"></div>
       <div style="margin-top:14px"><label>Sposób modlitwy</label>
         <div class="seg" id="sMode"><button data-m="full">Lektor czyta całość</button><button data-m="resp">Lektor prowadzi, ja odpowiadam</button><button data-m="silent">Bez głosu</button></div>
       </div>
-      <div class="set-row" style="margin-top:10px"><label>Cicha muzyka w tle</label><button class="tog" id="sMusic" role="switch" aria-label="Muzyka w tle"></button></div>
+      <div class="set-row" style="margin-top:10px"><label>Cichy śpiew mnichów w tle</label><button class="tog" id="sMusic" role="switch" aria-label="Muzyka w tle"></button></div>
       <div class="set-row"><label>Obrazy w modlitwie</label><button class="tog" id="sArt" role="switch" aria-label="Obrazy w modlitwie"></button></div>
       <details style="margin-top:8px"><summary class="small mute">Głos zapasowy (dla tekstów bez nagrania)</summary>
         <select class="inp" id="sVoice" style="margin-top:8px"></select>
         <p class="small mute" style="margin:8px 0 0">Używany tylko do Twoich intencji i tekstów, które nie mają nagrania.</p>
       </details>
-      <button class="btn ghost" id="sTest" style="margin-top:12px"><span>Posłuchaj próbki</span></button>
+      
     </div>
     <div class="card">
       <p class="k">Przypomnienie o różańcu</p>
@@ -299,7 +337,7 @@ nav a.on{color:var(--blue)}
     <div class="gap" id="pGap"><div id="pBeads"></div><div class="gcred" id="pCred"></div></div>
     <div class="dec" id="pDec"></div>
     <div id="pText"></div>
-    <div class="prog"><i id="pProg"></i></div>
+    <div class="seek"><input type="range" id="pSeek" min="0" max="1000" value="0" step="1" aria-label="Przewiń nagranie"><div class="tm"><span id="pCur">0:00</span><span id="pTip"></span><span id="pTot">0:00</span></div></div>
     <div class="ctr">
       <button class="ib" id="pPrev" aria-label="Poprzednia modlitwa"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2v14H6zM20 5v14L9.5 12z"/></svg></button>
       <button class="play" id="pPlay" aria-label="Odtwarzaj"></button>
@@ -308,7 +346,8 @@ nav a.on{color:var(--blue)}
     <div class="pills">
       <button class="pill" id="pMode"></button>
       <button class="pill" id="pRate"></button>
-      <button class="pill" id="pMusic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>Muzyka</button>
+      <button class="pill" id="pMusic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>Śpiew</button>
+      <button class="pill" id="pVoice"></button>
       <button class="pill" id="pArtT"></button>
     </div>
   </div>
@@ -317,13 +356,13 @@ nav a.on{color:var(--blue)}
 
 <div id="sheet"><div class="s" role="dialog" aria-label="Modlitwa"><div class="sh" id="shImg"></div><div class="sb"><h2 id="shT"></h2><div class="txt" id="shX"></div><div class="row" style="margin-top:20px"><button class="btn" id="shPlay"><span>Odsłuchaj</span></button><button class="btn ghost" id="shClose">Zamknij</button></div></div></div></div>
 <div class="toast" id="toast"></div>
-<script>window.AUDIO_CLIPS=["chwala_a", "chwala_b", "dlajego_a", "dlajego_b", "fatima_a", "fatima_b", "lib_aniele", "lib_aniol", "lib_chwala", "lib_fatima", "lib_michal", "lib_obrona", "lib_odpocz", "lib_ojcze", "lib_ufam", "lib_wierze", "lib_witaj", "lib_zal", "lib_zdrowas", "lib_znak", "m_bolesne_0", "m_bolesne_1", "m_bolesne_2", "m_bolesne_3", "m_bolesne_4", "m_chwalebne_0", "m_chwalebne_1", "m_chwalebne_2", "m_chwalebne_3", "m_chwalebne_4", "m_radosne_0", "m_radosne_1", "m_radosne_2", "m_radosne_3", "m_radosne_4", "m_swiatla_0", "m_swiatla_1", "m_swiatla_2", "m_swiatla_3", "m_swiatla_4", "note0", "note1", "note2", "ojcze_a", "ojcze_b", "przedw_a", "przedw_b", "swiety_a", "swiety_b", "ufam_a", "ufam_b", "v0", "v1", "v10", "v11", "v12", "v13", "v14", "v15", "v16", "v17", "v18", "v19", "v2", "v20", "v21", "v22", "v23", "v24", "v25", "v26", "v27", "v28", "v29", "v3", "v30", "v31", "v32", "v4", "v5", "v6", "v7", "v8", "v9", "wierze_a", "wierze_b", "witaj_a", "witaj_b", "zdrowas_a", "zdrowas_b", "znak_a", "znak_b"];</script>
+<script>window.AUDIO_DUR={"piotr":{"chwala_a":3.71,"chwala_b":5.64,"dlajego_a":2.04,"dlajego_b":3.16,"fatima_a":5.64,"fatima_b":7.47,"lib_aniele":14.99,"lib_aniol":91.25,"lib_chwala":9.25,"lib_fatima":12.28,"lib_michal":22.91,"lib_obrona":28.19,"lib_odpocz":9.64,"lib_ojcze":22.99,"lib_ufam":2.04,"lib_wierze":39.97,"lib_witaj":35.87,"lib_zal":9.25,"lib_zdrowas":16.2,"lib_znak":4.21,"m_bolesne_0":17.79,"m_bolesne_1":14.52,"m_bolesne_2":16.2,"m_bolesne_3":17.16,"m_bolesne_4":17.95,"m_chwalebne_0":15.49,"m_chwalebne_1":15.88,"m_chwalebne_2":15.57,"m_chwalebne_3":17.24,"m_chwalebne_4":18.44,"m_radosne_0":19.96,"m_radosne_1":16.93,"m_radosne_2":16.93,"m_radosne_3":20.43,"m_radosne_4":17.63,"m_swiatla_0":17.71,"m_swiatla_1":18.13,"m_swiatla_2":18.29,"m_swiatla_3":18.83,"m_swiatla_4":16.27,"note0":1.57,"note1":1.8,"note2":1.88,"ojcze_a":10.27,"ojcze_b":12.83,"przedw_a":9.8,"przedw_b":3.55,"swiety_a":4.6,"swiety_b":3.24,"ufam_a":1.96,"ufam_b":4.28,"v0":4.91,"v1":5.96,"v10":5.64,"v11":4.52,"v12":4.21,"v13":5.56,"v14":6.19,"v15":5.07,"v16":2.93,"v17":4.44,"v18":4.36,"v19":3.87,"v2":5.88,"v20":5.96,"v21":4.13,"v22":3.79,"v23":6.69,"v24":5.25,"v25":4.21,"v26":3.79,"v27":5.33,"v28":4.91,"v29":4.44,"v3":5.56,"v30":5.56,"v31":4.44,"v32":4.6,"v4":3.16,"v5":6.11,"v6":4.13,"v7":2.85,"v8":4.44,"v9":3.87,"wierze_a":18.36,"wierze_b":21.55,"witaj_a":33.07,"witaj_b":3.4,"zdrowas_a":9.33,"zdrowas_b":8.05,"znak_a":3.32,"znak_b":0.91},"adam":{"chwala_a":3.63,"chwala_b":5.41,"dlajego_a":2.04,"dlajego_b":3.24,"fatima_a":5.72,"fatima_b":7.55,"lib_aniele":14.92,"lib_aniol":89.39,"lib_chwala":8.99,"lib_fatima":12.28,"lib_michal":21.97,"lib_obrona":28.29,"lib_odpocz":9.25,"lib_ojcze":22.28,"lib_ufam":2.04,"lib_wierze":39.16,"lib_witaj":34.77,"lib_zal":9.09,"lib_zdrowas":16.04,"lib_znak":4.05,"m_bolesne_0":17.01,"m_bolesne_1":14.11,"m_bolesne_2":15.88,"m_bolesne_3":16.77,"m_bolesne_4":17.87,"m_chwalebne_0":15.39,"m_chwalebne_1":15.49,"m_chwalebne_2":15.23,"m_chwalebne_3":16.77,"m_chwalebne_4":17.87,"m_radosne_0":19.64,"m_radosne_1":16.93,"m_radosne_2":15.88,"m_radosne_3":19.64,"m_radosne_4":16.85,"m_swiatla_0":17.08,"m_swiatla_1":17.32,"m_swiatla_2":17.01,"m_swiatla_3":17.79,"m_swiatla_4":15.65,"note0":1.49,"note1":1.88,"note2":1.96,"ojcze_a":10.11,"ojcze_b":13.24,"przedw_a":9.64,"przedw_b":3.47,"swiety_a":4.52,"swiety_b":3.32,"ufam_a":2.04,"ufam_b":4.21,"v0":4.83,"v1":5.8,"v10":5.41,"v11":4.44,"v12":4.21,"v13":5.49,"v14":6.11,"v15":5.25,"v16":2.93,"v17":4.36,"v18":4.52,"v19":3.79,"v2":5.88,"v20":5.96,"v21":3.97,"v22":3.79,"v23":6.53,"v24":4.99,"v25":4.13,"v26":3.87,"v27":5.25,"v28":4.99,"v29":4.52,"v3":5.56,"v30":5.56,"v31":4.36,"v32":4.52,"v4":3.16,"v5":5.88,"v6":4.21,"v7":2.77,"v8":4.28,"v9":3.79,"wierze_a":18.29,"wierze_b":21.47,"witaj_a":31.09,"witaj_b":3.4,"zdrowas_a":8.99,"zdrowas_b":7.81,"znak_a":3.4,"znak_b":0.91},"jan":{"chwala_a":3.97,"chwala_b":5.88,"dlajego_a":2.12,"dlajego_b":3.47,"fatima_a":6.19,"fatima_b":7.97,"lib_aniele":15.96,"lib_aniol":96.91,"lib_chwala":9.64,"lib_fatima":13.32,"lib_michal":24.11,"lib_obrona":31.48,"lib_odpocz":9.8,"lib_ojcze":24.27,"lib_ufam":2.27,"lib_wierze":45.32,"lib_witaj":38.84,"lib_zal":9.95,"lib_zdrowas":17.79,"lib_znak":4.6,"m_bolesne_0":18.52,"m_bolesne_1":15.57,"m_bolesne_2":17.32,"m_bolesne_3":18.52,"m_bolesne_4":18.99,"m_chwalebne_0":16.27,"m_chwalebne_1":17.08,"m_chwalebne_2":16.35,"m_chwalebne_3":18.6,"m_chwalebne_4":20.19,"m_radosne_0":21.39,"m_radosne_1":18.21,"m_radosne_2":17.55,"m_radosne_3":21.63,"m_radosne_4":18.13,"m_swiatla_0":18.99,"m_swiatla_1":19.49,"m_swiatla_2":19.41,"m_swiatla_3":20.77,"m_swiatla_4":17.4,"note0":1.65,"note1":1.96,"note2":2.04,"ojcze_a":11.08,"ojcze_b":14.11,"przedw_a":10.53,"przedw_b":3.55,"swiety_a":4.91,"swiety_b":3.32,"ufam_a":2.27,"ufam_b":4.68,"v0":5.25,"v1":6.43,"v10":6.11,"v11":4.75,"v12":4.6,"v13":6.11,"v14":6.84,"v15":5.41,"v16":3.08,"v17":4.68,"v18":5.07,"v19":4.13,"v2":6.43,"v20":6.69,"v21":4.52,"v22":4.05,"v23":7.0,"v24":5.64,"v25":4.6,"v26":4.21,"v27":5.8,"v28":5.33,"v29":4.6,"v3":6.35,"v30":6.03,"v31":4.75,"v32":4.75,"v4":3.47,"v5":6.61,"v6":4.44,"v7":3.0,"v8":4.75,"v9":4.13,"wierze_a":20.04,"wierze_b":24.03,"witaj_a":34.27,"witaj_b":3.47,"zdrowas_a":9.72,"zdrowas_b":8.36,"znak_a":3.63,"znak_b":0.99},"tomasz":{"chwala_a":3.97,"chwala_b":5.64,"dlajego_a":2.12,"dlajego_b":3.32,"fatima_a":5.96,"fatima_b":7.71,"lib_aniele":15.31,"lib_aniol":93.39,"lib_chwala":9.4,"lib_fatima":13.32,"lib_michal":24.11,"lib_obrona":29.31,"lib_odpocz":10.19,"lib_ojcze":24.35,"lib_ufam":2.12,"lib_wierze":42.68,"lib_witaj":36.05,"lib_zal":9.72,"lib_zdrowas":17.71,"lib_znak":4.28,"m_bolesne_0":18.21,"m_bolesne_1":14.99,"m_bolesne_2":17.16,"m_bolesne_3":18.21,"m_bolesne_4":18.83,"m_chwalebne_0":16.2,"m_chwalebne_1":16.2,"m_chwalebne_2":16.12,"m_chwalebne_3":17.87,"m_chwalebne_4":19.72,"m_radosne_0":21.89,"m_radosne_1":18.36,"m_radosne_2":18.13,"m_radosne_3":21.24,"m_radosne_4":18.29,"m_swiatla_0":18.76,"m_swiatla_1":18.52,"m_swiatla_2":18.05,"m_swiatla_3":19.07,"m_swiatla_4":16.93,"note0":1.72,"note1":1.96,"note2":1.96,"ojcze_a":10.92,"ojcze_b":13.79,"przedw_a":10.03,"przedw_b":3.63,"swiety_a":4.68,"swiety_b":3.32,"ufam_a":2.12,"ufam_b":4.68,"v0":5.25,"v1":6.19,"v10":5.72,"v11":4.68,"v12":4.52,"v13":6.03,"v14":6.43,"v15":5.25,"v16":3.08,"v17":4.44,"v18":4.6,"v19":3.87,"v2":6.11,"v20":6.19,"v21":4.36,"v22":3.87,"v23":7.0,"v24":5.25,"v25":4.28,"v26":3.97,"v27":5.56,"v28":5.07,"v29":4.44,"v3":5.96,"v30":5.72,"v31":4.28,"v32":4.83,"v4":3.4,"v5":6.27,"v6":4.28,"v7":3.0,"v8":4.44,"v9":4.21,"wierze_a":19.33,"wierze_b":23.07,"witaj_a":33.23,"witaj_b":3.47,"zdrowas_a":9.48,"zdrowas_b":8.28,"znak_a":3.47,"znak_b":0.99},"tomasz_z":{"chwala_a":3.97,"chwala_b":5.88,"dlajego_a":2.12,"dlajego_b":3.55,"fatima_a":5.72,"fatima_b":7.81,"lib_aniele":15.8,"lib_aniol":96.21,"lib_chwala":9.33,"lib_fatima":13.01,"lib_michal":23.95,"lib_obrona":29.31,"lib_odpocz":9.95,"lib_ojcze":23.95,"lib_ufam":2.04,"lib_wierze":43.73,"lib_witaj":38.19,"lib_zal":9.56,"lib_zdrowas":17.16,"lib_znak":4.44,"m_bolesne_0":19.33,"m_bolesne_1":15.49,"m_bolesne_2":17.16,"m_bolesne_3":18.44,"m_bolesne_4":19.07,"m_chwalebne_0":16.04,"m_chwalebne_1":16.85,"m_chwalebne_2":16.51,"m_chwalebne_3":18.21,"m_chwalebne_4":19.57,"m_radosne_0":22.67,"m_radosne_1":18.76,"m_radosne_2":17.55,"m_radosne_3":21.55,"m_radosne_4":18.44,"m_swiatla_0":19.33,"m_swiatla_1":19.07,"m_swiatla_2":18.91,"m_swiatla_3":19.33,"m_swiatla_4":17.4,"note0":1.65,"note1":1.96,"note2":1.96,"ojcze_a":10.68,"ojcze_b":13.95,"przedw_a":10.53,"przedw_b":3.71,"swiety_a":4.6,"swiety_b":3.47,"ufam_a":2.19,"ufam_b":4.68,"v0":5.25,"v1":6.27,"v10":5.96,"v11":4.83,"v12":4.44,"v13":6.11,"v14":6.53,"v15":5.41,"v16":2.93,"v17":4.6,"v18":4.6,"v19":4.05,"v2":6.27,"v20":6.43,"v21":4.21,"v22":4.05,"v23":7.08,"v24":5.41,"v25":4.36,"v26":3.79,"v27":5.72,"v28":4.99,"v29":4.44,"v3":6.03,"v30":5.8,"v31":4.52,"v32":4.83,"v4":3.24,"v5":6.19,"v6":4.44,"v7":2.93,"v8":4.52,"v9":4.05,"wierze_a":19.57,"wierze_b":22.75,"witaj_a":33.72,"witaj_b":3.47,"zdrowas_a":9.56,"zdrowas_b":8.2,"znak_a":3.63,"znak_b":0.99}};</script>
 <script>
 {
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const LS={get(k,d){try{const v=localStorage.getItem('swiatlo.'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('swiatlo.'+k,JSON.stringify(v))}catch(e){}}};
-const S=Object.assign({voice:'',rate:1,mode:'full',music:false,art:true,name:'',rem:'20:00',intents:[]},LS.get('settings',{}));
+const S=Object.assign({lektor:'piotr',voice:'',rate:1,mode:'full',music:false,art:true,name:'',rem:'20:00',intents:[]},LS.get('settings',{}));
 const save=()=>LS.set('settings',S);
 const pad=n=>String(n).padStart(2,'0');
 const ymd=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
@@ -453,9 +492,9 @@ function renderHome(){
  $('#hcred').innerHTML=`<b>${esc(ART[DAYART][0])}</b>${esc(ART[DAYART][1])}, ${esc(ART[DAYART][2])}`;
  $('#hi').textContent=(h<5?'Dobranoc':h<18?'Dzień dobry':'Dobry wieczór')+(S.name?', '+S.name:'');
  $('#hdate').textContent=`${DAYS[NOW.getDay()]}, ${NOW.getDate()} ${MON[NOW.getMonth()]}`;
- $('#hseason').innerHTML=`<i style="background:${SEAS.col}"></i>${esc(SEAS.name)}`;
+ $('#hseason').innerHTML=`<i style="background:${SEAS.col}"></i>${({advent:'Adwent',christmas:'Okres Bożego Narodzenia',lent:'Wielki Post',easter:'Okres wielkanocny',ordinary:'Okres zwykły',marian:'Okres zwykły'})[SEAS.key]}`;
  const k=BYDAY[NOW.getDay()],M=MYST[k];
- $('#tdName').textContent=M.name;$('#tdArt').innerHTML=img(M.c+'1','paint');
+ $('#tdName').textContent=M.name;$('#tdArt').querySelectorAll('img').forEach(i=>i.remove());$('#tdArt').insertAdjacentHTML('afterbegin',img(M.cover,'paint'));
  $('#tdList').innerHTML=M.list.map((m,i)=>`<li><b>${i+1}</b><span>${esc(m.t)}</span></li>`).join('');
  const pr=LS.get('prog',null),cont=pr&&pr.date===TODAY&&pr.kind===k&&pr.idx>2;
  $('#tdBtn span').textContent=prayedToday()?'Odmów jeszcze raz':cont?'Kontynuuj modlitwę':'Rozpocznij z lektorem';
@@ -471,7 +510,22 @@ function renderHome(){
  $('#banner').classList.toggle('on',!prayedToday()&&(h>rh||(h===rh&&NOW.getMinutes()>=rm)));
  $('#quick').innerHTML=[['koronka','Koronka','Godzina Miłosierdzia, 15:00','k','go'],['aniol','Anioł Pański','W południe','r1','pr'],['obrona','Pod Twoją obronę','Za rodzinę','d1','pr'],['aniele','Aniele Boży','Na dobranoc','d4','pr']].map(([id,t,s,a,ty])=>`<button class="q" data-${ty}="${id}">${img(a)}<b>${t}</b><small>${s}</small></button>`).join('');
  renderIntents();
+ renderLit();
 }
+let LIT=LS.get('lit',null);
+const LITCOL={advent:'#8e5fc9',lent:'#8e5fc9',christmas:'#f4f1e6',easter:'#f4f1e6',ordinary:'#4f9a5e',marian:'#4f9a5e'};
+function renderLit(){
+ $('#hlday').textContent=(LIT&&LIT.date===TODAY&&LIT.day)||SEAS.name;
+ const box=$('#lit');if(!LIT||LIT.date!==TODAY||!LIT.readings||!LIT.readings.length){box.hidden=true;return}
+ box.hidden=false;$('#litCol').style.background=LITCOL[SEAS.key];$('#litDay').textContent=LIT.day;
+ const sa=(LIT.saints||[]).filter(Boolean);$('#litSaint').innerHTML=sa.length?'Wspominamy: <b>'+esc(sa.join(' · '))+'</b>':'';
+ const nm=sa.length?sa[0].replace(/\(.*?\)/g,'').replace(/^(Świętego|Świętej|Świętych|Błogosławionego|Błogosławionej|Najświętszej)\s+/,'').trim():'';
+ $('#litSaintLink').hidden=!nm;if(nm)$('#litSaintLink').href='https://pl.wikipedia.org/w/index.php?search='+encodeURIComponent(sa[0].replace(/\(.*?\)/g,'').trim());
+ const q=LIT.quote||'',m=q.match(/^(.*)\s\(([^)]+)\)$/);$('#litQuote').innerHTML=q?(m?esc(m[1])+'<small>'+esc(m[2])+' · Ewangelia dnia</small>':esc(q)):'';$('#litQuote').hidden=!q;
+ $('#litReads').innerHTML=LIT.readings.map(r=>`<li><span>${esc(r.label)}</span><b>${esc(r.ref)}</b></li>`).join('');
+ $('#litMeta').textContent=[LIT.lectionary,LIT.psalter].filter(Boolean).join(' · ')+' · źródło: liturgia.wiara.pl';
+}
+fetch('data/liturgia.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.date){LIT=d;LS.set('lit',d);renderLit()}}).catch(()=>{});
 function renderIntents(){$('#intents').innerHTML=S.intents.map((t,i)=>`<li><span>${esc(t)}</span><button class="x" data-del="${i}" aria-label="Usuń intencję"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></li>`).join('')}
 $('#addI').addEventListener('submit',e=>{e.preventDefault();const v=$('#newI').value.trim();if(!v)return;S.intents.push(v);save();$('#newI').value='';renderIntents()});
 $('#intents').addEventListener('click',e=>{const b=e.target.closest('[data-del]');if(!b)return;S.intents.splice(+b.dataset.del,1);save();renderIntents()});
@@ -490,7 +544,11 @@ $('#shClose').onclick=closeSheet;
 $('#shPlay').onclick=()=>{const p=LIBI[shId];playOnce('lib_'+shId,libSpeech(p),$('#shPlay'))};
 
 /* ---------- LEKTOR: nagrania + głos zapasowy ---------- */
-const AUD=new Set(window.AUDIO_CLIPS||[]);
+const DUR=window.AUDIO_DUR||{};
+const VOICES={piotr:['Piotr','ciepły, niski, budzi zaufanie',''],adam:['Adam','poważny, głęboki, spokojny','adam/'],jan:['Jan','łagodny, aksamitny','jan/'],tomasz:['Tomasz','refleksyjny, głęboki','tomasz/'],tomasz_z:['Tomasz Z.','starszy, ciepły, jak dziadek','tomasz_z/']};
+if(!VOICES[S.lektor])S.lektor='piotr';
+const hasClip=k=>!!((DUR[S.lektor]||{})[k]||(DUR.piotr||{})[k]);
+const clipUrl=k=>'audio/'+((DUR[S.lektor]||{})[k]?VOICES[S.lektor][2]:'')+k+'.mp3';
 const audio=new Audio();audio.preload='auto';
 const synth=window.speechSynthesis||null;let voices=[];
 function loadVoices(){if(!synth)return;voices=synth.getVoices().filter(v=>/^pl/i.test(v.lang));renderVoices()}
@@ -508,12 +566,13 @@ function tts(text,tok){return new Promise(res=>{
   u.rate=S.rate;let done=false;const fin=()=>{if(done)return;done=true;clearTimeout(t);next()};
   const t=setTimeout(fin,3000+u.text.length*120/S.rate);u.onend=fin;u.onerror=fin;try{synth.resume()}catch(e){}synth.speak(u)};
  next()})}
-function clip(key,text,tok){
- if(!AUD.has(key))return tts(text,tok);
+function clip(key,text,tok,start=0){
+ if(!hasClip(key))return tts(text,tok);
  return new Promise(res=>{let done=false;const fin=()=>{if(done)return;done=true;audio.onended=audio.onerror=null;clearInterval(w);res()};
   audio.onended=fin;audio.onerror=()=>{done=true;audio.onended=audio.onerror=null;clearInterval(w);tts(text,tok).then(res)};
   const w=setInterval(()=>{if(tok!==runId)fin()},200);
-  audio.src='audio/'+key+'.mp3';audio.playbackRate=S.rate;try{audio.preservesPitch=true}catch(e){}
+  audio.src=clipUrl(key);audio.playbackRate=S.rate;
+  if(start>.05)audio.addEventListener('loadedmetadata',()=>{try{audio.currentTime=start}catch(e){}},{once:true});try{audio.preservesPitch=true}catch(e){}
   const p=audio.play();if(p&&p.catch)p.catch(()=>{if(!done){done=true;clearInterval(w);tts(text,tok).then(res)}})})}
 function stopAll(){runId++;try{audio.pause()}catch(e){}synth&&synth.cancel()}
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
@@ -526,12 +585,15 @@ async function playOnce(key,text,btn){
 }
 
 /* ---------- MUZYKA W TLE ---------- */
-let AC=null,amb=null;
-function ambOn(){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();AC.resume();if(amb)return;
- const g=AC.createGain();g.gain.value=0;const f=AC.createBiquadFilter();f.type='lowpass';f.frequency.value=1000;f.connect(g);g.connect(AC.destination);const os=[];
- [146.83,220,293.66,369.99,440].forEach((fr,i)=>[-5,5].forEach(dt=>{const o=AC.createOscillator();o.type=i<2?'sine':'triangle';o.frequency.value=fr;o.detune.value=dt;const og=AC.createGain();const base=i<2?.45:.14;og.gain.value=base;const l=AC.createOscillator();l.frequency.value=.04+.025*i+(dt>0?.01:0);const lg=AC.createGain();lg.gain.value=base*.7;l.connect(lg);lg.connect(og.gain);o.connect(og);og.connect(f);o.start();l.start();os.push(o,l)}));
- g.gain.linearRampToValueAtTime(.045,AC.currentTime+4);amb={g,os}}catch(e){}}
-function ambOff(){if(!amb)return;const{g,os}=amb;amb=null;try{const t=AC.currentTime;g.gain.cancelScheduledValues(t);g.gain.setValueAtTime(g.gain.value,t);g.gain.linearRampToValueAtTime(0,t+1.5);setTimeout(()=>os.forEach(o=>{try{o.stop()}catch(e){}}),1700)}catch(e){}}
+let AC=null,amb=null,chantBuf=null,chantLoading=null;
+function loadChant(){if(chantBuf)return Promise.resolve(chantBuf);if(chantLoading)return chantLoading;
+ chantLoading=fetch('audio/spiew.mp3').then(r=>r.arrayBuffer()).then(b=>new Promise((ok,no)=>AC.decodeAudioData(b,ok,no))).then(x=>chantBuf=x).catch(()=>{chantLoading=null;return null});return chantLoading}
+function ambOn(){try{try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
+ AC=AC||new(window.AudioContext||window.webkitAudioContext)();AC.resume();if(amb)return;
+ const g=AC.createGain();g.gain.value=0;g.connect(AC.destination);amb={g,src:null};const me=amb;
+ loadChant().then(buf=>{if(!buf||amb!==me)return;const src=AC.createBufferSource();src.buffer=buf;src.loop=true;src.connect(g);src.start();me.src=src;
+  g.gain.setValueAtTime(0,AC.currentTime);g.gain.linearRampToValueAtTime(.22,AC.currentTime+4)})}catch(e){}}
+function ambOff(){if(!amb)return;const{g,src}=amb;amb=null;try{const t=AC.currentTime;g.gain.cancelScheduledValues(t);g.gain.setValueAtTime(g.gain.value,t);g.gain.linearRampToValueAtTime(0,t+1.5);setTimeout(()=>{try{src&&src.stop()}catch(e){}},1700)}catch(e){}}
 let wl=null;
 async function lockOn(){try{if(navigator.wakeLock&&!wl)wl=await navigator.wakeLock.request('screen')}catch(e){}}
 function lockOff(){try{wl&&wl.release()}catch(e){}wl=null}
@@ -584,7 +646,7 @@ function openPlayer(k,restart){
  $('#pTitle').textContent=k==='koronka'?'Koronka do Miłosierdzia Bożego':MYST[k].name;
  $('#pDone').classList.remove('on');$('#player').classList.toggle('dark',!S.art);
  $('#player').classList.add('open');document.body.style.overflow='hidden';
- pills();render();
+ timeline();pos=T[idx]||0;showPos(pos);pills();render();
 }
 function closePlayer(){pause();ambOff();lockOff();$('#player').classList.remove('open');document.body.style.overflow='';renderHome()}
 function saveProg(){LS.set('prog',{kind,idx,date:TODAY})}
@@ -597,7 +659,6 @@ function setArt(a){
 function render(){
  const s=steps[idx];
  $('#pSec').textContent=s.sec;
- $('#pProg').style.width=(idx/(steps.length-1)*100).toFixed(1)+'%';
  setArt(s.art);
  let mx=0;for(let i=0;i<=idx;i++)mx=Math.max(mx,steps[i].bead);
  if(!S.art)$('#pBeads').innerHTML=beads(s.bead,mx);
@@ -615,32 +676,52 @@ function media(s){try{if(!('mediaSession' in navigator))return;const t=s.type===
  navigator.mediaSession.playbackState=playing?'playing':'paused'}catch(e){}}
 try{if('mediaSession' in navigator){navigator.mediaSession.setActionHandler('play',()=>{if(!playing&&steps.length&&$('#player').classList.contains('open'))run()});navigator.mediaSession.setActionHandler('pause',()=>pause());navigator.mediaSession.setActionHandler('nexttrack',()=>go(idx+1));navigator.mediaSession.setActionHandler('previoustrack',()=>go(idx-1))}}catch(e){}
 function hl(w){const t=$('#pText');t.classList.toggle('spk',!!w);const a=$('#pa'),b=$('#pb');a&&a.classList.toggle('on',w==='a');b&&b.classList.toggle('on',w==='b')}
-async function playStep(s,tok){
- if(S.mode==='silent'){hl(null);const len=s.type==='mystery'?mText(s.set,s.d).length:s.type==='intent'?40+S.intents.join('').length:(PR[s.k].a+PR[s.k].b).length;await wait(900+len*62/S.rate);return}
- if(s.type==='mystery'){await clip(`m_${s.set}_${s.d}`,mText(s.set,s.d),tok);if(tok===runId)await wait(1400);return}
- if(s.type==='intent'){await tts(`Ofiarujemy ${s.w} w intencji: ${S.intents.join('; ')}.`,tok);if(tok===runId)await wait(700);return}
- const p=PR[s.k];
- if(s.note!=null){await clip('note'+s.note,NOTES[s.note],tok);if(tok!==runId)return}
- hl('a');await clip(s.k+'_a',p.a,tok);if(tok!==runId)return;
- if(p.b){hl('b');if(S.mode==='full')await clip(s.k+'_b',p.b,tok);else await wait(1000+p.b.length*68/S.rate)}
- if(tok!==runId)return;hl(null);await wait(350);
+function segs(s){
+ if(s.type==='mystery')return[{k:`m_${s.set}_${s.d}`,t:mText(s.set,s.d)}];
+ if(s.type==='intent')return[{tts:1,t:`Ofiarujemy ${s.w} w intencji: ${S.intents.join('; ')}.`}];
+ const p=PR[s.k],a=[];if(s.note!=null)a.push({k:'note'+s.note,t:NOTES[s.note]});
+ a.push({k:s.k+'_a',t:p.a,h:'a'});if(p.b)a.push({k:s.k+'_b',t:p.b,h:'b',resp:1});return a}
+const gapOf=s=>s.type==='mystery'?1.4:s.type==='intent'?.7:.35;
+const segDur=g=>(!g.tts&&((DUR[S.lektor]||{})[g.k]||(DUR.piotr||{})[g.k]))||(.6+g.t.length*.072);
+let T=[],TOTAL=1,pos=0,posT0=0,posBase=0,posClip=false,seeking=false;
+function timeline(){T=[];let c=0;steps.forEach(s=>{T.push(c);c+=segs(s).reduce((x,g)=>x+segDur(g),0)+gapOf(s)});TOTAL=Math.max(c,1)}
+const mmss=x=>{x=Math.max(0,Math.round(x/S.rate));return Math.floor(x/60)+':'+pad(x%60)};
+function markPos(base,clipMode){posBase=base;posClip=clipMode;posT0=performance.now()}
+function curPos(){if(!playing)return pos;return T[idx]+posBase+(posClip?(audio.currentTime||0):(performance.now()-posT0)/1000*S.rate)}
+function showPos(p){const el=$('#pSeek');el.value=Math.round(p/TOTAL*1000);el.style.setProperty('--p',(p/TOTAL*100).toFixed(2)+'%');$('#pCur').textContent=mmss(p);$('#pTot').textContent=mmss(TOTAL)}
+setInterval(()=>{if(playing&&!seeking&&$('#player').classList.contains('open'))showPos(Math.min(curPos(),TOTAL))},300);
+const waitTok=(ms,tok)=>new Promise(r=>{const t0=performance.now();const f=()=>{if(tok!==runId||performance.now()-t0>=ms)r();else setTimeout(f,100)};f()});
+async function playStep(s,tok,off=0){
+ const G=segs(s);let base=0;
+ for(const g of G){const d=segDur(g);if(off>=base+d){base+=d;continue}
+  const start=Math.max(0,off-base);off=0;hl(g.h||null);
+  if(S.mode==='silent'||(g.resp&&S.mode==='resp')){markPos(base+start,false);await waitTok((d-start)*1000/S.rate+(g.resp?400:0),tok)}
+  else if(g.tts){markPos(base,false);await tts(g.t,tok)}
+  else{markPos(base,true);await clip(g.k,g.t,tok,start)}
+  if(tok!==runId)return;base+=d}
+ hl(null);markPos(base+Math.max(0,off-base),false);await waitTok(gapOf(s)*1000/S.rate,tok);
 }
-async function run(){
+async function run(off=0){
  const tok=++runId;playing=true;render();lockOn();if(S.music)ambOn();
  while(tok===runId){
-  await playStep(steps[idx],tok);if(tok!==runId)return;
+  await playStep(steps[idx],tok,off);off=0;if(tok!==runId)return;
   if(idx>=steps.length-1){finish();return}
   idx++;saveProg();render();
  }
 }
-function pause(){stopAll();playing=false;hl(null);if(steps.length&&$('#player').classList.contains('open'))render()}
-function go(n){const was=playing;pause();idx=Math.max(0,Math.min(steps.length-1,n));saveProg();render();if(was)setTimeout(run,150)}
+function pause(){if(playing)pos=Math.min(curPos(),TOTAL);stopAll();playing=false;hl(null);if(steps.length&&$('#player').classList.contains('open'))render()}
+function go(n,off=0){const was=playing;pause();idx=Math.max(0,Math.min(steps.length-1,n));pos=T[idx]+off;showPos(pos);saveProg();render();if(was)setTimeout(()=>run(off),150)}
+function stepAt(t){let i=0;while(i<T.length-1&&T[i+1]<=t)i++;return i}
+const stepName=s=>s.type==='mystery'?s.m.t:s.type==='intent'?'Intencje':PR[s.k].t+(s.cnt?' '+s.cnt:'');
+$('#pSeek').addEventListener('input',e=>{seeking=true;const t=e.target.value/1000*TOTAL;e.target.style.setProperty('--p',(e.target.value/10)+'%');$('#pCur').textContent=mmss(t);const s=steps[stepAt(t)];$('#pTip').textContent=s.sec+' · '+stepName(s)});
+$('#pSeek').addEventListener('change',e=>{const t=e.target.value/1000*TOTAL,i=stepAt(t);seeking=false;$('#pTip').textContent='';go(i,t-T[i])});
 function finish(){playing=false;runId++;markPrayed();LS.set('prog',null);ambOff();lockOff();render();
  $('#pDoneT').textContent=kind==='koronka'?'Koronka ukończona. Jezu, ufam Tobie.':'Różaniec ukończony. Niech Maryja otacza opieką Ciebie i Twoich bliskich.';
  $('#pDone').classList.add('on')}
-function pills(){$('#pMode').textContent=MODES[S.mode];$('#pRate').textContent=S.rate.toFixed(2).replace(/0$/,'')+'×';$('#pMusic').classList.toggle('on',S.music);$('#pArtT').textContent=S.art?'Obraz':'Paciorki'}
+function pills(){$('#pMode').textContent=MODES[S.mode];$('#pRate').textContent=S.rate.toFixed(2).replace(/0$/,'')+'×';$('#pMusic').classList.toggle('on',S.music);$('#pArtT').textContent=S.art?'Obraz':'Paciorki';$('#pVoice').textContent='Głos: '+VOICES[S.lektor][0]}
 $('#pPlay').onclick=e=>{if(!e.isTrusted)return;if(playing)pause();else run()};
 $('#pPrev').onclick=()=>go(idx-1);$('#pNext').onclick=()=>go(idx+1);
+$('#pVoice').onclick=()=>{const k=Object.keys(VOICES);const was=playing,i=idx;pause();S.lektor=k[(k.indexOf(S.lektor)+1)%k.length];save();timeline();pills();syncSettings();toast('Lektor: '+VOICES[S.lektor][0]+' — '+VOICES[S.lektor][1]);go(i);if(was)setTimeout(()=>run(),150)};
 $('#pClose').onclick=closePlayer;$('#pDoneB').onclick=closePlayer;
 $('#pGap').onclick=()=>{if(S.art&&curArt)toast(cred(curArt))};
 $('#pMode').onclick=()=>{const k=Object.keys(MODES);S.mode=k[(k.indexOf(S.mode)+1)%k.length];save();pills();syncSettings();toast(MODES[S.mode])};
@@ -656,7 +737,8 @@ function syncSettings(){
  document.querySelectorAll('#sMode button').forEach(b=>b.classList.toggle('on',b.dataset.m===S.mode));
  $('#sMusic').classList.toggle('on',S.music);$('#sArt').classList.toggle('on',S.art);
  $('#sRem').value=S.rem;$('#gcal').href=gcal();
- $('#audInfo').textContent=AUD.size?'Modlitwy czyta nagrany lektor. Intencje czyta głos systemowy telefonu.':'Nagrania lektora są w przygotowaniu — do tego czasu czyta głos systemowy telefonu.';
+ $('#audInfo').textContent='Dotknij głosu, żeby go wybrać i posłuchać. Intencje czyta głos systemowy telefonu.';
+ $('#sVoices').innerHTML=Object.entries(VOICES).map(([k,v])=>`<button class="vc ${k===S.lektor?'on':''}" data-vc="${k}"><i></i><div><b>${v[0]}</b><small>${v[1]}</small></div><span class="small mute">▶ próbka</span></button>`).join('');
 }
 $('#sName').addEventListener('input',e=>{S.name=e.target.value.trim();save()});
 $('#sVoice').addEventListener('change',e=>{S.voice=e.target.value;save()});
@@ -664,7 +746,7 @@ $('#sRate').addEventListener('input',e=>{S.rate=+e.target.value;save();$('#rateV
 $('#sMode').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S.mode=b.dataset.m;save();syncSettings();pills()});
 $('#sMusic').onclick=()=>{S.music=!S.music;save();syncSettings();pills()};
 $('#sArt').onclick=()=>{S.art=!S.art;save();syncSettings();pills()};
-$('#sTest').onclick=()=>playOnce('zdrowas_a',ZM_A,$('#sTest'));
+$('#sVoices').addEventListener('click',e=>{const b=e.target.closest('[data-vc]');if(!b)return;S.lektor=b.dataset.vc;save();syncSettings();pills();stopAll();const tok=++runId;clip('zdrowas_a',ZM_A,tok)});
 $('#sRem').addEventListener('change',e=>{S.rem=e.target.value||'20:00';save();syncSettings();toast('Zapisano godzinę przypomnienia')});
 $('#sReset').onclick=()=>{const b=$('#sReset');if(b.dataset.c){prayed=[];LS.set('prayed',[]);LS.set('prog',null);b.textContent='Wyczyść historię modlitw';delete b.dataset.c;toast('Historia wyczyszczona');renderHome()}else{b.dataset.c=1;b.textContent='Na pewno? Dotknij ponownie'}};
 function remStart(){const[h,m]=S.rem.split(':').map(Number);let d=new Date(NOW.getFullYear(),NOW.getMonth(),NOW.getDate(),h,m);if(d<NOW){d=addD(d,1);d.setHours(h,m)}return d}
