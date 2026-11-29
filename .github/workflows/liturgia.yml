@@ -4,6 +4,9 @@ on:
     - cron: '7 23 * * *'   # 00:07 / 01:07 czasu polskiego
     - cron: '37 3 * * *'   # zapas rano
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/**', '.github/workflows/liturgia.yml']
 permissions:
   contents: write
 jobs:

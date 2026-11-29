@@ -1,5 +1,8 @@
 {
   "name": "swiatlo",
+  "main": "worker/index.js",
   "compatibility_date": "2026-11-01",
-  "assets": { "directory": "./" }
+  "workers_dev": true,
+  "kv_namespaces": [{ "binding": "SUBS", "id": "5d09e42afbda47db90bb4484490c9739" }],
+  "triggers": { "crons": ["* * * * *"] }
 }

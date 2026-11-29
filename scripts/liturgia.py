@@ -1,7 +1,72 @@
 """Pobiera z liturgia.wiara.pl dzień liturgiczny, wspomnienie, sigla czytań i cytat dnia -> data/liturgia.json"""
-import re, html, json, urllib.request, datetime, os, sys
+import re, html, json, urllib.request, urllib.parse, datetime, os, sys
 from zoneinfo import ZoneInfo
 URL = 'https://liturgia.wiara.pl/'
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+def heb2vul(n):
+    if n <= 8 or n >= 148: return [n]
+    if n in (9, 10): return [9]
+    if n <= 113: return [n - 1]
+    if n in (114, 115): return [113]
+    if n == 116: return [114, 115]
+    if n <= 146: return [n - 1]
+    return [146, 147]
+def verses(bible, ref):
+    m = re.match(r'^((?:[1-3]\s)?[A-ZŁŚŻ][a-ząćęłńóśźż]*)\s+(.+)$', ref.strip())
+    if not m: return None
+    bk, rest = m.group(1), m.group(2)
+    B = bible.get(bk)
+    if not B: return None
+    out = []
+    def chap(c):
+        if bk == 'Ps':
+            r = []
+            for x in heb2vul(int(c)): r += [B.get(str(x), {})]
+            d = {}
+            for x in r: d.update({k: v for k, v in x.items() if k not in d})
+            return d if r else {}
+        return B.get(str(c), {})
+    def add(c, a, b):
+        C = chap(c)
+        for v in sorted((int(k) for k in C), key=int):
+            if a <= v <= b: out.append((c, v, C[str(v)]))
+    for part in [p.strip() for p in rest.split(';') if p.strip()]:
+        part = re.sub(r'[a-z]', '', part.replace(' ', ''))
+        if ',' not in part:
+            for c in re.findall(r'\d+', part)[:1]:
+                C = chap(c); out += [(c, int(v), C[v]) for v in sorted(C, key=int)]
+            continue
+        c, vs = part.split(',', 1)
+        for seg in vs.split('.'):
+            if not seg: continue
+            if '-' in seg:
+                a, b = seg.split('-', 1)
+                if ',' in b:
+                    c2, b2 = b.split(',', 1)
+                    add(c, int(a), 999); c = c2
+                    add(c, 1, int(b2))
+                else: add(c, int(a), int(b))
+            else: add(c, int(seg), int(seg))
+    if bk == 'Ps' and out and out[0][1] == 1 and re.search(r'[Pp]salm|[Nn]a koniec|Dawid', out[0][2]) and len(out[0][2]) < 140: out = out[1:]
+    return [{'c': c, 'v': v, 't': t} for c, v, t in out] or None
+def saint_info(name):
+    base = re.sub(r'\(.*?\)', '', name)
+    base = re.sub(r'^(Świętego|Świętej|Świętych|Świętej Rodziny|Błogosławionego|Błogosławionej|Błogosławionych|Najświętszej)\s+', '', base).strip()
+    if not base: return None
+    def get(u):
+        return json.loads(urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'SwiatloPrayerApp/1.0 (family use)'}), timeout=20).read())
+    stem = base.split()[0][:5].lower(); hit = None
+    for qq in (base + ' święty', base + ' święta', base):
+        res = get('https://pl.wikipedia.org/w/api.php?action=query&list=search&srlimit=5&format=json&srsearch=' + urllib.parse.quote(qq))['query']['search']
+        hit = next((r for r in res if stem in r['title'].lower()), None)
+        if hit: break
+    if not hit: return None
+    t = urllib.parse.quote(hit['title'])
+    pg = get(f'https://pl.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&exsentences=5&titles={t}&format=json')['query']['pages']
+    text = next(iter(pg.values())).get('extract', '').strip()
+    text = re.sub(r'\s*\(ur\.[^)]*\)', '', text)
+    return {'title': hit['title'], 'text': text, 'source': 'Wikipedia, licencja CC BY-SA 4.0'} if text else None
 MON = ['stycznia','lutego','marca','kwietnia','maja','czerwca','lipca','sierpnia','września','października','listopada','grudnia']
 def lines(src):
     t = re.sub(r'<script.*?</script>|<style.*?</style>', '', src, flags=re.S)
@@ -35,6 +100,16 @@ if __name__ == '__main__':
     req = urllib.request.Request(URL, headers={'User-Agent': 'Mozilla/5.0 (Swiatlo family prayer app)'})
     src = urllib.request.urlopen(req, timeout=30).read().decode('utf-8', 'ignore')
     data = parse(src, today)
+    bible = json.load(open(os.path.join(HERE, 'wujek.json'), encoding='utf-8'))
+    for r in data['readings']:
+        try: r['verses'] = verses(bible, r['ref'])
+        except Exception as e: r['verses'] = None
+    data['saint_info'] = []
+    for sname in data.get('saints', [])[:2]:
+        try:
+            si = saint_info(sname)
+            if si: data['saint_info'].append(si)
+        except Exception as e: pass
     path = os.path.join(os.path.dirname(__file__), '..', 'data', 'liturgia.json')
     json.dump(data, open(path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(json.dumps(data, ensure_ascii=False, indent=1))

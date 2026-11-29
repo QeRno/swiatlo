@@ -60,7 +60,7 @@ a{color:var(--blue)}
 .lit h2{font-size:32px}
 .saint{margin:6px 0 0;color:var(--mute);font-size:14.5px}
 .saint b{color:var(--ink);font-weight:600}
-.quote{margin:16px 0 14px;padding:14px 16px;border-left:3px solid var(--gold);background:rgba(233,196,106,.06);border-radius:0 14px 14px 0;font-family:"Cormorant Garamond",serif;font-size:22px;line-height:1.35}
+.quote{cursor:pointer;margin:16px 0 14px;padding:14px 16px;border-left:3px solid var(--gold);background:rgba(233,196,106,.06);border-radius:0 14px 14px 0;font-family:"Cormorant Garamond",serif;font-size:22px;line-height:1.35}
 .quote small{display:block;font-family:Manrope,sans-serif;font-size:12.5px;color:var(--gold);margin-top:6px}
 .reads{list-style:none;margin:0 0 12px;padding:0;display:grid}
 .reads li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14.5px}
@@ -108,7 +108,7 @@ a{color:var(--blue)}
 .set .art{position:relative;height:200px;background:#1a1410}
 .set .art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.62))}
 .set .art h3{position:absolute;z-index:2;left:18px;bottom:12px;color:#fff;font-size:32px}
-.set .art .tag{position:absolute;z-index:2;right:12px;top:12px;background:#fff;color:#1f4597;font-weight:700;font-size:12.5px;padding:4px 10px;border-radius:99px}
+.set .art .tag{position:absolute;z-index:2;right:12px;top:12px;background:var(--btn);color:#1d1606;font-weight:700;font-size:12.5px;padding:4px 10px;border-radius:99px}
 .set .b{padding:14px 18px 18px;display:flex;flex-direction:column;flex:1}
 .set .b .mlist{margin:4px 0 14px;flex:1}
 .plist{padding:0 16px}
@@ -212,6 +212,12 @@ nav a.on{color:var(--blue)}
 #sheet h2{font-size:36px;margin-bottom:14px}
 #sheet .txt{font-size:18px;line-height:1.7;white-space:pre-line}
 #sheet .txt em{color:var(--gold);font-style:italic}
+#sheet .rich{white-space:normal}
+.rh{font-size:24px;margin:22px 0 2px}.rh:first-child{margin-top:0}
+.rref{color:var(--gold);font-size:13.5px;font-weight:600;margin:0 0 8px}
+.rt{font-family:"Cormorant Garamond",serif;font-size:21px;line-height:1.5;margin:0}
+.rt sup{font-family:Manrope,sans-serif;font-size:10.5px;color:var(--gold);margin:0 3px 0 6px}
+.note{font-size:12.5px;color:var(--mute);margin-top:22px;padding-top:12px;border-top:1px solid var(--line)}
 .toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:80;background:#121c36;color:#fff;padding:10px 18px;border-radius:16px;font-size:14px;opacity:0;transition:.3s;pointer-events:none;max-width:92vw;text-align:center}
 .toast.on{opacity:1}
 @media (min-width:700px){.wrap{padding:0 24px}.quick{grid-template-columns:repeat(4,minmax(0,1fr))}}
@@ -232,7 +238,7 @@ nav a.on{color:var(--blue)}
       <div class="quote" id="litQuote"></div>
       <ul class="reads" id="litReads"></ul>
       <p class="small mute" id="litMeta" style="margin:0 0 14px"></p>
-      <div class="row"><a class="btn" href="https://liturgia.wiara.pl/" target="_blank" rel="noopener">Czytaj czytania</a><a class="btn ghost" id="litSaintLink" target="_blank" rel="noopener">O świętym</a></div>
+      <div class="row"><button class="btn" id="litRead"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5c-.8 0-1.5-.7-1.5-1.5zM20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5z"/></svg>Czytania</button><button class="btn ghost" id="litSaintBtn">O świętym</button></div>
     </div>
     <div class="card rc">
       <div class="ban" id="tdArt"><div class="t"><p class="k" id="tdK">Dzisiejszy różaniec</p><h2 id="tdName">Tajemnice</h2></div></div>
@@ -260,13 +266,6 @@ nav a.on{color:var(--blue)}
       <p class="mute small" style="margin:0">Lektor odczyta je na początku różańca i koronki.</p>
       <ul class="intents" id="intents"></ul>
       <form class="add" id="addI"><input class="inp" id="newI" placeholder="np. za zdrowie babci" maxlength="90" aria-label="Nowa intencja"><button class="btn" type="submit">Dodaj</button></form>
-    </div>
-    <div class="card">
-      <p class="k">Na zewnątrz</p>
-      <div class="links">
-        <a href="https://liturgia.wiara.pl/" target="_blank" rel="noopener">Czytania na dziś <span>liturgia.wiara.pl →</span></a>
-        <a href="https://biblia.deon.pl/" target="_blank" rel="noopener">Pismo Święte <span>Biblia Tysiąclecia →</span></a>
-      </div>
     </div>
   </div>
 </section>
@@ -306,10 +305,10 @@ nav a.on{color:var(--blue)}
       
     </div>
     <div class="card">
-      <p class="k">Przypomnienie o różańcu</p>
+      <p class="k">Powiadomienia o różańcu</p>
       <div class="set-row"><label for="sRem">Codziennie o</label><input type="time" class="inp" id="sRem"></div>
-      <p class="small mute" style="margin:4px 0 12px">Po tej godzinie aplikacja przypomni na ekranie głównym, jeśli różaniec nie jest jeszcze odmówiony. Żeby telefon sam przypomniał, dodaj stałe wydarzenie do kalendarza (działa też z Kalendarzem iPhone po podłączeniu konta Google):</p>
-      <div class="row"><a class="btn" id="gcal" target="_blank" rel="noopener">Dodaj do Kalendarza Google</a></div>
+      <p class="small mute" id="pushInfo" style="margin:6px 0 12px"></p>
+      <div class="row"><button class="btn" id="pushOn">Włącz powiadomienia</button><button class="btn ghost" id="pushTest" hidden>Wyślij próbne</button><button class="btn ghost" id="pushOff" hidden>Wyłącz</button></div>
     </div>
     <div class="card">
       <p class="k">O aplikacji</p>
@@ -520,11 +519,15 @@ function renderLit(){
  box.hidden=false;$('#litCol').style.background=LITCOL[SEAS.key];$('#litDay').textContent=LIT.day;
  const sa=(LIT.saints||[]).filter(Boolean);$('#litSaint').innerHTML=sa.length?'Wspominamy: <b>'+esc(sa.join(' · '))+'</b>':'';
  const nm=sa.length?sa[0].replace(/\(.*?\)/g,'').replace(/^(Świętego|Świętej|Świętych|Błogosławionego|Błogosławionej|Najświętszej)\s+/,'').trim():'';
- $('#litSaintLink').hidden=!nm;if(nm)$('#litSaintLink').href='https://pl.wikipedia.org/w/index.php?search='+encodeURIComponent(sa[0].replace(/\(.*?\)/g,'').trim());
+ $('#litSaintBtn').hidden=!(LIT.saint_info&&LIT.saint_info.length);
  const q=LIT.quote||'',m=q.match(/^(.*)\s\(([^)]+)\)$/);$('#litQuote').innerHTML=q?(m?esc(m[1])+'<small>'+esc(m[2])+' · Ewangelia dnia</small>':esc(q)):'';$('#litQuote').hidden=!q;
  $('#litReads').innerHTML=LIT.readings.map(r=>`<li><span>${esc(r.label)}</span><b>${esc(r.ref)}</b></li>`).join('');
- $('#litMeta').textContent=[LIT.lectionary,LIT.psalter].filter(Boolean).join(' · ')+' · źródło: liturgia.wiara.pl';
+ $('#litMeta').textContent=[LIT.lectionary,LIT.psalter].filter(Boolean).join(' · ');
 }
+const READART={'Pierwsze czytanie':'l3','Psalm':'d4','Drugie czytanie':'r5','Ewangelia':'l4'};
+$('#litRead').onclick=()=>{if(!LIT)return;const h=LIT.readings.map(r=>`<h3 class="rh">${esc(r.label)}</h3><p class="rref">${esc(r.ref)}</p>`+(r.verses&&r.verses.length?`<p class="rt">${r.verses.map((v,i)=>`${i&&r.verses[i-1].c!==v.c?'<br>':''}<sup>${esc(v.v)}</sup>${esc(v.t)}`).join(' ')}</p>`:'<p class="small mute">Tekst tego czytania nie jest dostępny w aplikacji.</p>')).join('')+'<p class="note">Przekład: Biblia ks. Jakuba Wujka (wyd. 1923, domena publiczna). W kościele czyta się tekst z Lekcjonarza, więc słowa mogą się nieco różnić.</p>';openCustom(LIT.day||'Czytania na dziś',h,'l4')};
+$('#litQuote').onclick=()=>$('#litRead').click();
+$('#litSaintBtn').onclick=()=>{const si=(LIT&&LIT.saint_info)||[];if(!si.length)return;openCustom((LIT.saints||[])[0]||si[0].title,si.map(x=>`<h3 class="rh">${esc(x.title)}</h3><p class="rt" style="font-size:19px">${esc(x.text)}</p>`).join('')+`<p class="note">Źródło: ${esc(si[0].source)}</p>`,'d12')};
 fetch('data/liturgia.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.date){LIT=d;LS.set('lit',d);renderLit()}}).catch(()=>{});
 function renderIntents(){$('#intents').innerHTML=S.intents.map((t,i)=>`<li><span>${esc(t)}</span><button class="x" data-del="${i}" aria-label="Usuń intencję"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></li>`).join('')}
 $('#addI').addEventListener('submit',e=>{e.preventDefault();const v=$('#newI').value.trim();if(!v)return;S.intents.push(v);save();$('#newI').value='';renderIntents()});
@@ -532,12 +535,13 @@ $('#intents').addEventListener('click',e=>{const b=e.target.closest('[data-del]'
 
 function renderSets(){
  const tk=BYDAY[NOW.getDay()];
- $('#sets').innerHTML=Object.entries(MYST).map(([k,M])=>`<div class="set"><div class="art">${img(M.cover,'paint')}<h3>${esc(M.name.replace('Tajemnice ','').replace(/^./,c=>c.toUpperCase()))}</h3>${k===tk?'<span class="tag">Dziś</span>':''}</div><div class="b"><p class="k">${esc(M.days)}</p><ol class="mlist">${M.list.map((m,j)=>`<li><b>${j+1}</b><span>${esc(m.t)}</span></li>`).join('')}</ol><button class="btn" data-go="${k}">Rozpocznij</button></div></div>`).join('')+
+ $('#sets').innerHTML=Object.entries(MYST).sort((a,b)=>(b[0]===tk)-(a[0]===tk)).map(([k,M])=>`<div class="set"><div class="art">${img(M.cover,'paint')}<h3>${esc(M.name.replace('Tajemnice ','').replace(/^./,c=>c.toUpperCase()))}</h3>${k===tk?'<span class="tag">Dzisiaj</span>':''}</div><div class="b"><p class="k">${esc(M.days)}</p><ol class="mlist">${M.list.map((m,j)=>`<li><b>${j+1}</b><span>${esc(m.t)}</span></li>`).join('')}</ol><button class="btn" data-go="${k}">Rozpocznij</button></div></div>`).join('')+
  `<div class="set"><div class="art">${img('k','paint')}<h3>Koronka</h3></div><div class="b"><p class="k">Codziennie, najlepiej o 15:00</p><p class="mute small" style="margin:0 0 14px;flex:1">Koronka do Miłosierdzia Bożego, przekazana przez św. Faustynę. Odmawia się ją na zwykłym różańcu, trwa około 10 minut.</p><button class="btn" data-go="koronka">Rozpocznij</button></div></div>`;
 }
 function renderLib(){$('#plist').innerHTML=LIB.map(g=>`<p class="pg">${esc(g.g)}</p>`+g.items.map(p=>`<button class="pitem" data-pr="${p.id}"><span class="ic">${img(p.a,'ld')}</span><div><b>${esc(p.t)}</b><small>${esc(p.x.replace(/<[^>]+>/g,'').replace(/\n/g,' ').slice(0,60))}…</small></div></button>`).join('')).join('')}
 let shId=null;
-function openSheet(id){const p=LIBI[id];if(!p)return;shId=id;$('#shImg').innerHTML=img(p.a,'ld');$('#shT').textContent=p.t;$('#shX').innerHTML=p.x;$('#sheet').classList.add('on')}
+function openSheet(id){const p=LIBI[id];if(!p)return;shId=id;$('#shImg').innerHTML=img(p.a,'ld');$('#shT').textContent=p.t;$('#shX').innerHTML=p.x;$('#shX').className='txt';$('#shPlay').hidden=false;$('#sheet').classList.add('on');$('#sheet .s').scrollTop=0}
+function openCustom(t,html,a){shId=null;$('#shImg').innerHTML=img(a,'ld');$('#shT').textContent=t;$('#shX').innerHTML=html;$('#shX').className='txt rich';$('#shPlay').hidden=true;$('#sheet').classList.add('on');$('#sheet .s').scrollTop=0}
 function closeSheet(){$('#sheet').classList.remove('on');stopOnce()}
 $('#sheet').addEventListener('click',e=>{if(e.target.id==='sheet')closeSheet()});
 $('#shClose').onclick=closeSheet;
@@ -715,7 +719,7 @@ function stepAt(t){let i=0;while(i<T.length-1&&T[i+1]<=t)i++;return i}
 const stepName=s=>s.type==='mystery'?s.m.t:s.type==='intent'?'Intencje':PR[s.k].t+(s.cnt?' '+s.cnt:'');
 $('#pSeek').addEventListener('input',e=>{seeking=true;const t=e.target.value/1000*TOTAL;e.target.style.setProperty('--p',(e.target.value/10)+'%');$('#pCur').textContent=mmss(t);const s=steps[stepAt(t)];$('#pTip').textContent=s.sec+' · '+stepName(s)});
 $('#pSeek').addEventListener('change',e=>{const t=e.target.value/1000*TOTAL,i=stepAt(t);seeking=false;$('#pTip').textContent='';go(i,t-T[i])});
-function finish(){playing=false;runId++;markPrayed();LS.set('prog',null);ambOff();lockOff();render();
+function finish(){playing=false;runId++;markPrayed();reportPrayed();LS.set('prog',null);ambOff();lockOff();render();
  $('#pDoneT').textContent=kind==='koronka'?'Koronka ukończona. Jezu, ufam Tobie.':'Różaniec ukończony. Niech Maryja otacza opieką Ciebie i Twoich bliskich.';
  $('#pDone').classList.add('on')}
 function pills(){$('#pMode').textContent=MODES[S.mode];$('#pRate').textContent=S.rate.toFixed(2).replace(/0$/,'')+'×';$('#pMusic').classList.toggle('on',S.music);$('#pArtT').textContent=S.art?'Obraz':'Paciorki';$('#pVoice').textContent='Głos: '+VOICES[S.lektor][0]}
@@ -736,7 +740,7 @@ function syncSettings(){
  $('#sName').value=S.name;$('#sRate').value=S.rate;$('#rateV').textContent=S.rate.toFixed(2)+'×';
  document.querySelectorAll('#sMode button').forEach(b=>b.classList.toggle('on',b.dataset.m===S.mode));
  $('#sMusic').classList.toggle('on',S.music);$('#sArt').classList.toggle('on',S.art);
- $('#sRem').value=S.rem;$('#gcal').href=gcal();
+ $('#sRem').value=S.rem;pushUI();
  $('#audInfo').textContent='Dotknij głosu, żeby go wybrać i posłuchać. Intencje czyta głos systemowy telefonu.';
  $('#sVoices').innerHTML=Object.entries(VOICES).map(([k,v])=>`<button class="vc ${k===S.lektor?'on':''}" data-vc="${k}"><i></i><div><b>${v[0]}</b><small>${v[1]}</small></div><span class="small mute">▶ próbka</span></button>`).join('');
 }
@@ -747,13 +751,34 @@ $('#sMode').addEventListener('click',e=>{const b=e.target.closest('button');if(!
 $('#sMusic').onclick=()=>{S.music=!S.music;save();syncSettings();pills()};
 $('#sArt').onclick=()=>{S.art=!S.art;save();syncSettings();pills()};
 $('#sVoices').addEventListener('click',e=>{const b=e.target.closest('[data-vc]');if(!b)return;S.lektor=b.dataset.vc;save();syncSettings();pills();stopAll();const tok=++runId;clip('zdrowas_a',ZM_A,tok)});
-$('#sRem').addEventListener('change',e=>{S.rem=e.target.value||'20:00';save();syncSettings();toast('Zapisano godzinę przypomnienia')});
+$('#sRem').addEventListener('change',e=>{S.rem=e.target.value||'20:00';save();syncSettings();if(S.push)pushSub().then(()=>toast('Przypomnienie o '+S.rem)).catch(()=>{});else toast('Zapisano godzinę')});
+/* ---------- POWIADOMIENIA (Web Push przez Cloudflare) ---------- */
+const PUSH='https://swiatlo.tymon-babicz.workers.dev';
+let PID=LS.get('pid',null);if(!PID){PID=(crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random().toString(16).slice(2));LS.set('pid',PID)}
+const standalone=()=>window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+const isIOS=/iPhone|iPad|iPod/.test(navigator.userAgent);
+const pushOK=()=>'serviceWorker' in navigator&&'PushManager' in window&&'Notification' in window;
+function pushUI(){const i=$('#pushInfo');if(!i)return;const on=!!S.push;
+ $('#pushOn').hidden=on;$('#pushTest').hidden=!on;$('#pushOff').hidden=!on;
+ if(on)i.textContent='Włączone. Codziennie o '+S.rem+' telefon przypomni o różańcu — chyba że już go dziś odmówiłeś.';
+ else if(isIOS&&!standalone())i.textContent='Na iPhonie powiadomienia działają, gdy aplikacja jest na ekranie początkowym: w Safari Udostępnij → „Do ekranu początkowego”, potem otwórz ją z ikonki i wróć tutaj.';
+ else if(!pushOK())i.textContent='Ta przeglądarka nie obsługuje powiadomień.';
+ else i.textContent='Telefon sam przypomni o różańcu o wybranej godzinie, jak zwykła aplikacja.'}
+const u8=s=>{s=s.replace(/-/g,'+').replace(/_/g,'/');while(s.length%4)s+='=';return Uint8Array.from(atob(s),c=>c.charCodeAt(0))};
+async function pushSub(){const reg=await navigator.serviceWorker.ready;let sub=await reg.pushManager.getSubscription();
+ if(!sub){const {key}=await (await fetch(PUSH+'/api/key')).json();sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:u8(key)})}
+ const r=await fetch(PUSH+'/api/sub',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:PID,sub:sub.toJSON(),time:S.rem,tz:Intl.DateTimeFormat().resolvedOptions().timeZone||'Europe/Warsaw'})});if(!r.ok)throw new Error('sub')}
+$('#pushOn').onclick=async()=>{if(!pushOK()||(isIOS&&!standalone())){pushUI();toast('Najpierw dodaj aplikację do ekranu początkowego');return}
+ try{const p=await Notification.requestPermission();if(p!=='granted'){toast('Powiadomienia są zablokowane w ustawieniach telefonu');return}
+  await pushSub();S.push=true;save();pushUI();toast('Powiadomienia włączone')}catch(e){toast('Nie udało się włączyć — spróbuj za chwilę')}};
+$('#pushTest').onclick=async()=>{try{const r=await fetch(PUSH+'/api/test',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:PID})});toast(r.ok?'Wysłano — za chwilę przyjdzie':'Nie udało się wysłać')}catch(e){toast('Brak połączenia')}};
+$('#pushOff').onclick=async()=>{try{await fetch(PUSH+'/api/unsub',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:PID})});const reg=await navigator.serviceWorker.ready;const sb=await reg.pushManager.getSubscription();sb&&await sb.unsubscribe()}catch(e){}S.push=false;save();pushUI();toast('Powiadomienia wyłączone')};
+function reportPrayed(){if(!S.push)return;try{fetch(PUSH+'/api/prayed',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:PID,date:TODAY})})}catch(e){}}
 $('#sReset').onclick=()=>{const b=$('#sReset');if(b.dataset.c){prayed=[];LS.set('prayed',[]);LS.set('prog',null);b.textContent='Wyczyść historię modlitw';delete b.dataset.c;toast('Historia wyczyszczona');renderHome()}else{b.dataset.c=1;b.textContent='Na pewno? Dotknij ponownie'}};
 function remStart(){const[h,m]=S.rem.split(':').map(Number);let d=new Date(NOW.getFullYear(),NOW.getMonth(),NOW.getDate(),h,m);if(d<NOW){d=addD(d,1);d.setHours(h,m)}return d}
 const fmt=d=>`${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}T${pad(d.getHours())}${pad(d.getMinutes())}00`;
-function gcal(){const s=remStart(),e=new Date(s.getTime()+20*6e4);return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Czas na różaniec')+'&details='+encodeURIComponent('Otwórz aplikację Światło i pomódl się z lektorem.')+`&dates=${fmt(s)}/${fmt(e)}&ctz=Europe/Warsaw&recur=`+encodeURIComponent('RRULE:FREQ=DAILY')}
 /* ---------- NAWIGACJA ---------- */
-function show(){const v=['dzis','rozaniec','modlitwy','ustawienia'].includes(location.hash.slice(1))?location.hash.slice(1):'dzis';
+function show(){$('#sheet').classList.remove('on');const v=['dzis','rozaniec','modlitwy','ustawienia'].includes(location.hash.slice(1))?location.hash.slice(1):'dzis';
  document.querySelectorAll('.view').forEach(e=>e.classList.toggle('on',e.id===v));
  document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===v));window.scrollTo(0,0)}
 window.addEventListener('hashchange',show);
