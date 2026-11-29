@@ -76,7 +76,7 @@ def saint_info(name):
         cands = [l for l in lines_ if day_txt in l] or lines_
         cands.sort(key=lambda l: -sum(w in l for w in words))
         if not cands: return None
-        title, text, dis = extract(cands[0].split(' – ')[0].strip())
+        title, text, dis = extract(re.sub(r'\s*\(.*?\)', '', cands[0].split(' – ')[0]).strip())
         if dis or not text: return None
     text = re.sub(r'\s*\(ur\.[^)]*\)', '', text)
     return {'title': hit['title'], 'text': text, 'source': 'Wikipedia, licencja CC BY-SA 4.0'} if text else None
