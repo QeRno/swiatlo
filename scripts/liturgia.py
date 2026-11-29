@@ -117,7 +117,6 @@ if __name__ == '__main__':
     for r in data['readings']:
         try: r['verses'] = verses(bible, r['ref'])
         except Exception as e: r['verses'] = None
-    global day_txt
     day_txt = f'{today.day} {MON[today.month - 1]}'
     data['saint_info'] = []
     for sname in data.get('saints', [])[:2]:
