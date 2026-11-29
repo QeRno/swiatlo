@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Światło">
+<meta name="theme-color" content="#07090f">
+<title>Światło · modlitwa</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: tender, quiet, elegant — a family book of hours
+   IDEA: a chapel gallery — every day and every mystery opens on a real old-master painting
+   PICTURE: full-bleed sacred paintings (public domain, museum open access) fading into night
+   COLOUR and TYPE: Marian blue + gold on cool white / deep night; Cormorant Garamond titles, Manrope text
+   LAYOUT: painting hero → today's rosary → word of the day → week; player = painting above, prayer below */
+:root{--bg:#f2f4f9;--card:#fff;--ink:#121c36;--mute:#5d6984;--line:#e1e5ee;--blue:#1f4597;--blue2:#e8eefb;--gold:#b98622;--gold2:#e9c46a;--btn:#1f4597;--sh:0 1px 2px rgba(18,28,54,.06),0 8px 28px rgba(18,28,54,.07)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#07090f;--card:#11172a;--ink:#eef1f8;--mute:#9aa6c2;--line:#212c49;--blue:#93b4ff;--blue2:#17223f;--gold:#e2b759;--btn:#2c5ad0;--sh:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.3)}}
+:root[data-theme=dark]{--bg:#07090f;--card:#11172a;--ink:#eef1f8;--mute:#9aa6c2;--line:#212c49;--blue:#93b4ff;--blue2:#17223f;--gold:#e2b759;--btn:#2c5ad0;--sh:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.3)}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,-apple-system,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:2px;border-radius:10px}
+a{color:var(--blue)}
+.view{display:none;padding-bottom:calc(96px + env(safe-area-inset-bottom));max-width:760px;margin:0 auto}
+.view.on{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.paint{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s ease,transform 12s ease-out;transform:scale(1.04)}
+.paint.ld{opacity:1;transform:scale(1)}
+/* hero */
+.hero{position:relative;height:min(64vh,560px);min-height:380px;overflow:hidden;color:#fff;border-radius:0 0 28px 28px;background:#1a1410}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,6,12,.45) 0,rgba(5,6,12,0) 22%,rgba(5,6,12,0) 45%,rgba(5,6,12,.82))}
+.hero .in{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:0 22px 24px}
+.hero .hi{font-size:15px;opacity:.92;margin:0 0 4px}
+.hero h1{font-size:clamp(38px,9vw,52px);color:#fff}
+.hero .row2{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-top:12px;flex-wrap:wrap}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.16);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:13.5px;font-weight:600}
+.chip i{width:9px;height:9px;border-radius:50%;display:block}
+.cred{font-size:12px;opacity:.78;text-align:right;line-height:1.35;max-width:58%}
+.cred b{font-weight:600;display:block}
+.wrap{padding:0 16px}
+.card{background:var(--card);border-radius:22px;box-shadow:var(--sh);padding:20px;margin-top:16px}
+.k{font-size:13px;font-weight:600;color:var(--gold);margin:0 0 6px}
+.card h2{font-size:30px}
+.mute{color:var(--mute)}
+.small{font-size:13.5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:99px;background:var(--btn);color:#fff;font-weight:700;font-size:15.5px;text-decoration:none}
+.btn.ghost{background:var(--blue2);color:var(--blue)}
+.btn svg{width:18px;height:18px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.today{display:grid;grid-template-columns:minmax(0,1fr) 116px;gap:16px;align-items:center}
+.mini{position:relative;height:140px;border-radius:16px;overflow:hidden;background:#1a1410;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.mlist{list-style:none;padding:0;margin:12px 0 16px;display:grid;gap:4px;font-size:14.5px}
+.mlist li{display:flex;gap:10px;align-items:baseline}
+.mlist b{color:var(--gold);font-family:"Cormorant Garamond",serif;font-size:18px;width:14px;flex:none}
+.verse{font-family:"Cormorant Garamond",serif;font-size:27px;line-height:1.25;font-weight:500;margin:6px 0 10px;text-wrap:pretty}
+.verse::before{content:"„"}.verse::after{content:"”"}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:14px;text-align:center;font-size:12.5px;color:var(--mute)}
+.week span{display:grid;place-items:center;aspect-ratio:1;max-width:40px;margin:4px auto 0;border-radius:50%;border:1.5px solid var(--line)}
+.week .y span{background:var(--gold);border-color:var(--gold);color:#fff}
+.week .t span{border-color:var(--blue)}
+.streak{display:flex;align-items:baseline;gap:10px}
+.streak b{font-family:"Cormorant Garamond",serif;font-size:46px;line-height:1;color:var(--gold)}
+.quick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.q{position:relative;overflow:hidden;border-radius:16px;padding:14px;text-align:left;min-height:96px;color:#fff;background:#1a1410;display:flex;flex-direction:column;justify-content:flex-end}
+.q img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.q::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 20%,rgba(0,0,0,.75))}
+.q b,.q small{position:relative;z-index:1}.q b{font-size:15.5px}.q small{opacity:.85;font-size:12.5px}
+.banner{display:none;align-items:center;gap:12px;background:linear-gradient(120deg,#1f4597,#3b2f7a);color:#fff;border-radius:20px;padding:16px 18px;margin-top:16px;box-shadow:var(--sh)}
+.banner.on{display:flex}.banner p{margin:0;flex:1;font-size:14.5px}.banner b{display:block;font-size:16px}
+.banner .btn{background:#fff;color:#1f4597;min-height:42px;padding:0 16px}
+.intents{list-style:none;margin:10px 0;padding:0;display:grid;gap:8px}
+.intents li{display:flex;align-items:center;gap:10px;background:var(--bg);border-radius:14px;padding:8px 8px 8px 14px;font-size:15px}
+.intents li span{flex:1}
+.x{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:var(--mute)}
+.add{display:flex;gap:8px}
+.inp{flex:1;min-height:46px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);padding:0 14px;font-size:16px}
+.links a{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);font-weight:600}
+.links a:last-child{border:0}.links a span{color:var(--mute);font-weight:400;font-size:13.5px}
+.top{padding:calc(env(safe-area-inset-top) + 26px) 20px 4px}
+.top h1{font-size:44px}.top p{margin:6px 0 0;color:var(--mute)}
+.sets{display:grid;gap:14px;padding:0 16px;margin-top:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.set{background:var(--card);border-radius:22px;overflow:hidden;box-shadow:var(--sh);display:flex;flex-direction:column}
+.set .art{position:relative;height:200px;background:#1a1410}
+.set .art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.62))}
+.set .art h3{position:absolute;z-index:2;left:18px;bottom:12px;color:#fff;font-size:32px}
+.set .art .tag{position:absolute;z-index:2;right:12px;top:12px;background:#fff;color:#1f4597;font-weight:700;font-size:12.5px;padding:4px 10px;border-radius:99px}
+.set .b{padding:14px 18px 18px;display:flex;flex-direction:column;flex:1}
+.set .b .mlist{margin:4px 0 14px;flex:1}
+.plist{padding:0 16px}
+.pg{margin:22px 4px 8px;font-size:13px;font-weight:700;color:var(--gold)}
+.pitem{display:flex;align-items:center;gap:14px;width:100%;background:var(--card);border-radius:18px;padding:12px 16px 12px 12px;margin-bottom:8px;box-shadow:var(--sh);text-align:left;min-height:68px}
+.pitem .ic{width:46px;height:46px;border-radius:12px;overflow:hidden;flex:none;background:#1a1410}
+.pitem .ic img{width:100%;height:100%;object-fit:cover}
+.pitem b{display:block;font-size:16px}.pitem small{color:var(--mute);font-size:13px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pitem div{flex:1}
+.set-row{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.set-row:last-child{border:0}
+.set-row label{font-weight:600}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.seg button{min-height:42px;padding:0 14px;border-radius:99px;border:1.5px solid var(--line);font-weight:600;font-size:14px}
+.seg button.on{background:var(--btn);border-color:var(--btn);color:#fff}
+select.inp{width:100%;appearance:none;-webkit-appearance:none}
+input[type=range]{width:100%;accent-color:var(--gold)}
+input[type=time].inp{flex:none;width:130px}
+.tog{width:52px;height:32px;border-radius:99px;background:var(--line);position:relative;flex:none;transition:.2s}
+.tog::after{content:"";position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:.2s}
+.tog.on{background:var(--gold)}.tog.on::after{left:23px}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;justify-content:center;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--card) 84%,transparent);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-top:1px solid var(--line)}
+nav .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;max-width:520px}
+nav a{display:flex;flex-direction:column;align-items:center;gap:3px;text-decoration:none;color:var(--mute);font-size:11.5px;font-weight:600;padding:4px 0;min-height:48px}
+nav a svg{width:24px;height:24px}
+nav a.on{color:var(--blue)}
+/* player */
+#player{position:fixed;inset:0;z-index:60;background:#07090f;color:#f4f1e9;display:none;overflow:hidden}
+#player.open{display:block;animation:fade .3s ease}
+#pArt{position:absolute;left:0;right:0;top:0;height:66%;overflow:hidden}
+#pArt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity 1.2s ease;opacity:0}
+#pArt img.ld{opacity:1}
+#pArt::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,9,15,.55) 0,rgba(7,9,15,0) 16%,rgba(7,9,15,0) 40%,rgba(7,9,15,.75) 72%,#07090f 100%)}
+#player.dark #pArt{display:none}
+.pw{position:relative;z-index:2;display:flex;flex-direction:column;height:100%;max-width:600px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 8px) 18px calc(env(safe-area-inset-bottom) + 14px)}
+.ptop{display:flex;align-items:center;gap:8px}
+.ptop .t{flex:1;text-align:center;text-shadow:0 1px 10px rgba(0,0,0,.6)}
+.ptop .t b{display:block;font-family:"Cormorant Garamond",serif;font-size:22px;font-weight:600}
+.ptop .t small{opacity:.85;font-size:13px}
+.ib{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(10,12,20,.42);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;flex:none}
+.ib svg{width:20px;height:20px}
+.gap{flex:1 1 30vh;min-height:70px;position:relative;cursor:pointer}
+.gcred{position:absolute;right:0;bottom:6px;font-size:11.5px;opacity:.7;text-align:right;max-width:70%;text-shadow:0 1px 6px rgba(0,0,0,.8)}
+#pBeads{display:none;position:absolute;inset:0;justify-content:center;padding:8px 0}
+#pBeads svg{height:100%;width:auto;overflow:visible}
+#player.dark #pBeads{display:flex}#player.dark .gcred{display:none}
+.glow{animation:pulse 2.4s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+@keyframes pulse{50%{opacity:.45;transform:scale(1.25)}}
+.dec{display:flex;justify-content:center;align-items:center;gap:6px;height:22px;margin:4px 0 6px}
+.dec i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.25);transition:.3s}
+.dec i.big{width:11px;height:11px}
+.dec i.d{background:#e9c46a}.dec i.c{background:#fffaf0;box-shadow:0 0 0 4px rgba(233,196,106,.28),0 0 14px rgba(255,231,168,.9)}
+.dec .cr{width:10px;height:14px;background:none;position:relative;border-radius:0}
+.dec .cr::before,.dec .cr::after{content:"";position:absolute;background:currentColor}
+.dec .cr::before{left:4px;top:0;width:2px;height:14px}.dec .cr::after{left:0;top:4px;width:10px;height:2px}
+.dec .cr{color:rgba(255,255,255,.35)}.dec .cr.d{color:#e9c46a;background:none}.dec .cr.c{color:#fffaf0;background:none;box-shadow:none}
+#player.dark .dec{display:none}
+#pText{flex:0 1 auto;max-height:44vh;overflow:auto;text-align:center;padding:2px 6px 8px;-webkit-overflow-scrolling:touch}
+.pk{font-size:13.5px;color:var(--gold2);font-weight:600;margin:0 0 4px}
+.pt{font-size:clamp(28px,7vw,36px);color:#fff;margin-bottom:10px}
+.pa,.pb{font-size:clamp(17px,4.6vw,20px);line-height:1.6;margin:0 auto 8px;max-width:34em;transition:opacity .4s,color .4s;text-wrap:pretty}
+.pb{color:var(--gold2);font-style:italic}
+.spk .pa,.spk .pb{opacity:.5}.spk .on{opacity:1}
+.pref{font-size:13.5px;opacity:.65;margin:-4px 0 10px}
+.pmed{font-family:"Cormorant Garamond",serif;font-size:clamp(21px,5.4vw,24px);font-weight:500;line-height:1.45;margin:0 auto 12px;max-width:30em}
+.pfruit{display:inline-block;font-size:14px;padding:7px 14px;border-radius:99px;background:rgba(233,196,106,.14);color:var(--gold2)}
+.prog{height:3px;background:rgba(255,255,255,.14);border-radius:3px;overflow:hidden;margin:6px 0 12px;flex:none}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,#e9c46a,#fff3cf);transition:width .4s}
+.ctr{display:flex;align-items:center;justify-content:center;gap:26px;flex:none}
+.play{width:76px;height:76px;border-radius:50%;background:#f4f1e9;color:#0b1226;display:grid;place-items:center;box-shadow:0 0 0 8px rgba(255,255,255,.07),0 12px 30px rgba(0,0,0,.4)}
+.play svg{width:30px;height:30px}
+.ctr .ib{width:54px;height:54px;background:rgba(255,255,255,.1)}
+.pills{display:flex;justify-content:center;gap:8px;margin-top:14px;flex-wrap:wrap;flex:none}
+.pill{min-height:38px;padding:0 14px;border-radius:99px;background:rgba(255,255,255,.1);color:#f4f1e9;font-size:13.5px;font-weight:600;display:inline-flex;align-items:center;gap:6px}
+.pill.on{background:rgba(233,196,106,.22);color:var(--gold2)}
+.pill svg{width:16px;height:16px}
+#pDone{display:none;position:absolute;inset:0;z-index:5;place-items:center;text-align:center;padding:30px;background:radial-gradient(circle at 50% 40%,rgba(7,9,15,.55),rgba(7,9,15,.92))}
+#pDone.on{display:grid}
+#pDone h2{font-size:52px;color:#fff;margin-bottom:10px}
+#pDone p{opacity:.85;max-width:26em;margin:0 auto 22px}
+#sheet{position:fixed;inset:0;z-index:55;display:none;background:rgba(5,8,20,.45);backdrop-filter:blur(3px)}
+#sheet.on{display:flex;align-items:flex-end;justify-content:center}
+#sheet .s{background:var(--card);width:100%;max-width:640px;max-height:90vh;overflow:auto;border-radius:26px 26px 0 0;animation:up .3s ease}
+@keyframes up{from{transform:translateY(40px);opacity:0}}
+#sheet .sh{position:relative;height:200px;background:#1a1410}
+#sheet .sh img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+#sheet .sh::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,var(--card))}
+#sheet .sb{padding:0 22px calc(26px + env(safe-area-inset-bottom));margin-top:-30px;position:relative}
+#sheet h2{font-size:36px;margin-bottom:14px}
+#sheet .txt{font-size:18px;line-height:1.7;white-space:pre-line}
+#sheet .txt em{color:var(--gold);font-style:italic}
+.toast{position:fixed;left:50%;bottom:calc(92px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:80;background:#121c36;color:#fff;padding:10px 18px;border-radius:16px;font-size:14px;opacity:0;transition:.3s;pointer-events:none;max-width:92vw;text-align:center}
+.toast.on{opacity:1}
+@media (min-width:700px){.wrap{padding:0 24px}.quick{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-height:680px){.play{width:64px;height:64px}.pills{margin-top:8px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<section class="view" id="dzis">
+  <div class="hero" id="hero"><div class="in"><p class="hi" id="hi">Dzień dobry</p><h1 id="hdate">Niedziela</h1><div class="row2"><span class="chip" id="hseason"><i></i>Okres zwykły</span><span class="cred" id="hcred"></span></div></div></div>
+  <div class="wrap">
+    <div class="banner" id="banner"><p><b>Czas na różaniec</b>Dziś jeszcze go nie odmówiłeś. Wystarczy kilkanaście minut.</p><button class="btn" data-go="today">Zacznij</button></div>
+    <div class="card">
+      <div class="today">
+        <div><p class="k" id="tdK">Dzisiejszy różaniec</p><h2 id="tdName">Tajemnice</h2></div>
+        <div class="mini" id="tdArt"></div>
+      </div>
+      <ol class="mlist" id="tdList"></ol>
+      <div class="row"><button class="btn" data-go="today" id="tdBtn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg><span>Rozpocznij z lektorem</span></button><button class="btn ghost" id="tdRestart" hidden>Od początku</button></div>
+    </div>
+    <div class="card">
+      <p class="k">Słowo na dziś</p>
+      <p class="verse" id="vText"></p>
+      <p class="mute small" id="vRef"></p>
+      <div class="row"><button class="btn ghost" id="vPlay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg><span>Odsłuchaj</span></button></div>
+    </div>
+    <div class="card">
+      <div class="streak"><b id="stN">0</b><span>dni modlitwy z rzędu</span></div>
+      <div class="week" id="week"></div>
+    </div>
+    <div class="card">
+      <p class="k">Na każdą porę dnia</p>
+      <div class="quick" id="quick"></div>
+    </div>
+    <div class="card">
+      <p class="k">Intencje rodziny</p>
+      <p class="mute small" style="margin:0">Lektor odczyta je na początku różańca i koronki.</p>
+      <ul class="intents" id="intents"></ul>
+      <form class="add" id="addI"><input class="inp" id="newI" placeholder="np. za zdrowie babci" maxlength="90" aria-label="Nowa intencja"><button class="btn" type="submit">Dodaj</button></form>
+    </div>
+    <div class="card">
+      <p class="k">Na zewnątrz</p>
+      <div class="links">
+        <a href="https://liturgia.wiara.pl/" target="_blank" rel="noopener">Czytania na dziś <span>liturgia.wiara.pl →</span></a>
+        <a href="https://biblia.deon.pl/" target="_blank" rel="noopener">Pismo Święte <span>Biblia Tysiąclecia →</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="rozaniec">
+  <div class="top"><h1>Różaniec</h1><p>Wybierz tajemnice. Lektor poprowadzi Cię paciorek po paciorku.</p></div>
+  <div class="sets" id="sets"></div>
+</section>
+
+<section class="view" id="modlitwy">
+  <div class="top"><h1>Modlitwy</h1><p>Dotknij, aby przeczytać lub odsłuchać.</p></div>
+  <div class="plist" id="plist"></div>
+</section>
+
+<section class="view" id="ustawienia">
+  <div class="top"><h1>Ustawienia</h1><p>Zapisywane tylko na tym telefonie.</p></div>
+  <div class="wrap">
+    <div class="card">
+      <p class="k">Ty</p>
+      <div class="set-row"><label for="sName">Imię do powitania</label><input class="inp" id="sName" style="max-width:180px" maxlength="24" placeholder="Twoje imię"></div>
+    </div>
+    <div class="card">
+      <p class="k">Lektor</p>
+      <p class="small mute" id="audInfo" style="margin:0 0 12px"></p>
+      <div><label for="sRate">Tempo: <b id="rateV">1.00×</b></label><input type="range" id="sRate" min="0.75" max="1.25" step="0.05"></div>
+      <div style="margin-top:14px"><label>Sposób modlitwy</label>
+        <div class="seg" id="sMode"><button data-m="full">Lektor czyta całość</button><button data-m="resp">Lektor prowadzi, ja odpowiadam</button><button data-m="silent">Bez głosu</button></div>
+      </div>
+      <div class="set-row" style="margin-top:10px"><label>Cicha muzyka w tle</label><button class="tog" id="sMusic" role="switch" aria-label="Muzyka w tle"></button></div>
+      <div class="set-row"><label>Obrazy w modlitwie</label><button class="tog" id="sArt" role="switch" aria-label="Obrazy w modlitwie"></button></div>
+      <details style="margin-top:8px"><summary class="small mute">Głos zapasowy (dla tekstów bez nagrania)</summary>
+        <select class="inp" id="sVoice" style="margin-top:8px"></select>
+        <p class="small mute" style="margin:8px 0 0">Używany tylko do Twoich intencji i tekstów, które nie mają nagrania.</p>
+      </details>
+      <button class="btn ghost" id="sTest" style="margin-top:12px"><span>Posłuchaj próbki</span></button>
+    </div>
+    <div class="card">
+      <p class="k">Przypomnienie o różańcu</p>
+      <div class="set-row"><label for="sRem">Codziennie o</label><input type="time" class="inp" id="sRem"></div>
+      <p class="small mute" style="margin:4px 0 12px">Po tej godzinie aplikacja przypomni na ekranie głównym, jeśli różaniec nie jest jeszcze odmówiony. Żeby telefon sam przypomniał, dodaj stałe wydarzenie do kalendarza (działa też z Kalendarzem iPhone po podłączeniu konta Google):</p>
+      <div class="row"><a class="btn" id="gcal" target="_blank" rel="noopener">Dodaj do Kalendarza Google</a></div>
+    </div>
+    <div class="card">
+      <p class="k">O aplikacji</p>
+      <p class="small mute" style="margin:0">Światło — prywatna aplikacja modlitewna dla naszej rodziny. Obrazy to dzieła dawnych mistrzów w domenie publicznej, z otwartych zbiorów The Met, National Gallery of Art i Art Institute of Chicago. Teksty modlitw są tradycyjne; „Słowo na dziś” jest w prostym przekładzie z odnośnikiem do Pisma Świętego.</p>
+      <button class="btn ghost" id="sReset" style="margin-top:14px">Wyczyść historię modlitw</button>
+    </div>
+  </div>
+</section>
+
+<nav><div class="in">
+  <a href="#dzis" data-v="dzis"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>Dziś</a>
+  <a href="#rozaniec" data-v="rozaniec"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="9" r="6.5" stroke-dasharray="1.2 2.6"/><path d="M12 15.5v3M12 18v4M10 19.6h4"/></svg>Różaniec</a>
+  <a href="#modlitwy" data-v="modlitwy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5c-.8 0-1.5-.7-1.5-1.5zM20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5z"/><path d="M16.5 7.5v5M14.8 9.2h3.4" stroke-linecap="round"/></svg>Modlitwy</a>
+  <a href="#ustawienia" data-v="ustawienia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2.2"/><circle cx="10" cy="17" r="2.2"/></svg>Ustawienia</a>
+</div></nav>
+
+<div id="player" role="dialog" aria-label="Modlitwa z lektorem">
+  <div id="pArt"></div>
+  <div class="pw">
+    <div class="ptop">
+      <button class="ib" id="pClose" aria-label="Zamknij"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <div class="t"><b id="pTitle">Różaniec</b><small id="pSec">Wprowadzenie</small></div>
+      <span style="width:44px"></span>
+    </div>
+    <div class="gap" id="pGap"><div id="pBeads"></div><div class="gcred" id="pCred"></div></div>
+    <div class="dec" id="pDec"></div>
+    <div id="pText"></div>
+    <div class="prog"><i id="pProg"></i></div>
+    <div class="ctr">
+      <button class="ib" id="pPrev" aria-label="Poprzednia modlitwa"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2v14H6zM20 5v14L9.5 12z"/></svg></button>
+      <button class="play" id="pPlay" aria-label="Odtwarzaj"></button>
+      <button class="ib" id="pNext" aria-label="Następna modlitwa"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 5h2v14h-2zM4 5v14l10.5-7z"/></svg></button>
+    </div>
+    <div class="pills">
+      <button class="pill" id="pMode"></button>
+      <button class="pill" id="pRate"></button>
+      <button class="pill" id="pMusic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>Muzyka</button>
+      <button class="pill" id="pArtT"></button>
+    </div>
+  </div>
+  <div id="pDone"><div><h2>Bóg zapłać</h2><p id="pDoneT"></p><button class="btn" id="pDoneB" style="background:#f4f1e9;color:#0b1226">Zakończ</button></div></div>
+</div>
+
+<div id="sheet"><div class="s" role="dialog" aria-label="Modlitwa"><div class="sh" id="shImg"></div><div class="sb"><h2 id="shT"></h2><div class="txt" id="shX"></div><div class="row" style="margin-top:20px"><button class="btn" id="shPlay"><span>Odsłuchaj</span></button><button class="btn ghost" id="shClose">Zamknij</button></div></div></div></div>
+<div class="toast" id="toast"></div>
+<script>window.AUDIO_CLIPS=["chwala_a", "chwala_b", "dlajego_a", "dlajego_b", "fatima_a", "fatima_b", "lib_aniele", "lib_aniol", "lib_chwala", "lib_fatima", "lib_michal", "lib_obrona", "lib_odpocz", "lib_ojcze", "lib_ufam", "lib_wierze", "lib_witaj", "lib_zal", "lib_zdrowas", "lib_znak", "m_bolesne_0", "m_bolesne_1", "m_bolesne_2", "m_bolesne_3", "m_bolesne_4", "m_chwalebne_0", "m_chwalebne_1", "m_chwalebne_2", "m_chwalebne_3", "m_chwalebne_4", "m_radosne_0", "m_radosne_1", "m_radosne_2", "m_radosne_3", "m_radosne_4", "m_swiatla_0", "m_swiatla_1", "m_swiatla_2", "m_swiatla_3", "m_swiatla_4", "note0", "note1", "note2", "ojcze_a", "ojcze_b", "przedw_a", "przedw_b", "swiety_a", "swiety_b", "ufam_a", "ufam_b", "v0", "v1", "v10", "v11", "v12", "v13", "v14", "v15", "v16", "v17", "v18", "v19", "v2", "v20", "v21", "v22", "v23", "v24", "v25", "v26", "v27", "v28", "v29", "v3", "v30", "v31", "v32", "v4", "v5", "v6", "v7", "v8", "v9", "wierze_a", "wierze_b", "witaj_a", "witaj_b", "zdrowas_a", "zdrowas_b", "znak_a", "znak_b"];</script>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LS={get(k,d){try{const v=localStorage.getItem('swiatlo.'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('swiatlo.'+k,JSON.stringify(v))}catch(e){}}};
+const S=Object.assign({voice:'',rate:1,mode:'full',music:false,art:true,name:'',rem:'20:00',intents:[]},LS.get('settings',{}));
+const save=()=>LS.set('settings',S);
+const pad=n=>String(n).padStart(2,'0');
+const ymd=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const NOW=new Date(),TODAY=ymd(NOW);
+const DAYS=['Niedziela','Poniedziałek','Wtorek','Środa','Czwartek','Piątek','Sobota'];
+const MON=['stycznia','lutego','marca','kwietnia','maja','czerwca','lipca','sierpnia','września','października','listopada','grudnia'];
+const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),2600)};
+
+/* ---------- OBRAZY (domena publiczna) ---------- */
+const MUS={met:'The Met',nga:'National Gallery of Art',aic:'Art Institute of Chicago'};
+const ART={
+ r1:['Zwiastowanie','Philippe de Champaigne','ok. 1644','met',30],r2:['Nawiedzenie','Piero di Cosimo','ok. 1489','nga',30],r3:['Pokłon pasterzy','Giovanni Girolamo Savoldo','lata 30. XVI w.','nga',40],r4:['Ofiarowanie w świątyni','Mistrz Pokłonu Trzech Króli z Prado','ok. 1470','nga',40],r5:['Jezus wśród nauczycieli','Mistrz Królów Katolickich','ok. 1496','nga',45],
+ l1:['Chrzest Chrystusa','Juan de Flandes','ok. 1510','nga',30],l2:['Wesele w Kanie','Juan de Flandes','ok. 1500','met',40],l3:['Chrystus przyjmujący dzieci','Sébastien Bourdon','XVII w.','aic',40],l4:['Chrystus Zbawiciel','Correggio','ok. 1515','nga',25],l5:['Ostatnia Wieczerza','Sebastiano Ricci','1713','nga',45],
+ b1:['Modlitwa w Ogrójcu','Rafael','ok. 1504','met',35],b2:['Biczowanie','Bachiacca','ok. 1513','nga',35],b3:['Matka Bolesna i Chrystus w koronie cierniowej','Dieric Bouts','XV w.','met',30],b4:['Chrystus niosący krzyż','Sebastiano del Piombo','XVI w.','aic',30],b5:['Ukrzyżowanie','Bartolomé Esteban Murillo','ok. 1675','met',25],
+ c1:['Zmartwychwstanie','Perugino','ok. 1500','met',40],c2:['Wniebowstąpienie','Johann Koerbecke','1456','nga',25],c3:['Zesłanie Ducha Świętego','warsztat Bernarda van Orleya','XVI w.','aic',20],c4:['Wniebowzięcie','Nicolas Poussin','ok. 1631','nga',30],c5:['Koronacja Matki Bożej','Annibale Carracci','po 1595','met',30],
+ k:['Chrystus błogosławiący','Andrea Solario','ok. 1524','met',22],
+ d0:['Madonna z Dzieciątkiem','Tycjan','ok. 1508','met',40],d1:['Madonna z Dzieciątkiem','Giovanni Bellini','lata 80. XV w.','met',30],d2:['Madonna z Dzieciątkiem','Bartolomé Esteban Murillo','lata 70. XVII w.','met',30],d3:['Młoda Maryja','Francisco de Zurbarán','ok. 1632','met',40],d4:['Święta Rodzina z aniołami','Sebastiano Ricci','ok. 1700','met',35],d5:['Święta Rodzina','Nicolas Poussin','ok. 1627','met',45],d6:['Pokłon Trzech Króli','Giovanni Battista Tiepolo','lata 50. XVIII w.','met',45],d7:['Pokłon Trzech Króli','Hugo van der Goes','XV w.','met',35],d8:['Opłakiwanie','Domenichino','1603','met',40],d9:['Pietà','Carlo Crivelli','1476','met',40],d10:['Święty Michał Archanioł','Ignacio de Ries','lata 40. XVII w.','met',25],d12:['Chrystus błogosławiący','Gerard David','ok. 1500','met',35],d13:['Madonna z Dzieciątkiem','Andrea del Verrocchio','ok. 1470','met',30],d15:['Ucieczka do Egiptu','Carlo Maratti','ok. 1664','met',50]
+};
+const img=(k,cls='')=>`<img class="${cls}" src="img/${k}.jpg" alt="${esc(ART[k][0])}, ${esc(ART[k][1])}" style="object-position:50% ${ART[k][4]}%" loading="lazy" onload="this.classList.add('ld')">`;
+const cred=k=>`${ART[k][0]} · ${ART[k][1]}, ${ART[k][2]} · ${MUS[ART[k][3]]}`;
+
+/* ---------- MODLITWY ---------- */
+const ZM_A='Zdrowaś Maryjo, łaski pełna, Pan z Tobą, błogosławionaś Ty między niewiastami i błogosławiony owoc żywota Twojego, Jezus.';
+const ZM_B='Święta Maryjo, Matko Boża, módl się za nami grzesznymi teraz i w godzinę śmierci naszej. Amen.';
+const PR={
+ znak:{t:'Znak krzyża',a:'W imię Ojca i Syna, i Ducha Świętego.',b:'Amen.'},
+ wierze:{t:'Wierzę w Boga',a:'Wierzę w Boga, Ojca wszechmogącego, Stworzyciela nieba i ziemi. I w Jezusa Chrystusa, Syna Jego jedynego, Pana naszego, który się począł z Ducha Świętego, narodził się z Maryi Panny, umęczon pod Ponckim Piłatem, ukrzyżowan, umarł i pogrzebion.',b:'Zstąpił do piekieł, trzeciego dnia zmartwychwstał. Wstąpił na niebiosa, siedzi po prawicy Boga Ojca wszechmogącego. Stamtąd przyjdzie sądzić żywych i umarłych. Wierzę w Ducha Świętego, święty Kościół powszechny, świętych obcowanie, grzechów odpuszczenie, ciała zmartwychwstanie, żywot wieczny. Amen.'},
+ ojcze:{t:'Ojcze nasz',a:'Ojcze nasz, któryś jest w niebie, święć się imię Twoje, przyjdź królestwo Twoje, bądź wola Twoja jako w niebie, tak i na ziemi.',b:'Chleba naszego powszedniego daj nam dzisiaj i odpuść nam nasze winy, jako i my odpuszczamy naszym winowajcom. I nie wódź nas na pokuszenie, ale nas zbaw ode złego. Amen.'},
+ zdrowas:{t:'Zdrowaś Maryjo',a:ZM_A,b:ZM_B},
+ chwala:{t:'Chwała Ojcu',a:'Chwała Ojcu i Synowi, i Duchowi Świętemu.',b:'Jak była na początku, teraz i zawsze, i na wieki wieków. Amen.'},
+ fatima:{t:'O mój Jezu',a:'O mój Jezu, przebacz nam nasze grzechy, zachowaj nas od ognia piekielnego,',b:'zaprowadź wszystkie dusze do nieba i dopomóż szczególnie tym, którzy najbardziej potrzebują Twojego miłosierdzia.'},
+ witaj:{t:'Witaj, Królowo',a:'Witaj, Królowo, Matko miłosierdzia, życie, słodyczy i nadziejo nasza, witaj! Do Ciebie wołamy wygnańcy, synowie Ewy, do Ciebie wzdychamy, jęcząc i płacząc na tym łez padole. Przeto, Orędowniczko nasza, one miłosierne oczy Twoje na nas zwróć, a Jezusa, błogosławiony owoc żywota Twojego, po tym wygnaniu nam okaż. O łaskawa, o litościwa, o słodka Panno Maryjo! Módl się za nami, święta Boża Rodzicielko.',b:'Abyśmy się stali godnymi obietnic Chrystusowych.'},
+ przedw:{t:'Ojcze Przedwieczny',a:'Ojcze Przedwieczny, ofiaruję Ci Ciało i Krew, Duszę i Bóstwo najmilszego Syna Twojego, a Pana naszego, Jezusa Chrystusa,',b:'na przebłaganie za grzechy nasze i całego świata.'},
+ dlajego:{t:'Dla Jego bolesnej męki',a:'Dla Jego bolesnej męki',b:'miej miłosierdzie dla nas i całego świata.'},
+ swiety:{t:'Święty Boże',a:'Święty Boże, Święty Mocny, Święty Nieśmiertelny,',b:'zmiłuj się nad nami i nad całym światem.'},
+ ufam:{t:'Jezu, ufam Tobie',a:'Jezu, ufam Tobie.',b:'Jezu, ufam Tobie. Jezu, ufam Tobie.'}
+};
+const NOTES=['O wzrost wiary.','O umocnienie nadziei.','O rozpalenie miłości.'];
+const LIB=[
+ {g:'Codzienne',items:[
+  {id:'znak',t:'Znak krzyża',a:'d12',x:'W imię Ojca i Syna, i Ducha Świętego. Amen.'},
+  {id:'ojcze',t:'Ojcze nasz',a:'l4',x:PR.ojcze.a+' '+PR.ojcze.b},
+  {id:'zdrowas',t:'Zdrowaś Maryjo',a:'r1',x:ZM_A+' '+ZM_B},
+  {id:'chwala',t:'Chwała Ojcu',a:'c5',x:PR.chwala.a+' '+PR.chwala.b},
+  {id:'wierze',t:'Wierzę w Boga',a:'c1',x:PR.wierze.a+' '+PR.wierze.b},
+  {id:'aniele',t:'Aniele Boży',a:'d4',x:'Aniele Boży, stróżu mój,\nTy zawsze przy mnie stój.\nRano, wieczór, we dnie, w nocy\nbądź mi zawsze ku pomocy.\nStrzeż duszy, ciała mego\ni zaprowadź mnie do żywota wiecznego. Amen.'},
+  {id:'zal',t:'Akt żalu',a:'b1',x:'Ach, żałuję za me złości\njedynie dla Twej miłości.\nBądź miłościw mnie grzesznemu,\ndla Ciebie odpuść bliźniemu.'}]},
+ {g:'Do Matki Bożej',items:[
+  {id:'obrona',t:'Pod Twoją obronę',a:'d1',x:'Pod Twoją obronę uciekamy się, święta Boża Rodzicielko, naszymi prośbami racz nie gardzić w potrzebach naszych, ale od wszelakich złych przygód racz nas zawsze wybawiać, Panno chwalebna i błogosławiona. O Pani nasza, Orędowniczko nasza, Pośredniczko nasza, Pocieszycielko nasza. Z Synem swoim nas pojednaj, Synowi swojemu nas polecaj, swojemu Synowi nas oddawaj. Amen.'},
+  {id:'aniol',t:'Anioł Pański',a:'r1',x:'Anioł Pański zwiastował Pannie Maryi.\n<em>I poczęła z Ducha Świętego.</em>\nZdrowaś Maryjo…\n\nOto ja, służebnica Pańska.\n<em>Niech mi się stanie według słowa twego.</em>\nZdrowaś Maryjo…\n\nA Słowo ciałem się stało.\n<em>I zamieszkało między nami.</em>\nZdrowaś Maryjo…\n\nMódl się za nami, święta Boża Rodzicielko.\n<em>Abyśmy się stali godnymi obietnic Chrystusowych.</em>\n\nMódlmy się: Łaskę Twoją, prosimy Cię, Panie, racz wlać w serca nasze, abyśmy, którzy za zwiastowaniem anielskim wcielenie Chrystusa, Syna Twego, poznali, przez mękę Jego i krzyż do chwały zmartwychwstania byli doprowadzeni. Przez Chrystusa, Pana naszego. Amen.'},
+  {id:'witaj',t:'Witaj, Królowo',a:'c4',x:PR.witaj.a+' <em>'+PR.witaj.b+'</em>'}]},
+ {g:'Opieka i miłosierdzie',items:[
+  {id:'michal',t:'Do św. Michała Archanioła',a:'d10',x:'Święty Michale Archaniele, wspomagaj nas w walce, a przeciw niegodziwości i zasadzkom złego ducha bądź naszą obroną. Oby go Bóg pogromić raczył, pokornie o to prosimy, a Ty, Wodzu niebieskich zastępów, szatana i inne duchy złe, które na zgubę dusz krążą po tym świecie, mocą Bożą strąć do piekła. Amen.'},
+  {id:'fatima',t:'O mój Jezu',a:'b4',x:PR.fatima.a+' '+PR.fatima.b},
+  {id:'ufam',t:'Jezu, ufam Tobie',a:'k',x:'Jezu, ufam Tobie.'},
+  {id:'odpocz',t:'Wieczny odpoczynek',a:'d9',x:'Wieczny odpoczynek racz im dać, Panie,\n<em>a światłość wiekuista niechaj im świeci.</em>\nNiech odpoczywają w pokoju wiecznym.\n<em>Amen.</em>'}]}
+];
+const LIBI={};LIB.forEach(g=>g.items.forEach(p=>LIBI[p.id]=p));
+const libSpeech=p=>p.x.replace(/<[^>]+>/g,'').replace(/Zdrowaś Maryjo…/g,ZM_A+' '+ZM_B).replace(/\n+/g,' ');
+
+/* ---------- TAJEMNICE ---------- */
+const MYST={
+ radosne:{c:'r',name:'Tajemnice radosne',adj:'radosna',days:'Poniedziałek i sobota',cover:'r3',list:[
+  {t:'Zwiastowanie Najświętszej Maryi Pannie',ref:'Łk 1,26–38',med:'Anioł przychodzi do Maryi w zwyczajnym domu w Nazarecie. Ona słucha, pyta i odpowiada Bogu: tak. Poproś o serce, które przyjmuje Boży plan, nawet gdy go nie rozumie.',fruit:'pokora'},
+  {t:'Nawiedzenie świętej Elżbiety',ref:'Łk 1,39–56',med:'Maryja nie zatrzymuje radości dla siebie. Wyrusza w drogę, żeby pomóc krewnej. Pomyśl, komu z bliskich możesz dziś po prostu pomóc.',fruit:'miłość bliźniego'},
+  {t:'Narodzenie Pana Jezusa',ref:'Łk 2,1–20',med:'Bóg przychodzi jako małe dziecko, w ubogiej stajni, witany przez pasterzy. Nie potrzebuje bogactwa — tylko otwartego serca.',fruit:'ubóstwo ducha'},
+  {t:'Ofiarowanie Pana Jezusa w świątyni',ref:'Łk 2,22–38',med:'Maryja i Józef zanoszą Jezusa do świątyni i oddają Go Bogu. Symeon i Anna rozpoznają w Nim Zbawiciela. Oddaj Bogu to, co masz najcenniejsze.',fruit:'posłuszeństwo Bogu'},
+  {t:'Znalezienie Pana Jezusa w świątyni',ref:'Łk 2,41–52',med:'Trzy dni szukania i niepokoju kończą się radością. Gdy zgubisz Boga, szukaj Go dalej — On czeka w domu Ojca.',fruit:'gorliwe szukanie Boga'}]},
+ swiatla:{c:'l',name:'Tajemnice światła',adj:'światła',days:'Czwartek',cover:'l1',list:[
+  {t:'Chrzest Pana Jezusa w Jordanie',ref:'Mt 3,13–17',med:'Niebo się otwiera, a Ojciec mówi: To jest mój Syn umiłowany. Przez chrzest Ty także jesteś umiłowanym dzieckiem Boga.',fruit:'wierność łasce chrztu'},
+  {t:'Objawienie się Pana Jezusa na weselu w Kanie',ref:'J 2,1–11',med:'Maryja zauważa, że zabrakło wina, i mówi sługom: zróbcie wszystko, cokolwiek wam powie. Powierz Jej to, czego brakuje w Twoim domu.',fruit:'zaufanie Maryi'},
+  {t:'Głoszenie Królestwa Bożego i wzywanie do nawrócenia',ref:'Mk 1,14–15',med:'Jezus mówi, że czas się wypełnił i że trzeba uwierzyć Ewangelii. Nawrócenie to codzienny, cichy powrót do Niego.',fruit:'nawrócenie'},
+  {t:'Przemienienie Pańskie na górze Tabor',ref:'Łk 9,28–36',med:'Uczniowie widzą Jezusa jaśniejącego chwałą i słyszą głos Ojca: Jego słuchajcie. Pozwól, by Boże światło przemieniało Twoją codzienność.',fruit:'pragnienie świętości'},
+  {t:'Ustanowienie Eucharystii',ref:'Łk 22,14–20',med:'Podczas Ostatniej Wieczerzy Jezus daje siebie w chlebie i winie. Zostaje z nami na zawsze w każdej Mszy Świętej.',fruit:'miłość do Eucharystii'}]},
+ bolesne:{c:'b',name:'Tajemnice bolesne',adj:'bolesna',days:'Wtorek i piątek',cover:'b1',list:[
+  {t:'Modlitwa Pana Jezusa w Ogrójcu',ref:'Łk 22,39–46',med:'W ciemności i lęku Jezus modli się do Ojca: nie moja wola, lecz Twoja niech się stanie. Oddaj Mu swój niepokój.',fruit:'żal za grzechy'},
+  {t:'Biczowanie Pana Jezusa',ref:'J 19,1',med:'Jezus w milczeniu przyjmuje ból zadany przez innych. Cierpi także za nasze słabości i grzechy.',fruit:'umartwienie'},
+  {t:'Cierniem ukoronowanie Pana Jezusa',ref:'Mt 27,27–31',med:'Żołnierze wyśmiewają Króla i wkładają Mu koronę z cierni. On znosi upokorzenie z miłości do nas.',fruit:'pokora serca'},
+  {t:'Dźwiganie krzyża',ref:'J 19,16–17',med:'Jezus niesie krzyż, upada i wstaje. Szymon pomaga Mu w drodze. Pomyśl o krzyżach, które niosą Twoi bliscy.',fruit:'cierpliwość w cierpieniu'},
+  {t:'Ukrzyżowanie i śmierć Pana Jezusa',ref:'Łk 23,33–46',med:'Z krzyża Jezus przebacza oprawcom i oddaje nam swoją Matkę. Jego miłość jest silniejsza niż śmierć.',fruit:'miłość do Jezusa ukrzyżowanego'}]},
+ chwalebne:{c:'c',name:'Tajemnice chwalebne',adj:'chwalebna',days:'Środa i niedziela',cover:'c1',list:[
+  {t:'Zmartwychwstanie Pana Jezusa',ref:'Mk 16,1–7',med:'Grób jest pusty. Jezus żyje i zwyciężył śmierć. Żadna ciemność w Twoim życiu nie ma ostatniego słowa.',fruit:'wiara'},
+  {t:'Wniebowstąpienie Pana Jezusa',ref:'Dz 1,6–11',med:'Jezus wraca do Ojca, ale obiecuje, że będzie z nami aż do końca świata. Niebo jest naszym prawdziwym domem.',fruit:'nadzieja'},
+  {t:'Zesłanie Ducha Świętego',ref:'Dz 2,1–13',med:'Duch Święty zstępuje na Maryję i apostołów jak ogień. Zamienia ich lęk w odwagę i radość.',fruit:'dary Ducha Świętego'},
+  {t:'Wniebowzięcie Najświętszej Maryi Panny',ref:'Ap 12,1',med:'Maryja zostaje wzięta do nieba z duszą i ciałem. To obietnica dla nas wszystkich: Bóg chce nas mieć u siebie.',fruit:'łaska dobrej śmierci'},
+  {t:'Ukoronowanie Najświętszej Maryi Panny na Królową nieba i ziemi',ref:'Ap 12,1',med:'Maryja jest Królową, która służy i nieustannie wstawia się za nami. Oddaj Jej całą swoją rodzinę.',fruit:'ufność w opiekę Maryi'}]}
+};
+const ORD=['pierwsza','druga','trzecia','czwarta','piąta'];
+const BYDAY=['chwalebne','radosne','bolesne','chwalebne','swiatla','bolesne','radosne'];
+const mText=(set,d)=>{const M=MYST[set],m=M.list[d];return `Tajemnica ${ORD[d]} ${M.adj}: ${m.t}. ${m.med} Owoc tajemnicy: ${m.fruit}.`};
+
+/* ---------- SŁOWO NA DZIŚ ---------- */
+const VERSES=[
+ ['Ps 23,1','Pan prowadzi mnie jak dobry pasterz — przy Nim niczego mi nie zabraknie.'],['J 14,27','Zostawiam wam pokój, mój pokój wam daję. Niech wasze serca się nie lękają.'],['Mt 11,28','Przyjdźcie do Mnie wszyscy zmęczeni i obciążeni, a Ja dam wam odpoczynek.'],['Iz 41,10','Nie bój się, bo jestem z tobą. Umocnię cię i podtrzymam swoją ręką.'],['Flp 4,13','Wszystko mogę w Tym, który daje mi siłę.'],['1 J 4,16','Bóg jest miłością. Kto trwa w miłości, trwa w Bogu, a Bóg w nim.'],['Mt 28,20','Ja jestem z wami przez wszystkie dni, aż do końca świata.'],['Łk 1,37','Dla Boga nie ma nic niemożliwego.'],['Ps 46,11','Zatrzymajcie się i zobaczcie, że Ja jestem Bogiem.'],['Rz 8,28','Tym, którzy kochają Boga, wszystko pomaga do dobrego.'],['J 8,12','Ja jestem światłem świata. Kto idzie za Mną, nie będzie chodził w ciemności.'],['Ps 118,24','Oto dzień, który dał nam Pan — cieszmy się nim i radujmy.'],['Mt 6,34','Nie martwcie się o jutro. Jutro samo zatroszczy się o siebie.'],['1 Kor 13,4','Miłość jest cierpliwa i życzliwa. Nie zazdrości i nie szuka poklasku.'],['Jr 29,11','Mam wobec was plany pokoju, a nie nieszczęścia — chcę dać wam przyszłość i nadzieję.'],['Łk 1,38','Oto ja, służebnica Pańska. Niech mi się stanie według Twojego słowa.'],['J 2,5','Zróbcie wszystko, cokolwiek wam powie.'],['Ps 27,1','Pan jest moim światłem i ratunkiem — kogo miałbym się bać?'],['Mt 5,8','Szczęśliwi ludzie czystego serca, bo oni zobaczą Boga.'],['Mk 9,24','Wierzę, Panie — pomóż mi, gdy brakuje mi wiary.'],['J 15,9','Jak Ojciec Mnie ukochał, tak i Ja was ukochałem. Trwajcie w mojej miłości.'],['Iz 43,1','Nie lękaj się, wezwałem cię po imieniu — jesteś mój.'],['Ps 139,14','Dziękuję Ci, Boże, że stworzyłeś mnie tak cudownie.'],['Mt 7,7','Proście, a otrzymacie. Szukajcie, a znajdziecie. Pukajcie, a otworzą wam.'],['2 Kor 12,9','Wystarczy ci mojej łaski — moja moc najpełniej działa w słabości.'],['Łk 6,36','Bądźcie miłosierni, tak jak wasz Ojciec jest miłosierny.'],['Ps 34,9','Skosztujcie i zobaczcie, jak dobry jest Pan.'],['J 11,25','Ja jestem zmartwychwstaniem i życiem. Kto we Mnie wierzy, będzie żył.'],['Kol 3,14','Ponad wszystko załóżcie miłość — ona wszystko łączy w jedno.'],['Hbr 13,8','Jezus Chrystus jest ten sam wczoraj, dziś i na wieki.'],['Rz 12,12','Cieszcie się nadzieją, bądźcie cierpliwi w trudnościach i wytrwali w modlitwie.'],['Iz 9,1','Naród, który chodził w ciemności, zobaczył wielkie światło.'],['Łk 2,10','Nie bójcie się — przynoszę wam radość wielką dla całego ludu.']
+];
+
+/* ---------- KALENDARZ LITURGICZNY ---------- */
+function easter(y){const a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),mo=Math.floor((h+l-7*m+114)/31),da=(h+l-7*m+114)%31+1;return new Date(y,mo-1,da)}
+const addD=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
+function season(d0){
+ const d=new Date(d0.getFullYear(),d0.getMonth(),d0.getDate()),y=d.getFullYear();
+ const c24=new Date(y,11,24),adv4=addD(c24,-c24.getDay()),adv1=addD(adv4,-21);
+ const j6=new Date(y,0,6),bapt=addD(j6,7-j6.getDay());
+ const E=easter(y),ash=addD(E,-46),pent=addD(E,49);
+ const sun=d.getDay()===0,R=['I','II','III','IV','V','VI','VII'];
+ if(d>=adv1&&d<new Date(y,11,25)){const n=Math.floor((d-adv1)/864e5/7);return{key:'advent',name:sun?`${R[n]} Niedziela Adwentu`:'Adwent',col:'#9b6fd0'}}
+ if(d>=new Date(y,11,25)||d<=bapt)return{key:'christmas',name:(d.getMonth()===11&&d.getDate()===25)?'Boże Narodzenie':'Okres Bożego Narodzenia',col:'#f0d27a'};
+ if(d>=ash&&d<E){const n=Math.floor((d-addD(ash,4))/864e5/7);return{key:'lent',name:+d===+ash?'Środa Popielcowa':(+d===+addD(E,-7)?'Niedziela Palmowa':(sun&&n>=0&&n<5?`${R[n]} Niedziela Wielkiego Postu`:'Wielki Post')),col:'#9b6fd0'}}
+ if(d>=E&&d<=pent)return{key:'easter',name:+d===+E?'Zmartwychwstanie Pańskie':(+d===+pent?'Zesłanie Ducha Świętego':'Okres wielkanocny'),col:'#f6e7b0'};
+ return{key:d.getDay()===6?'marian':'ordinary',name:sun?'Niedziela · okres zwykły':(d.getDay()===6?'Sobota maryjna':'Okres zwykły'),col:'#6fb07a'}
+}
+const SEAS=season(NOW);
+const POOL={advent:['r1','d13','r2','d1','d3','d2','d0','d15'],christmas:['r3','d7','d6','d4','d15','d5','d0','r4'],lent:['b1','b4','b3','b5','d8','d9','b2','k'],easter:['c1','c2','c3','k','d12','l4','c4'],marian:['d1','d13','d2','c4','c5','d3','d0','r1'],ordinary:['l1','l2','l3','d12','d4','d5','d10','k','l4','l5','d0','r5']};
+const doy=Math.floor((NOW-new Date(NOW.getFullYear(),0,0))/864e5);
+const DAYART=POOL[SEAS.key][doy%POOL[SEAS.key].length];
+
+/* ---------- HISTORIA ---------- */
+let prayed=LS.get('prayed',[]);
+const prayedToday=()=>prayed.includes(TODAY);
+function markPrayed(){if(!prayedToday()){prayed.push(TODAY);prayed=prayed.slice(-400);LS.set('prayed',prayed)}}
+function streak(){let n=0,d=new Date(NOW);if(!prayed.includes(ymd(d)))d=addD(d,-1);while(prayed.includes(ymd(d))){n++;d=addD(d,-1)}return n}
+
+/* ---------- DZIŚ ---------- */
+function renderHome(){
+ const h=NOW.getHours();
+ const hero=$('#hero');hero.querySelectorAll('img').forEach(i=>i.remove());hero.insertAdjacentHTML('afterbegin',img(DAYART,'paint'));
+ $('#hcred').innerHTML=`<b>${esc(ART[DAYART][0])}</b>${esc(ART[DAYART][1])}, ${esc(ART[DAYART][2])}`;
+ $('#hi').textContent=(h<5?'Dobranoc':h<18?'Dzień dobry':'Dobry wieczór')+(S.name?', '+S.name:'');
+ $('#hdate').textContent=`${DAYS[NOW.getDay()]}, ${NOW.getDate()} ${MON[NOW.getMonth()]}`;
+ $('#hseason').innerHTML=`<i style="background:${SEAS.col}"></i>${esc(SEAS.name)}`;
+ const k=BYDAY[NOW.getDay()],M=MYST[k];
+ $('#tdName').textContent=M.name;$('#tdArt').innerHTML=img(M.c+'1','paint');
+ $('#tdList').innerHTML=M.list.map((m,i)=>`<li><b>${i+1}</b><span>${esc(m.t)}</span></li>`).join('');
+ const pr=LS.get('prog',null),cont=pr&&pr.date===TODAY&&pr.kind===k&&pr.idx>2;
+ $('#tdBtn span').textContent=prayedToday()?'Odmów jeszcze raz':cont?'Kontynuuj modlitwę':'Rozpocznij z lektorem';
+ $('#tdRestart').hidden=!cont||prayedToday();
+ $('#tdK').textContent=prayedToday()?'Dzisiejszy różaniec · odmówiony':'Dzisiejszy różaniec';
+ const vi=doy%VERSES.length,v=VERSES[vi];
+ $('#vText').textContent=v[1];$('#vRef').textContent=`${v[0]} · w prostym przekładzie`;
+ $('#vPlay').onclick=()=>playOnce('v'+vi,v[1],$('#vPlay'));
+ $('#stN').textContent=streak();
+ const mon=addD(NOW,-((NOW.getDay()+6)%7)),L=['pn','wt','śr','cz','pt','sb','nd'];
+ $('#week').innerHTML=L.map((l,i)=>{const d=addD(mon,i),s=ymd(d);return `<div class="${prayed.includes(s)?'y':''} ${s===TODAY?'t':''}">${l}<span>${d.getDate()}</span></div>`}).join('');
+ const [rh,rm]=S.rem.split(':').map(Number);
+ $('#banner').classList.toggle('on',!prayedToday()&&(h>rh||(h===rh&&NOW.getMinutes()>=rm)));
+ $('#quick').innerHTML=[['koronka','Koronka','Godzina Miłosierdzia, 15:00','k','go'],['aniol','Anioł Pański','W południe','r1','pr'],['obrona','Pod Twoją obronę','Za rodzinę','d1','pr'],['aniele','Aniele Boży','Na dobranoc','d4','pr']].map(([id,t,s,a,ty])=>`<button class="q" data-${ty}="${id}">${img(a)}<b>${t}</b><small>${s}</small></button>`).join('');
+ renderIntents();
+}
+function renderIntents(){$('#intents').innerHTML=S.intents.map((t,i)=>`<li><span>${esc(t)}</span><button class="x" data-del="${i}" aria-label="Usuń intencję"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></li>`).join('')}
+$('#addI').addEventListener('submit',e=>{e.preventDefault();const v=$('#newI').value.trim();if(!v)return;S.intents.push(v);save();$('#newI').value='';renderIntents()});
+$('#intents').addEventListener('click',e=>{const b=e.target.closest('[data-del]');if(!b)return;S.intents.splice(+b.dataset.del,1);save();renderIntents()});
+
+function renderSets(){
+ const tk=BYDAY[NOW.getDay()];
+ $('#sets').innerHTML=Object.entries(MYST).map(([k,M])=>`<div class="set"><div class="art">${img(M.cover,'paint')}<h3>${esc(M.name.replace('Tajemnice ','').replace(/^./,c=>c.toUpperCase()))}</h3>${k===tk?'<span class="tag">Dziś</span>':''}</div><div class="b"><p class="k">${esc(M.days)}</p><ol class="mlist">${M.list.map((m,j)=>`<li><b>${j+1}</b><span>${esc(m.t)}</span></li>`).join('')}</ol><button class="btn" data-go="${k}">Rozpocznij</button></div></div>`).join('')+
+ `<div class="set"><div class="art">${img('k','paint')}<h3>Koronka</h3></div><div class="b"><p class="k">Codziennie, najlepiej o 15:00</p><p class="mute small" style="margin:0 0 14px;flex:1">Koronka do Miłosierdzia Bożego, przekazana przez św. Faustynę. Odmawia się ją na zwykłym różańcu, trwa około 10 minut.</p><button class="btn" data-go="koronka">Rozpocznij</button></div></div>`;
+}
+function renderLib(){$('#plist').innerHTML=LIB.map(g=>`<p class="pg">${esc(g.g)}</p>`+g.items.map(p=>`<button class="pitem" data-pr="${p.id}"><span class="ic">${img(p.a,'ld')}</span><div><b>${esc(p.t)}</b><small>${esc(p.x.replace(/<[^>]+>/g,'').replace(/\n/g,' ').slice(0,60))}…</small></div></button>`).join('')).join('')}
+let shId=null;
+function openSheet(id){const p=LIBI[id];if(!p)return;shId=id;$('#shImg').innerHTML=img(p.a,'ld');$('#shT').textContent=p.t;$('#shX').innerHTML=p.x;$('#sheet').classList.add('on')}
+function closeSheet(){$('#sheet').classList.remove('on');stopOnce()}
+$('#sheet').addEventListener('click',e=>{if(e.target.id==='sheet')closeSheet()});
+$('#shClose').onclick=closeSheet;
+$('#shPlay').onclick=()=>{const p=LIBI[shId];playOnce('lib_'+shId,libSpeech(p),$('#shPlay'))};
+
+/* ---------- LEKTOR: nagrania + głos zapasowy ---------- */
+const AUD=new Set(window.AUDIO_CLIPS||[]);
+const audio=new Audio();audio.preload='auto';
+const synth=window.speechSynthesis||null;let voices=[];
+function loadVoices(){if(!synth)return;voices=synth.getVoices().filter(v=>/^pl/i.test(v.lang));renderVoices()}
+function pickVoice(){return voices.find(v=>v.voiceURI===S.voice)||voices.find(v=>/premium|enhanced|rozszerz|natural|neural|online/i.test(v.name))||voices.find(v=>/zosia|marek|agata|ewa/i.test(v.name))||voices[0]||null}
+function renderVoices(){const sel=$('#sVoice');if(!synth||!voices.length){sel.innerHTML='<option>Brak polskiego głosu systemowego</option>';return}const cur=pickVoice();sel.innerHTML=voices.map(v=>`<option value="${esc(v.voiceURI)}" ${cur&&v.voiceURI===cur.voiceURI?'selected':''}>${esc(v.name)}</option>`).join('')}
+if(synth){loadVoices();synth.onvoiceschanged=loadVoices;setTimeout(loadVoices,800)}
+function chunks(t){const p=t.match(/[^.!?;:]+[.!?;:]*\s*/g)||[t];const out=[];let c='';p.forEach(s=>{if((c+s).length>170&&c){out.push(c.trim());c=s}else c+=s});if(c.trim())out.push(c.trim());return out}
+let runId=0;
+function tts(text,tok){return new Promise(res=>{
+ if(!synth||!text){setTimeout(res,600+text.length*55);return}
+ const parts=chunks(text);let i=0;
+ const next=()=>{if(tok!==runId||i>=parts.length){res();return}
+  const u=new SpeechSynthesisUtterance(parts[i++]),v=pickVoice();
+  if(v){u.voice=v;u.lang=v.lang}else u.lang='pl-PL';
+  u.rate=S.rate;let done=false;const fin=()=>{if(done)return;done=true;clearTimeout(t);next()};
+  const t=setTimeout(fin,3000+u.text.length*120/S.rate);u.onend=fin;u.onerror=fin;try{synth.resume()}catch(e){}synth.speak(u)};
+ next()})}
+function clip(key,text,tok){
+ if(!AUD.has(key))return tts(text,tok);
+ return new Promise(res=>{let done=false;const fin=()=>{if(done)return;done=true;audio.onended=audio.onerror=null;clearInterval(w);res()};
+  audio.onended=fin;audio.onerror=()=>{done=true;audio.onended=audio.onerror=null;clearInterval(w);tts(text,tok).then(res)};
+  const w=setInterval(()=>{if(tok!==runId)fin()},200);
+  audio.src='audio/'+key+'.mp3';audio.playbackRate=S.rate;try{audio.preservesPitch=true}catch(e){}
+  const p=audio.play();if(p&&p.catch)p.catch(()=>{if(!done){done=true;clearInterval(w);tts(text,tok).then(res)}})})}
+function stopAll(){runId++;try{audio.pause()}catch(e){}synth&&synth.cancel()}
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+let onceBtn=null;
+function stopOnce(){stopAll();if(onceBtn){onceBtn.querySelector('span').textContent='Odsłuchaj';onceBtn=null}}
+async function playOnce(key,text,btn){
+ if(onceBtn===btn){stopOnce();return}
+ stopOnce();onceBtn=btn;btn.querySelector('span').textContent='Zatrzymaj';
+ const tok=++runId;await clip(key,text,tok);if(tok===runId&&onceBtn===btn){btn.querySelector('span').textContent='Odsłuchaj';onceBtn=null}
+}
+
+/* ---------- MUZYKA W TLE ---------- */
+let AC=null,amb=null;
+function ambOn(){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();AC.resume();if(amb)return;
+ const g=AC.createGain();g.gain.value=0;const f=AC.createBiquadFilter();f.type='lowpass';f.frequency.value=1000;f.connect(g);g.connect(AC.destination);const os=[];
+ [146.83,220,293.66,369.99,440].forEach((fr,i)=>[-5,5].forEach(dt=>{const o=AC.createOscillator();o.type=i<2?'sine':'triangle';o.frequency.value=fr;o.detune.value=dt;const og=AC.createGain();const base=i<2?.45:.14;og.gain.value=base;const l=AC.createOscillator();l.frequency.value=.04+.025*i+(dt>0?.01:0);const lg=AC.createGain();lg.gain.value=base*.7;l.connect(lg);lg.connect(og.gain);o.connect(og);og.connect(f);o.start();l.start();os.push(o,l)}));
+ g.gain.linearRampToValueAtTime(.045,AC.currentTime+4);amb={g,os}}catch(e){}}
+function ambOff(){if(!amb)return;const{g,os}=amb;amb=null;try{const t=AC.currentTime;g.gain.cancelScheduledValues(t);g.gain.setValueAtTime(g.gain.value,t);g.gain.linearRampToValueAtTime(0,t+1.5);setTimeout(()=>os.forEach(o=>{try{o.stop()}catch(e){}}),1700)}catch(e){}}
+let wl=null;
+async function lockOn(){try{if(navigator.wakeLock&&!wl)wl=await navigator.wakeLock.request('screen')}catch(e){}}
+function lockOff(){try{wl&&wl.release()}catch(e){}wl=null}
+
+/* ---------- KROKI ---------- */
+const st=(k,o)=>Object.assign({type:'prayer',k},o);
+function intro(word){return S.intents.length?[{type:'intent',bead:0,sec:'Wprowadzenie',w:word}]:[]}
+function buildRosary(set){
+ const M=MYST[set],s=[],sec='Wprowadzenie',a0=M.c+'1';
+ s.push(st('znak',{bead:0,sec,art:a0}),...intro('ten różaniec'),st('wierze',{bead:0,sec}),st('ojcze',{bead:1,sec}));
+ NOTES.forEach((n,i)=>s.push(st('zdrowas',{bead:2+i,note:i,cnt:`${i+1} / 3`,sec})));
+ s.push(st('chwala',{bead:5,sec}));
+ M.list.forEach((m,d)=>{const sec=`Dziesiątek ${d+1} z 5`,big=6+d*11,art=M.c+(d+1);
+  s.push({type:'mystery',m,d,set,bead:big,sec,art,dec:d},st('ojcze',{bead:big,sec,m,art,dec:d,pos:0}));
+  for(let i=0;i<10;i++)s.push(st('zdrowas',{bead:big+1+i,cnt:`${i+1} / 10`,sec,m,art,dec:d,pos:i+1}));
+  s.push(st('chwala',{bead:big+10,sec,m,art,dec:d,pos:10}),st('fatima',{bead:big+10,sec,m,art,dec:d,pos:10}))});
+ s.push(st('witaj',{bead:5,sec:'Zakończenie',art:'c5'}),st('znak',{bead:0,sec:'Zakończenie',art:'c5'}));
+ let cur=a0;s.forEach(x=>{if(x.art)cur=x.art;else x.art=cur});return s}
+function buildKoronka(){
+ const s=[],sec='Wprowadzenie';
+ s.push(st('znak',{bead:0,sec}),...intro('tę koronkę'),st('ojcze',{bead:1,sec}),st('zdrowas',{bead:2,sec}),st('wierze',{bead:3,sec}));
+ for(let d=0;d<5;d++){const sec=`Dziesiątek ${d+1} z 5`,big=6+d*11;s.push(st('przedw',{bead:big,sec,dec:d,pos:0}));for(let i=0;i<10;i++)s.push(st('dlajego',{bead:big+1+i,cnt:`${i+1} / 10`,sec,dec:d,pos:i+1}))}
+ for(let i=0;i<3;i++)s.push(st('swiety',{bead:5,cnt:`${i+1} / 3`,sec:'Zakończenie'}));
+ s.push(st('ufam',{bead:5,sec:'Zakończenie'}),st('znak',{bead:0,sec:'Zakończenie'}));
+ s.forEach(x=>x.art='k');return s}
+
+/* ---------- PACIORKI ---------- */
+const BP=(()=>{const a=[{x:150,y:382,cross:1},{x:150,y:346,big:1},{x:150,y:324},{x:150,y:309},{x:150,y:294},{x:150,y:268,medal:1}];
+ for(let i=0;i<55;i++){const ang=(90+13+i*(334/54))*Math.PI/180;a.push({x:150+112*Math.cos(ang),y:140+112*Math.sin(ang),big:i%11===0})}return a})();
+function beads(cur,max){
+ let s=`<svg viewBox="0 0 300 400" aria-hidden="true"><defs><radialGradient id="bgl"><stop offset="0" stop-color="#ffe7a8" stop-opacity=".9"/><stop offset="1" stop-color="#ffe7a8" stop-opacity="0"/></radialGradient></defs><circle cx="150" cy="140" r="112" fill="none" stroke="rgba(255,255,255,.16)"/><path d="M150,252 V372" stroke="rgba(255,255,255,.16)"/>`;
+ BP.forEach((p,i)=>{const on=i===cur,done=i<=max&&!on,fill=on?'#fffaf0':done?'#e9c46a':'rgba(255,255,255,.26)';
+  if(on)s+=`<circle class="glow" cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="18" fill="url(#bgl)"/>`;
+  if(p.cross)s+=`<path d="M150,${p.y-15} V${p.y+15} M140,${p.y-6} H160" stroke="${on?'#fffaf0':done?'#e9c46a':'rgba(255,255,255,.4)'}" stroke-width="4" stroke-linecap="round"/>`;
+  else if(p.medal)s+=`<ellipse cx="150" cy="${p.y}" rx="8" ry="10" fill="${fill}"/>`;
+  else s+=`<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${(p.big?7:4.6)+(on?2.2:0)}" fill="${fill}"/>`});
+ return s+'</svg>'}
+function decRow(s){
+ if(s.dec==null){const p=s.bead;if(p>5)return '';const map=[0,1,2,3,4];let h=`<i class="cr ${p===0?'c':p>0?'d':''}"></i>`;for(let i=1;i<=4;i++)h+=`<i class="${i===1?'big':''} ${p===i?'c':p>i?'d':''}"></i>`;return h}
+ let h='';for(let i=0;i<=10;i++){const c=i===s.pos?'c':i<s.pos?'d':'';h+=`<i class="${i===0?'big':''} ${c}"></i>`}
+ h+=`<span style="width:10px"></span>`;for(let d=0;d<5;d++)h+=`<i style="width:5px;height:5px" class="${d<s.dec?'d':d===s.dec?'c':''}"></i>`;return h}
+
+/* ---------- ODTWARZACZ ---------- */
+let steps=[],idx=0,playing=false,kind=null,curArt=null;
+const MODES={full:'Lektor',resp:'Odpowiadam',silent:'Bez głosu'};
+const IC_PLAY='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>',IC_PAUSE='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>';
+function openPlayer(k,restart){
+ kind=k;steps=k==='koronka'?buildKoronka():buildRosary(k);curArt=null;$('#pArt').innerHTML='';
+ const pr=LS.get('prog',null);idx=(!restart&&pr&&pr.kind===k&&pr.date===TODAY&&pr.idx<steps.length)?pr.idx:0;
+ $('#pTitle').textContent=k==='koronka'?'Koronka do Miłosierdzia Bożego':MYST[k].name;
+ $('#pDone').classList.remove('on');$('#player').classList.toggle('dark',!S.art);
+ $('#player').classList.add('open');document.body.style.overflow='hidden';
+ pills();render();
+}
+function closePlayer(){pause();ambOff();lockOff();$('#player').classList.remove('open');document.body.style.overflow='';renderHome()}
+function saveProg(){LS.set('prog',{kind,idx,date:TODAY})}
+function setArt(a){
+ if(a===curArt)return;curArt=a;const box=$('#pArt');
+ box.querySelectorAll('img').forEach(o=>{o.classList.remove('ld');setTimeout(()=>o.remove(),1300)});
+ box.insertAdjacentHTML('beforeend',img(a));
+ $('#pCred').textContent=`${ART[a][0]} · ${ART[a][1]}`;
+}
+function render(){
+ const s=steps[idx];
+ $('#pSec').textContent=s.sec;
+ $('#pProg').style.width=(idx/(steps.length-1)*100).toFixed(1)+'%';
+ setArt(s.art);
+ let mx=0;for(let i=0;i<=idx;i++)mx=Math.max(mx,steps[i].bead);
+ if(!S.art)$('#pBeads').innerHTML=beads(s.bead,mx);
+ $('#pDec').innerHTML=decRow(s);
+ let h;
+ if(s.type==='mystery')h=`<p class="pk">Tajemnica ${ORD[s.d]} · ${esc(MYST[s.set].name.replace('Tajemnice ',''))}</p><h2 class="pt">${esc(s.m.t)}</h2><p class="pref">${esc(s.m.ref)}</p><p class="pmed">${esc(s.m.med)}</p><span class="pfruit">Owoc tajemnicy: <b>${esc(s.m.fruit)}</b></span>`;
+ else if(s.type==='intent')h=`<p class="pk">Intencje</p><h2 class="pt">Ofiarujemy ${esc(s.w)}</h2>${S.intents.map(t=>`<p class="pa">${esc(t)}</p>`).join('')}`;
+ else{const p=PR[s.k];const ctx=s.note!=null?'W intencji: '+NOTES[s.note].toLowerCase().replace('.',''):(s.m?s.m.t:s.sec);h=`<p class="pk">${esc(ctx)}${s.cnt?' · '+s.cnt:''}</p><h2 class="pt">${esc(p.t)}</h2><p class="pa" id="pa">${esc(p.a)}</p>${p.b?`<p class="pb" id="pb">${esc(p.b)}</p>`:''}`}
+ $('#pText').innerHTML=h;$('#pText').scrollTop=0;
+ $('#pPlay').innerHTML=playing?IC_PAUSE:IC_PLAY;$('#pPlay').setAttribute('aria-label',playing?'Pauza':'Odtwarzaj');
+ media(s);
+}
+function media(s){try{if(!('mediaSession' in navigator))return;const t=s.type==='mystery'?s.m.t:s.type==='intent'?'Intencje':PR[s.k].t;
+ navigator.mediaSession.metadata=new MediaMetadata({title:t,artist:$('#pTitle').textContent,album:'Światło',artwork:[{src:new URL('img/'+s.art+'.jpg',location.href).href,sizes:'1500x1500',type:'image/jpeg'}]});
+ navigator.mediaSession.playbackState=playing?'playing':'paused'}catch(e){}}
+try{if('mediaSession' in navigator){navigator.mediaSession.setActionHandler('play',()=>{if(!playing&&steps.length&&$('#player').classList.contains('open'))run()});navigator.mediaSession.setActionHandler('pause',()=>pause());navigator.mediaSession.setActionHandler('nexttrack',()=>go(idx+1));navigator.mediaSession.setActionHandler('previoustrack',()=>go(idx-1))}}catch(e){}
+function hl(w){const t=$('#pText');t.classList.toggle('spk',!!w);const a=$('#pa'),b=$('#pb');a&&a.classList.toggle('on',w==='a');b&&b.classList.toggle('on',w==='b')}
+async function playStep(s,tok){
+ if(S.mode==='silent'){hl(null);const len=s.type==='mystery'?mText(s.set,s.d).length:s.type==='intent'?40+S.intents.join('').length:(PR[s.k].a+PR[s.k].b).length;await wait(900+len*62/S.rate);return}
+ if(s.type==='mystery'){await clip(`m_${s.set}_${s.d}`,mText(s.set,s.d),tok);if(tok===runId)await wait(1400);return}
+ if(s.type==='intent'){await tts(`Ofiarujemy ${s.w} w intencji: ${S.intents.join('; ')}.`,tok);if(tok===runId)await wait(700);return}
+ const p=PR[s.k];
+ if(s.note!=null){await clip('note'+s.note,NOTES[s.note],tok);if(tok!==runId)return}
+ hl('a');await clip(s.k+'_a',p.a,tok);if(tok!==runId)return;
+ if(p.b){hl('b');if(S.mode==='full')await clip(s.k+'_b',p.b,tok);else await wait(1000+p.b.length*68/S.rate)}
+ if(tok!==runId)return;hl(null);await wait(350);
+}
+async function run(){
+ const tok=++runId;playing=true;render();lockOn();if(S.music)ambOn();
+ while(tok===runId){
+  await playStep(steps[idx],tok);if(tok!==runId)return;
+  if(idx>=steps.length-1){finish();return}
+  idx++;saveProg();render();
+ }
+}
+function pause(){stopAll();playing=false;hl(null);if(steps.length&&$('#player').classList.contains('open'))render()}
+function go(n){const was=playing;pause();idx=Math.max(0,Math.min(steps.length-1,n));saveProg();render();if(was)setTimeout(run,150)}
+function finish(){playing=false;runId++;markPrayed();LS.set('prog',null);ambOff();lockOff();render();
+ $('#pDoneT').textContent=kind==='koronka'?'Koronka ukończona. Jezu, ufam Tobie.':'Różaniec ukończony. Niech Maryja otacza opieką Ciebie i Twoich bliskich.';
+ $('#pDone').classList.add('on')}
+function pills(){$('#pMode').textContent=MODES[S.mode];$('#pRate').textContent=S.rate.toFixed(2).replace(/0$/,'')+'×';$('#pMusic').classList.toggle('on',S.music);$('#pArtT').textContent=S.art?'Obraz':'Paciorki'}
+$('#pPlay').onclick=e=>{if(!e.isTrusted)return;if(playing)pause();else run()};
+$('#pPrev').onclick=()=>go(idx-1);$('#pNext').onclick=()=>go(idx+1);
+$('#pClose').onclick=closePlayer;$('#pDoneB').onclick=closePlayer;
+$('#pGap').onclick=()=>{if(S.art&&curArt)toast(cred(curArt))};
+$('#pMode').onclick=()=>{const k=Object.keys(MODES);S.mode=k[(k.indexOf(S.mode)+1)%k.length];save();pills();syncSettings();toast(MODES[S.mode])};
+$('#pRate').onclick=()=>{const r=[.85,.9,1,1.1,1.2];const i=r.findIndex(x=>x>S.rate+.001);S.rate=r[i<0?0:i];save();pills();syncSettings();audio.playbackRate=S.rate};
+$('#pMusic').onclick=()=>{S.music=!S.music;save();pills();syncSettings();if(S.music&&playing)ambOn();else ambOff()};
+$('#pArtT').onclick=()=>{S.art=!S.art;save();pills();syncSettings();$('#player').classList.toggle('dark',!S.art);render()};
+document.addEventListener('keydown',e=>{if(!$('#player').classList.contains('open'))return;if(e.key==='ArrowRight')go(idx+1);else if(e.key==='ArrowLeft')go(idx-1);else if(e.key===' '){e.preventDefault();$('#pPlay').click()}else if(e.key==='Escape')closePlayer()});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&playing)lockOn()});
+
+/* ---------- USTAWIENIA ---------- */
+function syncSettings(){
+ $('#sName').value=S.name;$('#sRate').value=S.rate;$('#rateV').textContent=S.rate.toFixed(2)+'×';
+ document.querySelectorAll('#sMode button').forEach(b=>b.classList.toggle('on',b.dataset.m===S.mode));
+ $('#sMusic').classList.toggle('on',S.music);$('#sArt').classList.toggle('on',S.art);
+ $('#sRem').value=S.rem;$('#gcal').href=gcal();
+ $('#audInfo').textContent=AUD.size?'Modlitwy czyta nagrany lektor. Intencje czyta głos systemowy telefonu.':'Nagrania lektora są w przygotowaniu — do tego czasu czyta głos systemowy telefonu.';
+}
+$('#sName').addEventListener('input',e=>{S.name=e.target.value.trim();save()});
+$('#sVoice').addEventListener('change',e=>{S.voice=e.target.value;save()});
+$('#sRate').addEventListener('input',e=>{S.rate=+e.target.value;save();$('#rateV').textContent=S.rate.toFixed(2)+'×';pills()});
+$('#sMode').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S.mode=b.dataset.m;save();syncSettings();pills()});
+$('#sMusic').onclick=()=>{S.music=!S.music;save();syncSettings();pills()};
+$('#sArt').onclick=()=>{S.art=!S.art;save();syncSettings();pills()};
+$('#sTest').onclick=()=>playOnce('zdrowas_a',ZM_A,$('#sTest'));
+$('#sRem').addEventListener('change',e=>{S.rem=e.target.value||'20:00';save();syncSettings();toast('Zapisano godzinę przypomnienia')});
+$('#sReset').onclick=()=>{const b=$('#sReset');if(b.dataset.c){prayed=[];LS.set('prayed',[]);LS.set('prog',null);b.textContent='Wyczyść historię modlitw';delete b.dataset.c;toast('Historia wyczyszczona');renderHome()}else{b.dataset.c=1;b.textContent='Na pewno? Dotknij ponownie'}};
+function remStart(){const[h,m]=S.rem.split(':').map(Number);let d=new Date(NOW.getFullYear(),NOW.getMonth(),NOW.getDate(),h,m);if(d<NOW){d=addD(d,1);d.setHours(h,m)}return d}
+const fmt=d=>`${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}T${pad(d.getHours())}${pad(d.getMinutes())}00`;
+function gcal(){const s=remStart(),e=new Date(s.getTime()+20*6e4);return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Czas na różaniec')+'&details='+encodeURIComponent('Otwórz aplikację Światło i pomódl się z lektorem.')+`&dates=${fmt(s)}/${fmt(e)}&ctz=Europe/Warsaw&recur=`+encodeURIComponent('RRULE:FREQ=DAILY')}
+/* ---------- NAWIGACJA ---------- */
+function show(){const v=['dzis','rozaniec','modlitwy','ustawienia'].includes(location.hash.slice(1))?location.hash.slice(1):'dzis';
+ document.querySelectorAll('.view').forEach(e=>e.classList.toggle('on',e.id===v));
+ document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===v));window.scrollTo(0,0)}
+window.addEventListener('hashchange',show);
+document.addEventListener('click',e=>{
+ const g=e.target.closest('[data-go]');if(g){e.preventDefault();if(!e.isTrusted||performance.now()<1200)return;openPlayer(g.dataset.go==='today'?BYDAY[NOW.getDay()]:g.dataset.go,false);return}
+ const p=e.target.closest('[data-pr]');if(p)openSheet(p.dataset.pr)});
+$('#tdRestart').onclick=e=>{e.stopPropagation();openPlayer(BYDAY[NOW.getDay()],true)};
+
+/* eksport tekstów do nagrań */
+window.__clipTexts=()=>{const o={};Object.entries(PR).forEach(([k,p])=>{o[k+'_a']=p.a;if(p.b)o[k+'_b']=p.b});NOTES.forEach((n,i)=>o['note'+i]=n);Object.keys(MYST).forEach(s=>MYST[s].list.forEach((m,d)=>o[`m_${s}_${d}`]=mText(s,d)));LIB.forEach(g=>g.items.forEach(p=>o['lib_'+p.id]=libSpeech(p)));VERSES.forEach((v,i)=>o['v'+i]=v[1]);return o};
+
+stopAll();
+window.addEventListener('pagehide',()=>{stopAll();ambOff();lockOff()});
+window.addEventListener('pageshow',e=>{if(e.persisted){stopAll();playing=false;$('#player').classList.remove('open');document.body.style.overflow=''}});
+renderHome();renderSets();renderLib();syncSettings();show();
+try{if('serviceWorker' in navigator&&location.protocol==='https:'&&window.self===window.top)navigator.serviceWorker.register('sw.js')}catch(e){}
+}
+</script>
+</body>
+</html>
