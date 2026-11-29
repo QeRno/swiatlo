@@ -50,6 +50,7 @@ def verses(bible, ref):
             else: add(c, int(seg), int(seg))
     if bk == 'Ps' and out and out[0][1] == 1 and re.search(r'[Pp]salm|[Nn]a koniec|Dawid', out[0][2]) and len(out[0][2]) < 140: out = out[1:]
     return [{'c': c, 'v': v, 't': t} for c, v, t in out] or None
+day_txt = ''
 def saint_info(name):
     base = re.sub(r'\(.*?\)', '', name)
     base = re.sub(r'^(Świętego|Świętej|Świętych|Świętej Rodziny|Błogosławionego|Błogosławionej|Błogosławionych|Najświętszej)\s+', '', base).strip()
@@ -62,9 +63,21 @@ def saint_info(name):
         hit = next((r for r in res if stem in r['title'].lower()), None)
         if hit: break
     if not hit: return None
-    t = urllib.parse.quote(hit['title'])
-    pg = get(f'https://pl.wikipedia.org/w/api.php?action=query&prop=extracts&exintro=1&explaintext=1&exsentences=5&titles={t}&format=json')['query']['pages']
-    text = next(iter(pg.values())).get('extract', '').strip()
+    def extract(title):
+        t = urllib.parse.quote(title)
+        pg = get(f'https://pl.wikipedia.org/w/api.php?action=query&prop=extracts|pageprops&ppprop=disambiguation&exintro=1&explaintext=1&exsentences=5&redirects=1&titles={t}&format=json')['query']['pages']
+        p = next(iter(pg.values()))
+        return p.get('title', title), p.get('extract', '').strip(), 'disambiguation' in p.get('pageprops', {})
+    title, text, dis = extract(hit['title'])
+    lines_ = [l for l in text.split('\n') if ' – ' in l]
+    if dis or len(lines_) >= 2:
+        role = re.search(r'\((.*?)\)', name); role = role.group(1) if role else ''
+        words = [w for w, a in (('biskup', 'bp'), ('męczenn', 'm'), ('dziewic', 'dz'), ('prezbiter', 'prezb'), ('zakonn', 'zak'), ('papież', 'pap'), ('doktor', 'dK')) if re.search(r'(^|\s)' + a + r'(\s|$)', role)]
+        cands = [l for l in lines_ if day_txt in l] or lines_
+        cands.sort(key=lambda l: -sum(w in l for w in words))
+        if not cands: return None
+        title, text, dis = extract(cands[0].split(' – ')[0].strip())
+        if dis or not text: return None
     text = re.sub(r'\s*\(ur\.[^)]*\)', '', text)
     return {'title': hit['title'], 'text': text, 'source': 'Wikipedia, licencja CC BY-SA 4.0'} if text else None
 MON = ['stycznia','lutego','marca','kwietnia','maja','czerwca','lipca','sierpnia','września','października','listopada','grudnia']
@@ -104,6 +117,8 @@ if __name__ == '__main__':
     for r in data['readings']:
         try: r['verses'] = verses(bible, r['ref'])
         except Exception as e: r['verses'] = None
+    global day_txt
+    day_txt = f'{today.day} {MON[today.month - 1]}'
     data['saint_info'] = []
     for sname in data.get('saints', [])[:2]:
         try:
