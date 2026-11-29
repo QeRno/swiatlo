@@ -12,7 +12,7 @@ def heb2vul(n):
     if n == 116: return [114, 115]
     if n <= 146: return [n - 1]
     return [146, 147]
-def verses(bible, ref):
+def verses(bible, ref, vulgate=True):
     m = re.match(r'^((?:[1-3]\s)?[A-ZŁŚŻ][a-ząćęłńóśźż]*)\s+(.+)$', ref.strip())
     if not m: return None
     bk, rest = m.group(1), m.group(2)
@@ -20,7 +20,7 @@ def verses(bible, ref):
     if not B: return None
     out = []
     def chap(c):
-        if bk == 'Ps':
+        if bk == 'Ps' and vulgate:
             r = []
             for x in heb2vul(int(c)): r += [B.get(str(x), {})]
             d = {}
@@ -48,7 +48,7 @@ def verses(bible, ref):
                     add(c, 1, int(b2))
                 else: add(c, int(a), int(b))
             else: add(c, int(seg), int(seg))
-    if bk == 'Ps' and out and out[0][1] == 1 and re.search(r'[Pp]salm|[Nn]a koniec|Dawid', out[0][2]) and len(out[0][2]) < 140: out = out[1:]
+    if vulgate and bk == 'Ps' and out and out[0][1] == 1 and re.search(r'[Pp]salm|[Nn]a koniec|Dawid', out[0][2]) and len(out[0][2]) < 140: out = out[1:]
     return [{'c': c, 'v': v, 't': t} for c, v, t in out] or None
 day_txt = ''
 def saint_info(name):
@@ -113,10 +113,15 @@ if __name__ == '__main__':
     req = urllib.request.Request(URL, headers={'User-Agent': 'Mozilla/5.0 (Swiatlo family prayer app)'})
     src = urllib.request.urlopen(req, timeout=30).read().decode('utf-8', 'ignore')
     data = parse(src, today)
-    bible = json.load(open(os.path.join(HERE, 'wujek.json'), encoding='utf-8'))
+    wujek = json.load(open(os.path.join(HERE, 'wujek.json'), encoding='utf-8'))
+    ubg = json.load(open(os.path.join(HERE, 'ubg.json'), encoding='utf-8'))
     for r in data['readings']:
-        try: r['verses'] = verses(bible, r['ref'])
-        except Exception as e: r['verses'] = None
+        r['verses'] = None; r['tr'] = None
+        try: r['verses'] = verses(ubg, r['ref'], vulgate=False); r['tr'] = 'UBG' if r['verses'] else None
+        except Exception: pass
+        if not r['verses']:
+            try: r['verses'] = verses(wujek, r['ref']); r['tr'] = 'Wujek' if r['verses'] else None
+            except Exception: pass
     day_txt = f'{today.day} {MON[today.month - 1]}'
     data['saint_info'] = []
     for sname in data.get('saints', [])[:2]:
