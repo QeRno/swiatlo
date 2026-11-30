@@ -1,247 +1,185 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "source": "https://liturgia.wiara.pl/",
- "day": "I Niedziela w Adwencie",
- "psalter": "I tydzień psałterza",
- "lectionary": "Lekcjonarz - rok B",
+ "day": "1. tydzień Adwentu",
+ "psalter": "",
+ "lectionary": "",
  "saints": [
-  "Świętego Saturnina (bp m)"
+  "Świętego Andrzeja, apostoła (święto)"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Iz 63,16b-17.19b; 64,2b-7",
+   "ref": "Rz 10,9-18",
    "verses": [
     {
-     "c": "63",
+     "c": "10",
+     "v": 9,
+     "t": "Jeśli ustami wyznasz Pana Jezusa i uwierzysz w swoim sercu, że Bóg wskrzesił go z martwych, będziesz zbawiony."
+    },
+    {
+     "c": "10",
+     "v": 10,
+     "t": "Sercem bowiem wierzy się ku sprawiedliwości, a ustami wyznaje się ku zbawieniu."
+    },
+    {
+     "c": "10",
+     "v": 11,
+     "t": "Mówi bowiem Pismo: Każdy, kto w niego wierzy, nie będzie zawstydzony."
+    },
+    {
+     "c": "10",
+     "v": 12,
+     "t": "Gdyż nie ma różnicy między Żydem a Grekiem; bo ten sam Pan wszystkich jest bogaty względem wszystkich, którzy go wzywają."
+    },
+    {
+     "c": "10",
+     "v": 13,
+     "t": "Każdy bowiem, kto wezwie imienia Pana, będzie zbawiony."
+    },
+    {
+     "c": "10",
+     "v": 14,
+     "t": "Jakże więc będą wzywać [tego], w którego nie uwierzyli? A jak uwierzą [w tego], o którym nie słyszeli? A jak usłyszą bez kaznodziei?"
+    },
+    {
+     "c": "10",
+     "v": 15,
+     "t": "Jakże też będą głosić, jeśli nie zostaną posłani? Jak jest napisane: O jak piękne są nogi tych, którzy opowiadają pokój, tych, którzy opowiadają dobre rzeczy!"
+    },
+    {
+     "c": "10",
      "v": 16,
-     "t": "Przecież ty jesteś naszym ojcem, bo Abraham nas nie zna, a Izrael nas nie uznaje. Ty, PANIE, jesteś naszym ojcem, naszym Odkupicielem; twoje imię jest od wieków."
+     "t": "Ale nie wszyscy byli posłuszni ewangelii. Izajasz bowiem mówi: Panie, któż uwierzył naszemu głoszeniu?"
     },
     {
-     "c": "63",
+     "c": "10",
      "v": 17,
-     "t": "Czemu, PANIE, pozwoliłeś nam zboczyć z twoich dróg i zatwardziłeś nasze serce, abyśmy się ciebie nie bali? Odwróć się ze względu na twoje sługi, pokolenia twego dziedzictwa."
+     "t": "Wiara więc jest ze słuchania, a słuchanie – przez słowo Boże."
     },
     {
-     "c": "63",
-     "v": 19,
-     "t": "My jesteśmy twoi. Nad nimi nigdy nie panowałeś ani nie byli nazywani twoimi imieniem."
-    },
-    {
-     "c": "64",
-     "v": 2,
-     "t": "Jak płonie ogień rozżarzony, ogień, który doprowadza wodę do wrzenia, abyś oznajmił swoje imię twoim wrogom, tak by narody zadrżały przed tobą;"
-    },
-    {
-     "c": "64",
-     "v": 3,
-     "t": "Jak kiedyś, gdy czyniłeś rzeczy przedziwne, których się nie spodziewaliśmy; zstąpiłeś, a góry rozpływały się przed tobą!"
-    },
-    {
-     "c": "64",
-     "v": 4,
-     "t": "Czego od początku świata nie słyszano ani do uszu nie dochodziło, ani oko nie widziało oprócz ciebie samego, Boże, który by tak uczynił dla tego, który go oczekuje."
-    },
-    {
-     "c": "64",
-     "v": 5,
-     "t": "Wychodzisz naprzeciw radosnego i czyniącego sprawiedliwość, i tych, którzy krocząc po twoich drogach pamiętają o tobie. Oto się rozgniewałeś, gdyż grzeszyliśmy ustawicznie, [nie krocząc] po tych [drogach], lecz będziemy zbawieni."
-    },
-    {
-     "c": "64",
-     "v": 6,
-     "t": "My wszyscy jednak jesteśmy jak nieczyści, a wszystkie nasze sprawiedliwości są jak szata splugawiona; wszyscy opadliśmy jak liść, a nasze nieprawości uniosły nas jak wiatr."
-    },
-    {
-     "c": "64",
-     "v": 7,
-     "t": "I nie ma nikogo, kto by wzywał twego imienia i zbudził się, aby się ciebie chwycić. Zakryłeś bowiem swoje oblicze przed nami i sprawiłeś, że niszczejemy z powodu naszych nieprawości."
+     "c": "10",
+     "v": 18,
+     "t": "Pytam jednak: Czy nie słyszeli? Ależ tak: Po całej ziemi rozszedł się ich głos i na krańce świata ich słowa."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps 80",
+   "ref": "Ps 19",
    "verses": [
     {
-     "c": "80",
+     "c": "19",
      "v": 1,
-     "t": "Przewodnikowi chóru, na Sosannim. Psalm świadectwa Asafa. Posłuchaj, Pasterzu Izraela, ty, który prowadzisz Józefa jak stado owiec, ty, który zasiadasz między cherubinami, zabłyśnij."
+     "t": "Przewodnikowi chóru. Psalm Dawida. Niebiosa głoszą chwałę Boga, a firmament obwieszcza dzieło jego rąk."
     },
     {
-     "c": "80",
+     "c": "19",
      "v": 2,
-     "t": "Przed Efraimem, Beniaminem i Manassesem wzbudź swoją moc i przyjdź nas zbawić."
+     "t": "Dzień dniowi opowiada słowo, a noc nocy oznajmia wiedzę."
     },
     {
-     "c": "80",
+     "c": "19",
      "v": 3,
-     "t": "Boże, odnów nas, rozjaśnij [nad nami] swoje oblicze, a będziemy wybawieni."
+     "t": "Nie ma języka ani mowy, w których nie słychać ich głosu."
     },
     {
-     "c": "80",
+     "c": "19",
      "v": 4,
-     "t": "PANIE, Boże zastępów, jak długo będziesz się gniewał na modlitwę swego ludu?"
+     "t": "Ich zasięg rozchodzi się po całej ziemi i na krańce świata ich słowa. Na nich wystawił namiot słońcu."
     },
     {
-     "c": "80",
+     "c": "19",
      "v": 5,
-     "t": "Nakarmiłeś ich chlebem płaczu i napoiłeś ich łzami nad miarę."
+     "t": "A ono wychodzi jak oblubieniec ze swojej komnaty, cieszy się jak mocarz, który rozpoczyna bieg."
     },
     {
-     "c": "80",
+     "c": "19",
      "v": 6,
-     "t": "Zrobiłeś z nas przedmiot sporu dla naszych sąsiadów, a nasi wrogowie śmieją się z nas."
+     "t": "Wyrusza z jednego krańca nieba i obchodzi je aż na drugi kraniec, a nic nie ukryje się przed jego żarem."
     },
     {
-     "c": "80",
+     "c": "19",
      "v": 7,
-     "t": "Boże zastępów, odnów nas, rozjaśnij [nad nami] swoje oblicze, a będziemy wybawieni."
+     "t": "Prawo PANA jest doskonałe, nawracające duszę; świadectwo PANA pewne, dające mądrość prostemu."
     },
     {
-     "c": "80",
+     "c": "19",
      "v": 8,
-     "t": "Ty przeniosłeś winorośl z Egiptu; wygnałeś pogan, a ją zasadziłeś."
+     "t": "Nakazy PANA [są] prawe, radujące serce; przykazanie PANA czyste, oświecające oczy."
     },
     {
-     "c": "80",
+     "c": "19",
      "v": 9,
-     "t": "Przygotowałeś jej miejsce i sprawiłeś, że zapuściła korzenie i napełniła ziemię."
+     "t": "Bojaźń PANA jest czysta, trwająca na wieki; sądy PANA prawdziwe, wszystkie są słuszne."
     },
     {
-     "c": "80",
+     "c": "19",
      "v": 10,
-     "t": "Góry okryły się jej cieniem, a jej gałęzie [były jak] najwyższe cedry."
+     "t": "Bardziej pożądane niż złoto, niż mnóstwo szczerego złota, i słodsze niż miód, nawet niż plaster miodu."
     },
     {
-     "c": "80",
+     "c": "19",
      "v": 11,
-     "t": "Wypuściła swe latorośle aż do morza i swoje pędy aż do rzeki."
+     "t": "Także twój sługa jest przez nie pouczony, a kto ich przestrzega, otrzymuje wielką nagrodę."
     },
     {
-     "c": "80",
+     "c": "19",
      "v": 12,
-     "t": "Dlaczego [więc] zburzyłeś jej ogrodzenie, tak że obrywają ją wszyscy, którzy przechodzą drogą?"
+     "t": "Lecz kto dostrzeże [własne] błędy? Oczyść mnie z [tych, które są] ukryte przede mną."
     },
     {
-     "c": "80",
+     "c": "19",
      "v": 13,
-     "t": "Niszczy ją dzik leśny, a zwierzę polne pożera ją."
+     "t": "Chroń też swego sługę od zuchwałych [grzechów], aby nie panowały nade mną. Wtedy będę nienaganny i wolny od wielkiego przestępstwa."
     },
     {
-     "c": "80",
+     "c": "19",
      "v": 14,
-     "t": "O Boże zastępów, proszę, powróć, spójrz z nieba i zobacz, nawiedź tę winorośl;"
-    },
-    {
-     "c": "80",
-     "v": 15,
-     "t": "Tę winnicę, którą zasadziła twoja prawica, i latorośl, [którą] umocniłeś dla siebie."
-    },
-    {
-     "c": "80",
-     "v": 16,
-     "t": "Spalona jest ogniem i wycięta; giną od zgromienia twojego oblicza."
-    },
-    {
-     "c": "80",
-     "v": 17,
-     "t": "Niech twoja ręka będzie nad mężem twojej prawicy, nad synem człowieczym, którego umocniłeś dla siebie."
-    },
-    {
-     "c": "80",
-     "v": 18,
-     "t": "A my nie odstąpimy od ciebie; zachowaj nas przy życiu, a będziemy wzywać twego imienia."
-    },
-    {
-     "c": "80",
-     "v": 19,
-     "t": "PANIE, Boże zastępów, odnów nas, rozjaśnij [nad nami] swoje oblicze, a będziemy wybawieni."
-    }
-   ],
-   "tr": "UBG"
-  },
-  {
-   "label": "Drugie czytanie",
-   "ref": "1 Kor 1,3-9",
-   "verses": [
-    {
-     "c": "1",
-     "v": 3,
-     "t": "Łaska wam i pokój od Boga, naszego Ojca, i Pana Jezusa Chrystusa."
-    },
-    {
-     "c": "1",
-     "v": 4,
-     "t": "Zawsze dziękuję mojemu Bogu za was, za łaskę Bożą, która została wam dana w Chrystusie Jezusie."
-    },
-    {
-     "c": "1",
-     "v": 5,
-     "t": "We wszystko bowiem jesteście wzbogaceni w nim, we wszelkie słowo i wszelkie poznanie;"
-    },
-    {
-     "c": "1",
-     "v": 6,
-     "t": "Gdyż świadectwo Chrystusa jest utwierdzone w was;"
-    },
-    {
-     "c": "1",
-     "v": 7,
-     "t": "Tak że żadnego daru nie brakuje wam, którzy oczekujecie objawienia naszego Pana Jezusa Chrystusa."
-    },
-    {
-     "c": "1",
-     "v": 8,
-     "t": "On też utwierdzi was aż do końca, abyście byli nienaganni w dniu naszego Pana Jezusa Chrystusa."
-    },
-    {
-     "c": "1",
-     "v": 9,
-     "t": "Wierny [jest] Bóg, przez którego zostaliście powołani do społeczności jego Syna, Jezusa Chrystusa, naszego Pana."
+     "t": "Niech będą ci miłe słowa moich ust i rozmyślanie mego serca, PANIE, moja Skało i mój Odkupicielu!"
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Mk 13,33-37",
+   "ref": "Mt 4,18-22",
    "verses": [
     {
-     "c": "13",
-     "v": 33,
-     "t": "Uważajcie, czuwajcie i módlcie się, bo nie wiecie, kiedy ten czas nadejdzie."
+     "c": "4",
+     "v": 18,
+     "t": "A gdy Jezus przechodził nad Morzem Galilejskim, zobaczył dwóch braci: Szymona, zwanego Piotrem, i Andrzeja, jego brata, którzy zapuszczali sieć w morze; byli bowiem rybakami."
     },
     {
-     "c": "13",
-     "v": 34,
-     "t": "[Syn Człowieczy bowiem jest] jak człowiek, który wyjeżdżając, zostawił swój dom, dał władzę swoim sługom i każdemu jego pracę, a odźwiernemu nakazał czuwać."
+     "c": "4",
+     "v": 19,
+     "t": "I powiedział im: Chodźcie za mną, a uczynię was rybakami ludzi."
     },
     {
-     "c": "13",
-     "v": 35,
-     "t": "Czuwajcie więc, bo nie wiecie, kiedy pan domu przyjdzie: wieczorem czy o północy, gdy pieją koguty czy rano;"
+     "c": "4",
+     "v": 20,
+     "t": "Oni natychmiast porzucili sieci i poszli za nim."
     },
     {
-     "c": "13",
-     "v": 36,
-     "t": "By przypadkiem, przyszedłszy niespodziewanie, nie zastał was śpiących."
+     "c": "4",
+     "v": 21,
+     "t": "A gdy poszedł stamtąd dalej, zobaczył innych dwóch braci, Jakuba, [syna] Zebedeusza, i Jana, jego brata, jak ze swoim ojcem Zebedeuszem naprawiali w łodzi swoje sieci. I wezwał ich."
     },
     {
-     "c": "13",
-     "v": 37,
-     "t": "A to, co wam mówię, mówię wszystkim: Czuwajcie!"
+     "c": "4",
+     "v": 22,
+     "t": "A oni natychmiast opuścili łódź i swego ojca i poszli za nim."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Lecz co wam mówię, do wszystkich mówię: Czuwajcie! (Mk 13,37)",
+ "quote": "Mówi Pismo: „Żaden, kto wierzy w Niego, nie będzie zawstydzony” (Rz 10,11)",
  "saint_info": [
   {
-   "title": "Święty Saturnin",
-   "text": "Saturnin z Tuluzy, znany również jako Święty Sernin lub Savournin  (zm. 249-251) – pierwszy biskup Tuluzy, jeden z siedmiu \"apostołów Galii\", męczennik chrześcijański z czasów panowania Decjusza, święty Kościoła katolickiego.\nDo Tuluzy został wysłany przez papieża Fabiana (236-250).\nPodczas prześladowań chrześcijan, gdy odmówił złożenia ofiar rzymskim bogom, przywiązano go za nogi do rozjuszonego byka pędzonego ulicami miasta.\nJego kult rozprzestrzenił się na terenach obecnej Francji i Hiszpanii.",
+   "title": "Andrzej Bobola",
+   "text": "Andrzej Bobola (biał. Андрэй Баболя; ur. 30 listopada 1591 w Strachocinie, zm. 16 maja 1657 w Janowie Poleskim) – polski duchowny katolicki, jezuita, misjonarz, kaznodzieja, męczennik, superior klasztoru jezuitów w Bobrujsku, święty Kościoła katolickiego, zwany apostołem Polesia oraz jeden z katolickich patronów Polski.",
    "source": "Wikipedia, licencja CC BY-SA 4.0"
   }
  ]
