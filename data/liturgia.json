@@ -1,186 +1,205 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "source": "https://liturgia.wiara.pl/",
- "day": "1. tydzień Adwentu",
+ "day": "1.tydzień Adwentu",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętego Andrzeja, apostoła (święto)"
+  "Świętego Edmunda Campion"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Rz 10,9-18",
+   "ref": "Iz 11,1-10",
    "verses": [
     {
-     "c": "10",
+     "c": "11",
+     "v": 1,
+     "t": "I wyjdzie gałązka z pnia Jessego, a latorośl z jego korzenia wyrośnie."
+    },
+    {
+     "c": "11",
+     "v": 2,
+     "t": "I spocznie na nim Duch PANA, duch mądrości i rozumu, duch rady i mocy, duch poznania i bojaźni PANA."
+    },
+    {
+     "c": "11",
+     "v": 3,
+     "t": "I będzie czujny w bojaźni PANA, nie będzie sądził według tego, co oczy widzą, ani karał według tego, co uszy słyszą."
+    },
+    {
+     "c": "11",
+     "v": 4,
+     "t": "Ale w sprawiedliwości będzie sądził ubogich, a w prawości będzie rozstrzygał sprawy cichych na ziemi. Uderzy ziemię rózgą swoich ust, a tchnieniem swoich warg zabije niegodziwego."
+    },
+    {
+     "c": "11",
+     "v": 5,
+     "t": "Sprawiedliwość będzie pasem jego bioder, a prawda pasem jego lędźwi."
+    },
+    {
+     "c": "11",
+     "v": 6,
+     "t": "I wilk będzie przebywał z barankiem, a lampart będzie leżał przy koźlęciu; także cielę i młody lew, i tuczne bydło będą razem; a małe dziecko będzie je prowadziło."
+    },
+    {
+     "c": "11",
+     "v": 7,
+     "t": "Krowa i niedźwiedzica razem będą się pasły, ich młode będą leżały razem, a lew, jak wół, będzie jeść słomę."
+    },
+    {
+     "c": "11",
+     "v": 8,
+     "t": "Niemowlę będzie się bawić nad jamą żmii; a dziecko włoży swą rękę do nory jadowitego węża."
+    },
+    {
+     "c": "11",
      "v": 9,
-     "t": "Jeśli ustami wyznasz Pana Jezusa i uwierzysz w swoim sercu, że Bóg wskrzesił go z martwych, będziesz zbawiony."
+     "t": "Nie będą wyrządzać krzywdy ani zabijać na całej mojej świętej górze, bo ziemia będzie napełniona poznaniem PANA, tak jak wody okrywają morze."
     },
     {
-     "c": "10",
+     "c": "11",
      "v": 10,
-     "t": "Sercem bowiem wierzy się ku sprawiedliwości, a ustami wyznaje się ku zbawieniu."
-    },
-    {
-     "c": "10",
-     "v": 11,
-     "t": "Mówi bowiem Pismo: Każdy, kto w niego wierzy, nie będzie zawstydzony."
-    },
-    {
-     "c": "10",
-     "v": 12,
-     "t": "Gdyż nie ma różnicy między Żydem a Grekiem; bo ten sam Pan wszystkich jest bogaty względem wszystkich, którzy go wzywają."
-    },
-    {
-     "c": "10",
-     "v": 13,
-     "t": "Każdy bowiem, kto wezwie imienia Pana, będzie zbawiony."
-    },
-    {
-     "c": "10",
-     "v": 14,
-     "t": "Jakże więc będą wzywać [tego], w którego nie uwierzyli? A jak uwierzą [w tego], o którym nie słyszeli? A jak usłyszą bez kaznodziei?"
-    },
-    {
-     "c": "10",
-     "v": 15,
-     "t": "Jakże też będą głosić, jeśli nie zostaną posłani? Jak jest napisane: O jak piękne są nogi tych, którzy opowiadają pokój, tych, którzy opowiadają dobre rzeczy!"
-    },
-    {
-     "c": "10",
-     "v": 16,
-     "t": "Ale nie wszyscy byli posłuszni ewangelii. Izajasz bowiem mówi: Panie, któż uwierzył naszemu głoszeniu?"
-    },
-    {
-     "c": "10",
-     "v": 17,
-     "t": "Wiara więc jest ze słuchania, a słuchanie – przez słowo Boże."
-    },
-    {
-     "c": "10",
-     "v": 18,
-     "t": "Pytam jednak: Czy nie słyszeli? Ależ tak: Po całej ziemi rozszedł się ich głos i na krańce świata ich słowa."
+     "t": "W tym dniu korzeń Jessego będzie stać jako sztandar dla narodów. Poganie będą się do niego zwracać, a jego odpoczynek będzie cudowny."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps 19",
+   "ref": "Ps 72",
    "verses": [
     {
-     "c": "19",
+     "c": "72",
      "v": 1,
-     "t": "Przewodnikowi chóru. Psalm Dawida. Niebiosa głoszą chwałę Boga, a firmament obwieszcza dzieło jego rąk."
+     "t": "Psalm dla Salomona. Boże, daj królowi swoje sądy i swoją sprawiedliwość synowi króla;"
     },
     {
-     "c": "19",
+     "c": "72",
      "v": 2,
-     "t": "Dzień dniowi opowiada słowo, a noc nocy oznajmia wiedzę."
+     "t": "Będzie sądził twój lud w sprawiedliwości, a twoich ubogich w prawości."
     },
     {
-     "c": "19",
+     "c": "72",
      "v": 3,
-     "t": "Nie ma języka ani mowy, w których nie słychać ich głosu."
+     "t": "Góry przyniosą ludowi pokój, a pagórki sprawiedliwość."
     },
     {
-     "c": "19",
+     "c": "72",
      "v": 4,
-     "t": "Ich zasięg rozchodzi się po całej ziemi i na krańce świata ich słowa. Na nich wystawił namiot słońcu."
+     "t": "Będzie sądził ubogich z ludu, wybawi synów potrzebującego, a zgniecie ciemiężyciela."
     },
     {
-     "c": "19",
+     "c": "72",
      "v": 5,
-     "t": "A ono wychodzi jak oblubieniec ze swojej komnaty, cieszy się jak mocarz, który rozpoczyna bieg."
+     "t": "Będą się bać ciebie, póki trwać będzie słońce i księżyc, z pokolenia na pokolenie."
     },
     {
-     "c": "19",
+     "c": "72",
      "v": 6,
-     "t": "Wyrusza z jednego krańca nieba i obchodzi je aż na drugi kraniec, a nic nie ukryje się przed jego żarem."
+     "t": "Zstąpi jak deszcz na skoszoną trawę, jak krople deszczu nawadniające ziemię."
     },
     {
-     "c": "19",
+     "c": "72",
      "v": 7,
-     "t": "Prawo PANA jest doskonałe, nawracające duszę; świadectwo PANA pewne, dające mądrość prostemu."
+     "t": "Za jego dni zakwitnie sprawiedliwy i [będzie] obfitość pokoju, dopóki księżyc trwa."
     },
     {
-     "c": "19",
+     "c": "72",
      "v": 8,
-     "t": "Nakazy PANA [są] prawe, radujące serce; przykazanie PANA czyste, oświecające oczy."
+     "t": "Będzie panował od morza do morza, od rzeki aż po krańce ziemi."
     },
     {
-     "c": "19",
+     "c": "72",
      "v": 9,
-     "t": "Bojaźń PANA jest czysta, trwająca na wieki; sądy PANA prawdziwe, wszystkie są słuszne."
+     "t": "Przed nim upadną mieszkańcy pustyni, a jego wrogowie będą proch lizać."
     },
     {
-     "c": "19",
+     "c": "72",
      "v": 10,
-     "t": "Bardziej pożądane niż złoto, niż mnóstwo szczerego złota, i słodsze niż miód, nawet niż plaster miodu."
+     "t": "Królowie Tarszisz i wysp przyniosą dary, królowie Szeby i Saby złożą daninę."
     },
     {
-     "c": "19",
+     "c": "72",
      "v": 11,
-     "t": "Także twój sługa jest przez nie pouczony, a kto ich przestrzega, otrzymuje wielką nagrodę."
+     "t": "I oddadzą mu pokłon wszyscy królowie; wszystkie narody będą mu służyć."
     },
     {
-     "c": "19",
+     "c": "72",
      "v": 12,
-     "t": "Lecz kto dostrzeże [własne] błędy? Oczyść mnie z [tych, które są] ukryte przede mną."
+     "t": "Ocali bowiem ubogiego, gdy zawoła, i nędznego, który nie ma pomocnika."
     },
     {
-     "c": "19",
+     "c": "72",
      "v": 13,
-     "t": "Chroń też swego sługę od zuchwałych [grzechów], aby nie panowały nade mną. Wtedy będę nienaganny i wolny od wielkiego przestępstwa."
+     "t": "Zmiłuje się nad ubogim i potrzebującym i wybawi dusze nędzarzy."
     },
     {
-     "c": "19",
+     "c": "72",
      "v": 14,
-     "t": "Niech będą ci miłe słowa moich ust i rozmyślanie mego serca, PANIE, moja Skało i mój Odkupicielu!"
+     "t": "Wybawi ich dusze od podstępu i przemocy, bo ich krew [jest] cenna w jego oczach."
+    },
+    {
+     "c": "72",
+     "v": 15,
+     "t": "I będzie żył, i dadzą mu złoto z Szeby; nieustannie będą się za niego modlić i codziennie mu błogosławić."
+    },
+    {
+     "c": "72",
+     "v": 16,
+     "t": "Gdy się zasieje garść zboża w ziemi na szczytach gór, jego plon zaszumi jak Liban, a mieszkańcy miast zakwitną jak polna trawa."
+    },
+    {
+     "c": "72",
+     "v": 17,
+     "t": "Jego imię [trwać] będzie na wieki; póki słońce trwa, trwać będzie jego imię; [ludzie] będą błogosławieni w nim, a wszystkie narody nazwą go błogosławionym."
+    },
+    {
+     "c": "72",
+     "v": 18,
+     "t": "Błogosławiony niech będzie PAN Bóg, Bóg Izraela, który sam jeden czyni cuda."
+    },
+    {
+     "c": "72",
+     "v": 19,
+     "t": "I błogosławione na wieki jego chwalebne imię; niech cała ziemia będzie napełniona jego chwałą. Amen, amen."
+    },
+    {
+     "c": "72",
+     "v": 20,
+     "t": "[I tu] się kończą modlitwy Dawida, syna Jessego."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Mt 4,18-22",
+   "ref": "Łk 10,21-24",
    "verses": [
     {
-     "c": "4",
-     "v": 18,
-     "t": "A gdy Jezus przechodził nad Morzem Galilejskim, zobaczył dwóch braci: Szymona, zwanego Piotrem, i Andrzeja, jego brata, którzy zapuszczali sieć w morze; byli bowiem rybakami."
-    },
-    {
-     "c": "4",
-     "v": 19,
-     "t": "I powiedział im: Chodźcie za mną, a uczynię was rybakami ludzi."
-    },
-    {
-     "c": "4",
-     "v": 20,
-     "t": "Oni natychmiast porzucili sieci i poszli za nim."
-    },
-    {
-     "c": "4",
+     "c": "10",
      "v": 21,
-     "t": "A gdy poszedł stamtąd dalej, zobaczył innych dwóch braci, Jakuba, [syna] Zebedeusza, i Jana, jego brata, jak ze swoim ojcem Zebedeuszem naprawiali w łodzi swoje sieci. I wezwał ich."
+     "t": "W tej godzinie Jezus rozradował się w duchu i powiedział: Wysławiam cię, Ojcze, Panie nieba i ziemi, że zakryłeś te sprawy przed mądrymi i roztropnymi, a objawiłeś je niemowlętom. Tak, Ojcze, bo tak się tobie upodobało."
     },
     {
-     "c": "4",
+     "c": "10",
      "v": 22,
-     "t": "A oni natychmiast opuścili łódź i swego ojca i poszli za nim."
+     "t": "Wszystko zostało mi przekazane od mego Ojca i nikt nie wie, kim jest Syn, tylko Ojciec, ani kim jest Ojciec, tylko Syn i ten, komu Syn zechce objawić."
+    },
+    {
+     "c": "10",
+     "v": 23,
+     "t": "Wtedy odwrócił się do uczniów i powiedział [do nich] na osobności: Błogosławione oczy, które widzą to, co [wy] widzicie."
+    },
+    {
+     "c": "10",
+     "v": 24,
+     "t": "Bo mówię wam, że wielu proroków i królów pragnęło widzieć to, co wy widzicie, a nie zobaczyli, i słyszeć to, co [wy] słyszycie, a nie usłyszeli."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Mówi Pismo: „Żaden, kto wierzy w Niego, nie będzie zawstydzony” (Rz 10,11)",
- "saint_info": [
-  {
-   "title": "Andrzej Bobola",
-   "text": "Andrzej Bobola (biał. Андрэй Баболя; ur. 30 listopada 1591 w Strachocinie, zm. 16 maja 1657 w Janowie Poleskim) – polski duchowny katolicki, jezuita, misjonarz, kaznodzieja, męczennik, superior klasztoru jezuitów w Bobrujsku, święty Kościoła katolickiego, zwany apostołem Polesia oraz jeden z katolickich patronów Polski.",
-   "source": "Wikipedia, licencja CC BY-SA 4.0"
-  }
- ]
+ "quote": "Nie będzie sądził z pozorów ani wyrokował według pogłosek; raczej rozsądzi biednych sprawiedliwie i pokornym w kraju wyda słuszny wyrok (Iz 11,3-4)",
+ "saint_info": []
 }
