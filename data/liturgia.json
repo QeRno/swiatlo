@@ -1,205 +1,135 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "source": "https://liturgia.wiara.pl/",
- "day": "1.tydzień Adwentu",
+ "day": "1. tydzień Adwentu",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętego Edmunda Campion"
+  "Błogosławionego Rafała Chylińskiego (prez); Świętego Chromacjusza z Akwilei (bp)"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Iz 11,1-10",
+   "ref": "Iz 25,6-10a",
    "verses": [
     {
-     "c": "11",
-     "v": 1,
-     "t": "I wyjdzie gałązka z pnia Jessego, a latorośl z jego korzenia wyrośnie."
-    },
-    {
-     "c": "11",
-     "v": 2,
-     "t": "I spocznie na nim Duch PANA, duch mądrości i rozumu, duch rady i mocy, duch poznania i bojaźni PANA."
-    },
-    {
-     "c": "11",
-     "v": 3,
-     "t": "I będzie czujny w bojaźni PANA, nie będzie sądził według tego, co oczy widzą, ani karał według tego, co uszy słyszą."
-    },
-    {
-     "c": "11",
-     "v": 4,
-     "t": "Ale w sprawiedliwości będzie sądził ubogich, a w prawości będzie rozstrzygał sprawy cichych na ziemi. Uderzy ziemię rózgą swoich ust, a tchnieniem swoich warg zabije niegodziwego."
-    },
-    {
-     "c": "11",
-     "v": 5,
-     "t": "Sprawiedliwość będzie pasem jego bioder, a prawda pasem jego lędźwi."
-    },
-    {
-     "c": "11",
+     "c": "25",
      "v": 6,
-     "t": "I wilk będzie przebywał z barankiem, a lampart będzie leżał przy koźlęciu; także cielę i młody lew, i tuczne bydło będą razem; a małe dziecko będzie je prowadziło."
+     "t": "Na tej górze PAN zastępów wyprawi wszystkim ludom ucztę z tłustych potraw, ucztę z wystałego wina, z tłustych potraw ze szpikiem, z wina wystałego i czystego."
     },
     {
-     "c": "11",
+     "c": "25",
      "v": 7,
-     "t": "Krowa i niedźwiedzica razem będą się pasły, ich młode będą leżały razem, a lew, jak wół, będzie jeść słomę."
+     "t": "I zniszczy na tej górze zasłonę rozpostartą nad wszystkimi ludźmi i przykrycie rozciągnięte nad wszystkimi narodami."
     },
     {
-     "c": "11",
+     "c": "25",
      "v": 8,
-     "t": "Niemowlę będzie się bawić nad jamą żmii; a dziecko włoży swą rękę do nory jadowitego węża."
+     "t": "Połknie śmierć w zwycięstwie, a Pan BÓG otrze łzy z każdego oblicza i zdejmie z całej ziemi hańbę swego ludu, bo tak PAN powiedział."
     },
     {
-     "c": "11",
+     "c": "25",
      "v": 9,
-     "t": "Nie będą wyrządzać krzywdy ani zabijać na całej mojej świętej górze, bo ziemia będzie napełniona poznaniem PANA, tak jak wody okrywają morze."
+     "t": "I w tym dniu będzie się mówić: Oto nasz Bóg, jego oczekiwaliśmy i on nas wybawi. To jest PAN, jego oczekiwaliśmy; będziemy się weselić i radować z jego zbawienia."
     },
     {
-     "c": "11",
+     "c": "25",
      "v": 10,
-     "t": "W tym dniu korzeń Jessego będzie stać jako sztandar dla narodów. Poganie będą się do niego zwracać, a jego odpoczynek będzie cudowny."
+     "t": "Na tej górze bowiem spocznie ręka PANA, a Moab będzie zdeptany przez niego, jak depcze się słomę na gnojowisku."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps 72",
+   "ref": "Ps 23",
    "verses": [
     {
-     "c": "72",
+     "c": "23",
      "v": 1,
-     "t": "Psalm dla Salomona. Boże, daj królowi swoje sądy i swoją sprawiedliwość synowi króla;"
+     "t": "Psalm Dawida. PAN jest moim pasterzem, niczego mi nie zabraknie."
     },
     {
-     "c": "72",
+     "c": "23",
      "v": 2,
-     "t": "Będzie sądził twój lud w sprawiedliwości, a twoich ubogich w prawości."
+     "t": "Sprawia, że kładę się na zielonych pastwiskach, prowadzi mnie nad spokojne wody."
     },
     {
-     "c": "72",
+     "c": "23",
      "v": 3,
-     "t": "Góry przyniosą ludowi pokój, a pagórki sprawiedliwość."
+     "t": "Posila moją duszę, prowadzi mnie ścieżkami sprawiedliwości ze względu na swoje imię."
     },
     {
-     "c": "72",
+     "c": "23",
      "v": 4,
-     "t": "Będzie sądził ubogich z ludu, wybawi synów potrzebującego, a zgniecie ciemiężyciela."
+     "t": "Choćbym nawet chodził doliną cienia śmierci, zła się nie ulęknę, bo ty jesteś ze mną; twoja laska i kij pocieszają mnie."
     },
     {
-     "c": "72",
+     "c": "23",
      "v": 5,
-     "t": "Będą się bać ciebie, póki trwać będzie słońce i księżyc, z pokolenia na pokolenie."
+     "t": "Zastawiasz przede mną stół wobec moich wrogów, namaszczasz mi głowę olejkiem, mój kielich przelewa się."
     },
     {
-     "c": "72",
+     "c": "23",
      "v": 6,
-     "t": "Zstąpi jak deszcz na skoszoną trawę, jak krople deszczu nawadniające ziemię."
-    },
-    {
-     "c": "72",
-     "v": 7,
-     "t": "Za jego dni zakwitnie sprawiedliwy i [będzie] obfitość pokoju, dopóki księżyc trwa."
-    },
-    {
-     "c": "72",
-     "v": 8,
-     "t": "Będzie panował od morza do morza, od rzeki aż po krańce ziemi."
-    },
-    {
-     "c": "72",
-     "v": 9,
-     "t": "Przed nim upadną mieszkańcy pustyni, a jego wrogowie będą proch lizać."
-    },
-    {
-     "c": "72",
-     "v": 10,
-     "t": "Królowie Tarszisz i wysp przyniosą dary, królowie Szeby i Saby złożą daninę."
-    },
-    {
-     "c": "72",
-     "v": 11,
-     "t": "I oddadzą mu pokłon wszyscy królowie; wszystkie narody będą mu służyć."
-    },
-    {
-     "c": "72",
-     "v": 12,
-     "t": "Ocali bowiem ubogiego, gdy zawoła, i nędznego, który nie ma pomocnika."
-    },
-    {
-     "c": "72",
-     "v": 13,
-     "t": "Zmiłuje się nad ubogim i potrzebującym i wybawi dusze nędzarzy."
-    },
-    {
-     "c": "72",
-     "v": 14,
-     "t": "Wybawi ich dusze od podstępu i przemocy, bo ich krew [jest] cenna w jego oczach."
-    },
-    {
-     "c": "72",
-     "v": 15,
-     "t": "I będzie żył, i dadzą mu złoto z Szeby; nieustannie będą się za niego modlić i codziennie mu błogosławić."
-    },
-    {
-     "c": "72",
-     "v": 16,
-     "t": "Gdy się zasieje garść zboża w ziemi na szczytach gór, jego plon zaszumi jak Liban, a mieszkańcy miast zakwitną jak polna trawa."
-    },
-    {
-     "c": "72",
-     "v": 17,
-     "t": "Jego imię [trwać] będzie na wieki; póki słońce trwa, trwać będzie jego imię; [ludzie] będą błogosławieni w nim, a wszystkie narody nazwą go błogosławionym."
-    },
-    {
-     "c": "72",
-     "v": 18,
-     "t": "Błogosławiony niech będzie PAN Bóg, Bóg Izraela, który sam jeden czyni cuda."
-    },
-    {
-     "c": "72",
-     "v": 19,
-     "t": "I błogosławione na wieki jego chwalebne imię; niech cała ziemia będzie napełniona jego chwałą. Amen, amen."
-    },
-    {
-     "c": "72",
-     "v": 20,
-     "t": "[I tu] się kończą modlitwy Dawida, syna Jessego."
+     "t": "Zaprawdę dobroć i miłosierdzie pójdą w ślad za mną po wszystkie dni mego życia i będę mieszkał w domu PANA przez długie czasy."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Łk 10,21-24",
+   "ref": "Mt 15,29-37",
    "verses": [
     {
-     "c": "10",
-     "v": 21,
-     "t": "W tej godzinie Jezus rozradował się w duchu i powiedział: Wysławiam cię, Ojcze, Panie nieba i ziemi, że zakryłeś te sprawy przed mądrymi i roztropnymi, a objawiłeś je niemowlętom. Tak, Ojcze, bo tak się tobie upodobało."
+     "c": "15",
+     "v": 29,
+     "t": "A Jezus odszedł stamtąd i przyszedł nad Morze Galilejskie. Wszedł na górę i tam usiadł."
     },
     {
-     "c": "10",
-     "v": 22,
-     "t": "Wszystko zostało mi przekazane od mego Ojca i nikt nie wie, kim jest Syn, tylko Ojciec, ani kim jest Ojciec, tylko Syn i ten, komu Syn zechce objawić."
+     "c": "15",
+     "v": 30,
+     "t": "I przyszły do niego wielkie tłumy, mając ze sobą chromych, ślepych, niemych, ułomnych oraz wielu innych. Położyli ich u nóg Jezusa, a on ich uzdrowił;"
     },
     {
-     "c": "10",
-     "v": 23,
-     "t": "Wtedy odwrócił się do uczniów i powiedział [do nich] na osobności: Błogosławione oczy, które widzą to, co [wy] widzicie."
+     "c": "15",
+     "v": 31,
+     "t": "Tak że tłumy dziwiły się, widząc, że niemi mówią, ułomni są uzdrowieni, chromi chodzą, a ślepi widzą. I wielbili Boga Izraela."
     },
     {
-     "c": "10",
-     "v": 24,
-     "t": "Bo mówię wam, że wielu proroków i królów pragnęło widzieć to, co wy widzicie, a nie zobaczyli, i słyszeć to, co [wy] słyszycie, a nie usłyszeli."
+     "c": "15",
+     "v": 32,
+     "t": "Lecz Jezus przywołał swoich uczniów i powiedział: Żal mi tych ludzi, bo już trzy dni przy mnie trwają i nie mają co jeść. Nie chcę ich odprawić głodnych, aby przypadkiem nie zasłabli w drodze."
+    },
+    {
+     "c": "15",
+     "v": 33,
+     "t": "Wtedy jego uczniowie powiedzieli mu: Skąd na tej pustyni weźmiemy tyle chleba, aby nakarmić takie mnóstwo ludzi?"
+    },
+    {
+     "c": "15",
+     "v": 34,
+     "t": "Zapytał ich Jezus: Ile macie chlebów? A oni odpowiedzieli: Siedem i kilka rybek."
+    },
+    {
+     "c": "15",
+     "v": 35,
+     "t": "I nakazał ludziom usiąść na ziemi."
+    },
+    {
+     "c": "15",
+     "v": 36,
+     "t": "Potem wziął te siedem chlebów i ryby, a podziękowawszy, łamał i dawał swoim uczniom, a uczniowie ludziom."
+    },
+    {
+     "c": "15",
+     "v": 37,
+     "t": "I jedli wszyscy do syta, a z pozostałych kawałków zebrali siedem pełnych koszy."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Nie będzie sądził z pozorów ani wyrokował według pogłosek; raczej rozsądzi biednych sprawiedliwie i pokornym w kraju wyda słuszny wyrok (Iz 11,3-4)",
+ "quote": "Pan Bóg otrze łzy z każdego oblicza, zdejmie hańbę ze swego ludu na całej ziemi, bo Pan przyrzekł (Iz 25,8)",
  "saint_info": []
 }
