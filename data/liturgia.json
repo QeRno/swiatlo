@@ -1,135 +1,247 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "source": "https://liturgia.wiara.pl/",
  "day": "1. tydzień Adwentu",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Błogosławionego Rafała Chylińskiego (prez); Świętego Chromacjusza z Akwilei (bp)"
+  "Świętego Franciszka Ksawerego, prezbitera (wspomnienie)",
+  "I Czwartek Miesiąca"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Iz 25,6-10a",
+   "ref": "Iz 26,1-6",
    "verses": [
     {
-     "c": "25",
+     "c": "26",
+     "v": 1,
+     "t": "W tym dniu śpiewana będzie taka pieśń w ziemi Judy: Mamy miasto obronne, [Bóg] zaopatrzy je w zbawienie jako mur i wały obronne."
+    },
+    {
+     "c": "26",
+     "v": 2,
+     "t": "Otwórzcie bramy, niech wejdzie naród sprawiedliwy, który strzeże prawdy."
+    },
+    {
+     "c": "26",
+     "v": 3,
+     "t": "Człowieka polegającego [na tobie] zachowujesz w doskonałym pokoju, bo tobie ufa."
+    },
+    {
+     "c": "26",
+     "v": 4,
+     "t": "Pokładajcie nadzieję w PANU na wieki, bo JEHOWA BÓG jest wieczną skałą."
+    },
+    {
+     "c": "26",
+     "v": 5,
+     "t": "On bowiem poniża tych, którzy mieszkają wysoko; burzy miasto wyniosłe, burzy je aż do ziemi, i strąca aż do prochu."
+    },
+    {
+     "c": "26",
      "v": 6,
-     "t": "Na tej górze PAN zastępów wyprawi wszystkim ludom ucztę z tłustych potraw, ucztę z wystałego wina, z tłustych potraw ze szpikiem, z wina wystałego i czystego."
-    },
-    {
-     "c": "25",
-     "v": 7,
-     "t": "I zniszczy na tej górze zasłonę rozpostartą nad wszystkimi ludźmi i przykrycie rozciągnięte nad wszystkimi narodami."
-    },
-    {
-     "c": "25",
-     "v": 8,
-     "t": "Połknie śmierć w zwycięstwie, a Pan BÓG otrze łzy z każdego oblicza i zdejmie z całej ziemi hańbę swego ludu, bo tak PAN powiedział."
-    },
-    {
-     "c": "25",
-     "v": 9,
-     "t": "I w tym dniu będzie się mówić: Oto nasz Bóg, jego oczekiwaliśmy i on nas wybawi. To jest PAN, jego oczekiwaliśmy; będziemy się weselić i radować z jego zbawienia."
-    },
-    {
-     "c": "25",
-     "v": 10,
-     "t": "Na tej górze bowiem spocznie ręka PANA, a Moab będzie zdeptany przez niego, jak depcze się słomę na gnojowisku."
+     "t": "Depcze je noga; nogi ubogiego, stopy nędzarzy."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps 23",
+   "ref": "Ps 118",
    "verses": [
     {
-     "c": "23",
+     "c": "118",
      "v": 1,
-     "t": "Psalm Dawida. PAN jest moim pasterzem, niczego mi nie zabraknie."
+     "t": "Wysławiajcie PANA, bo jest dobry, bo jego miłosierdzie [trwa] na wieki."
     },
     {
-     "c": "23",
+     "c": "118",
      "v": 2,
-     "t": "Sprawia, że kładę się na zielonych pastwiskach, prowadzi mnie nad spokojne wody."
+     "t": "Niech powie teraz Izrael, że jego miłosierdzie [trwa] na wieki."
     },
     {
-     "c": "23",
+     "c": "118",
      "v": 3,
-     "t": "Posila moją duszę, prowadzi mnie ścieżkami sprawiedliwości ze względu na swoje imię."
+     "t": "Niech powie teraz dom Aarona, że jego miłosierdzie [trwa] na wieki."
     },
     {
-     "c": "23",
+     "c": "118",
      "v": 4,
-     "t": "Choćbym nawet chodził doliną cienia śmierci, zła się nie ulęknę, bo ty jesteś ze mną; twoja laska i kij pocieszają mnie."
+     "t": "Niech powiedzą teraz ci, którzy się boją PANA, że jego miłosierdzie [trwa] na wieki."
     },
     {
-     "c": "23",
+     "c": "118",
      "v": 5,
-     "t": "Zastawiasz przede mną stół wobec moich wrogów, namaszczasz mi głowę olejkiem, mój kielich przelewa się."
+     "t": "Wzywałem PANA w ucisku; PAN mnie wysłuchał i postawił mnie na miejscu przestronnym."
     },
     {
-     "c": "23",
+     "c": "118",
      "v": 6,
-     "t": "Zaprawdę dobroć i miłosierdzie pójdą w ślad za mną po wszystkie dni mego życia i będę mieszkał w domu PANA przez długie czasy."
+     "t": "PAN jest ze mną, nie będę się bał; cóż może mi uczynić człowiek?"
+    },
+    {
+     "c": "118",
+     "v": 7,
+     "t": "PAN jest ze mną wśród tych, którzy mi pomagają, więc zobaczę [pomstę] nad tymi, którzy mnie nienawidzą."
+    },
+    {
+     "c": "118",
+     "v": 8,
+     "t": "Lepiej ufać PANU, niż polegać na człowieku."
+    },
+    {
+     "c": "118",
+     "v": 9,
+     "t": "Lepiej ufać PANU, niż polegać na władcach."
+    },
+    {
+     "c": "118",
+     "v": 10,
+     "t": "Wszystkie narody mnie otoczyły, ale w imię PANA wytępiłem je."
+    },
+    {
+     "c": "118",
+     "v": 11,
+     "t": "Otoczyły mnie, tak, otoczyły mnie, ale w imię PANA wytępiłem je."
+    },
+    {
+     "c": "118",
+     "v": 12,
+     "t": "Otoczyły mnie jak pszczoły, ale zgasły [jak] ogień z cierni, bo w imię PANA wytępiłem je."
+    },
+    {
+     "c": "118",
+     "v": 13,
+     "t": "Pchnąłeś mnie silnie, abym upadł, ale PAN mi pomógł."
+    },
+    {
+     "c": "118",
+     "v": 14,
+     "t": "PAN [jest] moją siłą i pieśnią, on stał się moim zbawieniem."
+    },
+    {
+     "c": "118",
+     "v": 15,
+     "t": "Głos radości i zbawienia w namiotach sprawiedliwych: Prawica PANA działa potężnie;"
+    },
+    {
+     "c": "118",
+     "v": 16,
+     "t": "Prawica PANA jest wywyższona, prawica PANA działa potężnie."
+    },
+    {
+     "c": "118",
+     "v": 17,
+     "t": "Nie umrę, lecz będę żył i opowiadał dzieła PANA."
+    },
+    {
+     "c": "118",
+     "v": 18,
+     "t": "PAN ukarał mnie surowo, ale nie wydał mnie na śmierć."
+    },
+    {
+     "c": "118",
+     "v": 19,
+     "t": "Otwórzcie mi bramy sprawiedliwości, a wejdę w nie i będę wysławiał PANA."
+    },
+    {
+     "c": "118",
+     "v": 20,
+     "t": "To jest brama PANA, którą wchodzą sprawiedliwi."
+    },
+    {
+     "c": "118",
+     "v": 21,
+     "t": "Będę cię wysławiać, bo mnie wysłuchałeś i stałeś się moim zbawieniem."
+    },
+    {
+     "c": "118",
+     "v": 22,
+     "t": "Kamień, [który] odrzucili budujący, stał się kamieniem węgielnym."
+    },
+    {
+     "c": "118",
+     "v": 23,
+     "t": "PAN to sprawił i jest to cudowne w naszych oczach."
+    },
+    {
+     "c": "118",
+     "v": 24,
+     "t": "Oto dzień, który PAN uczynił, weselmy się i radujmy się w nim."
+    },
+    {
+     "c": "118",
+     "v": 25,
+     "t": "Proszę, PANIE, wybaw teraz; proszę, PANIE, daj pomyślność."
+    },
+    {
+     "c": "118",
+     "v": 26,
+     "t": "Błogosławiony, który przychodzi w imię PANA; błogosławimy wam z domu PANA."
+    },
+    {
+     "c": "118",
+     "v": 27,
+     "t": "Bóg jest PANEM, on nas oświecił; przywiążcie baranki powrozami aż do rogów ołtarza."
+    },
+    {
+     "c": "118",
+     "v": 28,
+     "t": "Ty jesteś moim Bogiem, będę cię wysławiać; mój Boże, będę cię wywyższać."
+    },
+    {
+     "c": "118",
+     "v": 29,
+     "t": "Wysławiajcie PANA, bo [jest] dobry, bo jego miłosierdzie [trwa] na wieki."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Mt 15,29-37",
+   "ref": "Mt 7,21.24-27",
    "verses": [
     {
-     "c": "15",
-     "v": 29,
-     "t": "A Jezus odszedł stamtąd i przyszedł nad Morze Galilejskie. Wszedł na górę i tam usiadł."
+     "c": "7",
+     "v": 21,
+     "t": "Nie każdy, kto mi mówi: Panie, Panie, wejdzie do królestwa niebieskiego, lecz ten, kto wypełnia wolę mojego Ojca, który jest w niebie."
     },
     {
-     "c": "15",
-     "v": 30,
-     "t": "I przyszły do niego wielkie tłumy, mając ze sobą chromych, ślepych, niemych, ułomnych oraz wielu innych. Położyli ich u nóg Jezusa, a on ich uzdrowił;"
+     "c": "7",
+     "v": 24,
+     "t": "Każdego więc, kto słucha tych moich słów i wypełnia je, przyrównam do człowieka mądrego, który zbudował swój dom na skale."
     },
     {
-     "c": "15",
-     "v": 31,
-     "t": "Tak że tłumy dziwiły się, widząc, że niemi mówią, ułomni są uzdrowieni, chromi chodzą, a ślepi widzą. I wielbili Boga Izraela."
+     "c": "7",
+     "v": 25,
+     "t": "I spadł deszcz, przyszła powódź, zerwały się wichry i uderzyły w ten dom, ale się nie zawalił, bo był założony na skale."
     },
     {
-     "c": "15",
-     "v": 32,
-     "t": "Lecz Jezus przywołał swoich uczniów i powiedział: Żal mi tych ludzi, bo już trzy dni przy mnie trwają i nie mają co jeść. Nie chcę ich odprawić głodnych, aby przypadkiem nie zasłabli w drodze."
+     "c": "7",
+     "v": 26,
+     "t": "A każdy, kto słucha tych moich słów, a nie wypełnia ich, będzie przyrównany do człowieka głupiego, który zbudował swój dom na piasku."
     },
     {
-     "c": "15",
-     "v": 33,
-     "t": "Wtedy jego uczniowie powiedzieli mu: Skąd na tej pustyni weźmiemy tyle chleba, aby nakarmić takie mnóstwo ludzi?"
-    },
-    {
-     "c": "15",
-     "v": 34,
-     "t": "Zapytał ich Jezus: Ile macie chlebów? A oni odpowiedzieli: Siedem i kilka rybek."
-    },
-    {
-     "c": "15",
-     "v": 35,
-     "t": "I nakazał ludziom usiąść na ziemi."
-    },
-    {
-     "c": "15",
-     "v": 36,
-     "t": "Potem wziął te siedem chlebów i ryby, a podziękowawszy, łamał i dawał swoim uczniom, a uczniowie ludziom."
-    },
-    {
-     "c": "15",
-     "v": 37,
-     "t": "I jedli wszyscy do syta, a z pozostałych kawałków zebrali siedem pełnych koszy."
+     "c": "7",
+     "v": 27,
+     "t": "I spadł deszcz, przyszła powódź, zerwały się wichry i uderzyły w ten dom, i zawalił się, a jego upadek był wielki."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Pan Bóg otrze łzy z każdego oblicza, zdejmie hańbę ze swego ludu na całej ziemi, bo Pan przyrzekł (Iz 25,8)",
- "saint_info": []
+ "quote": "Złóżcie nadzieję w Panu na zawsze, bo Pan jest wiekuistą skałą! (Iz 26,4)",
+ "saint_info": [
+  {
+   "title": "Franciszek Ksawery",
+   "text": "Franciszek Ksawery, właśc. Francisco de Jaso y Azpilcueta – baskijsko-hiszpański duchowny katolicki; kapłan w stopniu prezbitera, członek zakonu jezuitów, który współtworzył, misjonarz; święty katolicki zaliczany do wyznawców i zwany apostołem Indii.",
+   "source": "Wikipedia, licencja CC BY-SA 4.0"
+  },
+  {
+   "title": "Ukrzyżowanie Jezusa Chrystusa",
+   "text": "Ukrzyżowanie Jezusa Chrystusa – najważniejsze, obok zmartwychwstania Jezusa Chrystusa, wydarzenie opisane w Nowym Testamencie, dotyczące ukrzyżowania Jezusa Chrystusa. W chrześcijaństwie jest uważane za wydarzenie o charakterze zbawczym i stanowi (obok zmartwychwstania) główny temat nauki o odkupieniu.",
+   "source": "Wikipedia, licencja CC BY-SA 4.0"
+  }
+ ]
 }
