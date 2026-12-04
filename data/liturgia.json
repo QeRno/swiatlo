@@ -1,243 +1,173 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "source": "https://liturgia.wiara.pl/",
  "day": "1. tydzień Adwentu",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętego Franciszka Ksawerego, prezbitera (wspomnienie)",
-  "I Czwartek Miesiąca"
+  "Świętego Jana Damasceńskiego (prez dK); Świętej Barbary (dz m)",
+  "I Piątek Miesiąca"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Iz 26,1-6",
+   "ref": "Iz 29,17-24",
    "verses": [
     {
-     "c": "26",
-     "v": 1,
-     "t": "W tym dniu śpiewana będzie taka pieśń w ziemi Judy: Mamy miasto obronne, [Bóg] zaopatrzy je w zbawienie jako mur i wały obronne."
+     "c": "29",
+     "v": 17,
+     "t": "Czyż nie w bardzo krótkim czasie Liban obróci się w pole, a pole będzie uważane za las?"
     },
     {
-     "c": "26",
-     "v": 2,
-     "t": "Otwórzcie bramy, niech wejdzie naród sprawiedliwy, który strzeże prawdy."
+     "c": "29",
+     "v": 18,
+     "t": "Tego dnia głusi usłyszą słowa księgi, a oczy ślepych przejrzą z mroku i ciemności."
     },
     {
-     "c": "26",
-     "v": 3,
-     "t": "Człowieka polegającego [na tobie] zachowujesz w doskonałym pokoju, bo tobie ufa."
+     "c": "29",
+     "v": 19,
+     "t": "Cisi jeszcze bardziej się rozweselą w PANU, a ubodzy spośród ludzi rozradują się w Świętym Izraela."
     },
     {
-     "c": "26",
-     "v": 4,
-     "t": "Pokładajcie nadzieję w PANU na wieki, bo JEHOWA BÓG jest wieczną skałą."
+     "c": "29",
+     "v": 20,
+     "t": "Gdyż nastanie kres dla okrutnika, zniszczeje szyderca i zostaną wytępieni wszyscy, którzy czyhają na nieprawość;"
     },
     {
-     "c": "26",
-     "v": 5,
-     "t": "On bowiem poniża tych, którzy mieszkają wysoko; burzy miasto wyniosłe, burzy je aż do ziemi, i strąca aż do prochu."
+     "c": "29",
+     "v": 21,
+     "t": "Którzy obwiniają człowieka za słowo, zastawiają sidło na tego, który ich strofuje w bramie, i bez powodu doprowadzają sprawiedliwego do upadku."
     },
     {
-     "c": "26",
-     "v": 6,
-     "t": "Depcze je noga; nogi ubogiego, stopy nędzarzy."
+     "c": "29",
+     "v": 22,
+     "t": "Dlatego tak mówi PAN, który odkupił Abrahama, o domu Jakuba: Jakub już więcej nie zazna wstydu ani jego twarz już nie zblednie."
+    },
+    {
+     "c": "29",
+     "v": 23,
+     "t": "Gdy bowiem ujrzy pośród siebie swoich synów, dzieło moich rąk, poświęcą moje imię, poświęcą Świętego Jakuba, i będą się bać Boga Izraela."
+    },
+    {
+     "c": "29",
+     "v": 24,
+     "t": "Ci, którzy błądzili duchem, nabiorą rozumu, ci, którzy szemrali, przyjmą naukę."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps 118",
+   "ref": "Ps 27",
    "verses": [
     {
-     "c": "118",
+     "c": "27",
      "v": 1,
-     "t": "Wysławiajcie PANA, bo jest dobry, bo jego miłosierdzie [trwa] na wieki."
+     "t": "Psalm Dawida. PAN jest moją światłością i moim zbawieniem, kogóż będę się bać? PAN jest mocą mego życia, kogóż mam się lękać?"
     },
     {
-     "c": "118",
+     "c": "27",
      "v": 2,
-     "t": "Niech powie teraz Izrael, że jego miłosierdzie [trwa] na wieki."
+     "t": "Gdy złoczyńcy, moi przeciwnicy i wrogowie, wystąpili przeciwko mnie, aby pożreć moje ciało, potknęli się i upadli."
     },
     {
-     "c": "118",
+     "c": "27",
      "v": 3,
-     "t": "Niech powie teraz dom Aarona, że jego miłosierdzie [trwa] na wieki."
+     "t": "Choćby wojsko rozbiło naprzeciw mnie obóz, moje serce się nie ulęknie; choćby wojna wybuchła przeciw mnie, nawet wtedy będę ufał."
     },
     {
-     "c": "118",
+     "c": "27",
      "v": 4,
-     "t": "Niech powiedzą teraz ci, którzy się boją PANA, że jego miłosierdzie [trwa] na wieki."
+     "t": "O jedno proszę PANA i o to będę zabiegał: abym mieszkał w domu PANA po wszystkie dni mego życia, abym oglądał piękno PANA i dowiadywał się w jego świątyni."
     },
     {
-     "c": "118",
+     "c": "27",
      "v": 5,
-     "t": "Wzywałem PANA w ucisku; PAN mnie wysłuchał i postawił mnie na miejscu przestronnym."
+     "t": "Skryje mnie bowiem w dniu niedoli w swoim przybytku, schowa mnie w ukryciu swego namiotu [i] wyniesie mnie na skałę."
     },
     {
-     "c": "118",
+     "c": "27",
      "v": 6,
-     "t": "PAN jest ze mną, nie będę się bał; cóż może mi uczynić człowiek?"
+     "t": "A teraz moja głowa będzie wzniesiona nad moimi nieprzyjaciółmi, którzy mnie otaczają; będę składał w jego przybytku ofiary radości, będę śpiewał i oddawał PANU chwałę."
     },
     {
-     "c": "118",
+     "c": "27",
      "v": 7,
-     "t": "PAN jest ze mną wśród tych, którzy mi pomagają, więc zobaczę [pomstę] nad tymi, którzy mnie nienawidzą."
+     "t": "Usłysz, PANIE, mój głos, [gdy] wołam; zmiłuj się nade mną i wysłuchaj mnie."
     },
     {
-     "c": "118",
+     "c": "27",
      "v": 8,
-     "t": "Lepiej ufać PANU, niż polegać na człowieku."
+     "t": "[Gdy mówiłeś]: Szukajcie mojego oblicza, moje serce mówiło do ciebie: Twojego oblicza, PANIE, będę szukać."
     },
     {
-     "c": "118",
+     "c": "27",
      "v": 9,
-     "t": "Lepiej ufać PANU, niż polegać na władcach."
+     "t": "Nie ukrywaj przede mną twojego oblicza ani nie odtrącaj w gniewie swego sługi; ty jesteś moją pomocą, nie opuszczaj mnie i nie odchodź, Boże mego zbawienia."
     },
     {
-     "c": "118",
+     "c": "27",
      "v": 10,
-     "t": "Wszystkie narody mnie otoczyły, ale w imię PANA wytępiłem je."
+     "t": "Choćby ojciec i matka opuścili mnie, to PAN mnie przygarnie."
     },
     {
-     "c": "118",
+     "c": "27",
      "v": 11,
-     "t": "Otoczyły mnie, tak, otoczyły mnie, ale w imię PANA wytępiłem je."
+     "t": "Naucz mnie, PANIE, twojej drogi i prowadź mnie ścieżką prostą ze względu na moich wrogów."
     },
     {
-     "c": "118",
+     "c": "27",
      "v": 12,
-     "t": "Otoczyły mnie jak pszczoły, ale zgasły [jak] ogień z cierni, bo w imię PANA wytępiłem je."
+     "t": "Nie wydawaj mnie na pastwę moich nieprzyjaciół, bo powstali przeciwko mnie fałszywi świadkowie i ci, którzy dyszą okrucieństwem."
     },
     {
-     "c": "118",
+     "c": "27",
      "v": 13,
-     "t": "Pchnąłeś mnie silnie, abym upadł, ale PAN mi pomógł."
+     "t": "[Zniechęciłbym się], gdybym nie wierzył, że będę oglądał dobroć PANA w ziemi żyjących."
     },
     {
-     "c": "118",
+     "c": "27",
      "v": 14,
-     "t": "PAN [jest] moją siłą i pieśnią, on stał się moim zbawieniem."
-    },
-    {
-     "c": "118",
-     "v": 15,
-     "t": "Głos radości i zbawienia w namiotach sprawiedliwych: Prawica PANA działa potężnie;"
-    },
-    {
-     "c": "118",
-     "v": 16,
-     "t": "Prawica PANA jest wywyższona, prawica PANA działa potężnie."
-    },
-    {
-     "c": "118",
-     "v": 17,
-     "t": "Nie umrę, lecz będę żył i opowiadał dzieła PANA."
-    },
-    {
-     "c": "118",
-     "v": 18,
-     "t": "PAN ukarał mnie surowo, ale nie wydał mnie na śmierć."
-    },
-    {
-     "c": "118",
-     "v": 19,
-     "t": "Otwórzcie mi bramy sprawiedliwości, a wejdę w nie i będę wysławiał PANA."
-    },
-    {
-     "c": "118",
-     "v": 20,
-     "t": "To jest brama PANA, którą wchodzą sprawiedliwi."
-    },
-    {
-     "c": "118",
-     "v": 21,
-     "t": "Będę cię wysławiać, bo mnie wysłuchałeś i stałeś się moim zbawieniem."
-    },
-    {
-     "c": "118",
-     "v": 22,
-     "t": "Kamień, [który] odrzucili budujący, stał się kamieniem węgielnym."
-    },
-    {
-     "c": "118",
-     "v": 23,
-     "t": "PAN to sprawił i jest to cudowne w naszych oczach."
-    },
-    {
-     "c": "118",
-     "v": 24,
-     "t": "Oto dzień, który PAN uczynił, weselmy się i radujmy się w nim."
-    },
-    {
-     "c": "118",
-     "v": 25,
-     "t": "Proszę, PANIE, wybaw teraz; proszę, PANIE, daj pomyślność."
-    },
-    {
-     "c": "118",
-     "v": 26,
-     "t": "Błogosławiony, który przychodzi w imię PANA; błogosławimy wam z domu PANA."
-    },
-    {
-     "c": "118",
-     "v": 27,
-     "t": "Bóg jest PANEM, on nas oświecił; przywiążcie baranki powrozami aż do rogów ołtarza."
-    },
-    {
-     "c": "118",
-     "v": 28,
-     "t": "Ty jesteś moim Bogiem, będę cię wysławiać; mój Boże, będę cię wywyższać."
-    },
-    {
-     "c": "118",
-     "v": 29,
-     "t": "Wysławiajcie PANA, bo [jest] dobry, bo jego miłosierdzie [trwa] na wieki."
+     "t": "Oczekuj PANA, bądź dzielny, [a on] umocni twoje serce; oczekuj więc PANA."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Mt 7,21.24-27",
+   "ref": "Mt 9,27-31",
    "verses": [
     {
-     "c": "7",
-     "v": 21,
-     "t": "Nie każdy, kto mi mówi: Panie, Panie, wejdzie do królestwa niebieskiego, lecz ten, kto wypełnia wolę mojego Ojca, który jest w niebie."
-    },
-    {
-     "c": "7",
-     "v": 24,
-     "t": "Każdego więc, kto słucha tych moich słów i wypełnia je, przyrównam do człowieka mądrego, który zbudował swój dom na skale."
-    },
-    {
-     "c": "7",
-     "v": 25,
-     "t": "I spadł deszcz, przyszła powódź, zerwały się wichry i uderzyły w ten dom, ale się nie zawalił, bo był założony na skale."
-    },
-    {
-     "c": "7",
-     "v": 26,
-     "t": "A każdy, kto słucha tych moich słów, a nie wypełnia ich, będzie przyrównany do człowieka głupiego, który zbudował swój dom na piasku."
-    },
-    {
-     "c": "7",
+     "c": "9",
      "v": 27,
-     "t": "I spadł deszcz, przyszła powódź, zerwały się wichry i uderzyły w ten dom, i zawalił się, a jego upadek był wielki."
+     "t": "A gdy Jezus odchodził stamtąd, szli za nim dwaj ślepi i wołali: Synu Dawida, zmiłuj się nad nami!"
+    },
+    {
+     "c": "9",
+     "v": 28,
+     "t": "Gdy zaś wszedł do domu, przyszli do niego ślepi. I zapytał ich Jezus: Wierzycie, że mogę to uczynić? Odpowiedzieli mu: Tak, Panie."
+    },
+    {
+     "c": "9",
+     "v": 29,
+     "t": "Wtedy dotknął ich oczu i powiedział: Według waszej wiary niech się wam stanie."
+    },
+    {
+     "c": "9",
+     "v": 30,
+     "t": "I otworzyły się ich oczy, a Jezus przykazał im surowo: Uważajcie, aby nikt się [o tym] nie dowiedział."
+    },
+    {
+     "c": "9",
+     "v": 31,
+     "t": "Lecz oni, wyszedłszy, rozsławili go po całej tamtejszej ziemi."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Złóżcie nadzieję w Panu na zawsze, bo Pan jest wiekuistą skałą! (Iz 26,4)",
+ "quote": "Wytępieni zostaną wszyscy, co za złem gonią: którzy słowem przywodzą drugiego do grzechu (...) (Iz 19,20b-21a)",
  "saint_info": [
-  {
-   "title": "Franciszek Ksawery",
-   "text": "Franciszek Ksawery, właśc. Francisco de Jaso y Azpilcueta – baskijsko-hiszpański duchowny katolicki; kapłan w stopniu prezbitera, członek zakonu jezuitów, który współtworzył, misjonarz; święty katolicki zaliczany do wyznawców i zwany apostołem Indii.",
-   "source": "Wikipedia, licencja CC BY-SA 4.0"
-  },
   {
    "title": "Ukrzyżowanie Jezusa Chrystusa",
    "text": "Ukrzyżowanie Jezusa Chrystusa – najważniejsze, obok zmartwychwstania Jezusa Chrystusa, wydarzenie opisane w Nowym Testamencie, dotyczące ukrzyżowania Jezusa Chrystusa. W chrześcijaństwie jest uważane za wydarzenie o charakterze zbawczym i stanowi (obok zmartwychwstania) główny temat nauki o odkupieniu.",
