@@ -1,176 +1,226 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "source": "https://liturgia.wiara.pl/",
  "day": "1. tydzień Adwentu",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętego Jana Damasceńskiego (prez dK); Świętej Barbary (dz m)",
-  "I Piątek Miesiąca"
+  "Świętego Saby (o)",
+  "I Sobota Miesiąca"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Iz 29,17-24",
+   "ref": "Iz 30,19-21.23-26",
    "verses": [
     {
-     "c": "29",
-     "v": 17,
-     "t": "Czyż nie w bardzo krótkim czasie Liban obróci się w pole, a pole będzie uważane za las?"
-    },
-    {
-     "c": "29",
-     "v": 18,
-     "t": "Tego dnia głusi usłyszą słowa księgi, a oczy ślepych przejrzą z mroku i ciemności."
-    },
-    {
-     "c": "29",
+     "c": "30",
      "v": 19,
-     "t": "Cisi jeszcze bardziej się rozweselą w PANU, a ubodzy spośród ludzi rozradują się w Świętym Izraela."
+     "t": "Lud bowiem będzie mieszkał na Syjonie, w Jerozolimie, nie będziesz już płakał. Na pewno zlituje się nad tobą na głos twego wołania, a gdy tylko [cię] usłyszy, odezwie się."
     },
     {
-     "c": "29",
+     "c": "30",
      "v": 20,
-     "t": "Gdyż nastanie kres dla okrutnika, zniszczeje szyderca i zostaną wytępieni wszyscy, którzy czyhają na nieprawość;"
+     "t": "A choć Pan dał wam chleb niedoli i wodę ucisku, to jednak twoi nauczyciele nie będą już usunięci, ale twoje oczy zobaczą twoich nauczycieli;"
     },
     {
-     "c": "29",
+     "c": "30",
      "v": 21,
-     "t": "Którzy obwiniają człowieka za słowo, zastawiają sidło na tego, który ich strofuje w bramie, i bez powodu doprowadzają sprawiedliwego do upadku."
+     "t": "Twoje uszy usłyszą słowo wołające za tobą: To jest droga, chodźcie nią – gdybyście zboczyli na prawo lub na lewo."
     },
     {
-     "c": "29",
-     "v": 22,
-     "t": "Dlatego tak mówi PAN, który odkupił Abrahama, o domu Jakuba: Jakub już więcej nie zazna wstydu ani jego twarz już nie zblednie."
-    },
-    {
-     "c": "29",
+     "c": "30",
      "v": 23,
-     "t": "Gdy bowiem ujrzy pośród siebie swoich synów, dzieło moich rąk, poświęcą moje imię, poświęcą Świętego Jakuba, i będą się bać Boga Izraela."
+     "t": "Bóg ześle deszcz na twój siew, którym obsiewasz ziemię, i chleb z plonów ziemi będzie syty i obfity. W tym dniu twoje bydło będzie się pasło na rozległych pastwiskach."
     },
     {
-     "c": "29",
+     "c": "30",
      "v": 24,
-     "t": "Ci, którzy błądzili duchem, nabiorą rozumu, ci, którzy szemrali, przyjmą naukę."
+     "t": "Także woły i osły uprawiające ziemię będą się karmić czystą paszą, która została przesiana wiejadłem i szuflą."
+    },
+    {
+     "c": "30",
+     "v": 25,
+     "t": "Na każdej wysokiej górze i na każdym wyniosłym pagórku będą strumienie i potoki wód, w dniu wielkiej rzezi, gdy wieże upadną."
+    },
+    {
+     "c": "30",
+     "v": 26,
+     "t": "Światło księżyca będzie jak światło słońca, światło słońca będzie siedmiokrotnie [jaśniejsze], jakby światło siedmiu dni – w dniu, kiedy PAN obwiąże złamanie swego ludu i uleczy zadaną mu ranę."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps 27",
+   "ref": "Ps 147A",
    "verses": [
     {
-     "c": "27",
+     "c": "147",
      "v": 1,
-     "t": "Psalm Dawida. PAN jest moją światłością i moim zbawieniem, kogóż będę się bać? PAN jest mocą mego życia, kogóż mam się lękać?"
+     "t": "Chwalcie PANA, bo dobrze [jest] śpiewać naszemu Bogu; jest [to] bowiem miłe i piękna jest chwała."
     },
     {
-     "c": "27",
+     "c": "147",
      "v": 2,
-     "t": "Gdy złoczyńcy, moi przeciwnicy i wrogowie, wystąpili przeciwko mnie, aby pożreć moje ciało, potknęli się i upadli."
+     "t": "PAN buduje Jeruzalem [i] gromadzi rozproszonych Izraela."
     },
     {
-     "c": "27",
+     "c": "147",
      "v": 3,
-     "t": "Choćby wojsko rozbiło naprzeciw mnie obóz, moje serce się nie ulęknie; choćby wojna wybuchła przeciw mnie, nawet wtedy będę ufał."
+     "t": "On uzdrawia skruszonych w sercu i opatruje ich rany."
     },
     {
-     "c": "27",
+     "c": "147",
      "v": 4,
-     "t": "O jedno proszę PANA i o to będę zabiegał: abym mieszkał w domu PANA po wszystkie dni mego życia, abym oglądał piękno PANA i dowiadywał się w jego świątyni."
+     "t": "On liczy gwiazdy, nazywa każdą z nich po imieniu."
     },
     {
-     "c": "27",
+     "c": "147",
      "v": 5,
-     "t": "Skryje mnie bowiem w dniu niedoli w swoim przybytku, schowa mnie w ukryciu swego namiotu [i] wyniesie mnie na skałę."
+     "t": "Wielki [jest] nasz Pan i zasobny w moc; jego mądrość jest niezmierzona."
     },
     {
-     "c": "27",
+     "c": "147",
      "v": 6,
-     "t": "A teraz moja głowa będzie wzniesiona nad moimi nieprzyjaciółmi, którzy mnie otaczają; będę składał w jego przybytku ofiary radości, będę śpiewał i oddawał PANU chwałę."
+     "t": "PAN podnosi pokornych, [a] niegodziwych poniża aż do ziemi."
     },
     {
-     "c": "27",
+     "c": "147",
      "v": 7,
-     "t": "Usłysz, PANIE, mój głos, [gdy] wołam; zmiłuj się nade mną i wysłuchaj mnie."
+     "t": "Śpiewajcie PANU z dziękczynieniem; śpiewajcie naszemu Bogu przy dźwiękach harfy;"
     },
     {
-     "c": "27",
+     "c": "147",
      "v": 8,
-     "t": "[Gdy mówiłeś]: Szukajcie mojego oblicza, moje serce mówiło do ciebie: Twojego oblicza, PANIE, będę szukać."
+     "t": "Który okrywa niebiosa obłokami [i] przygotowuje deszcz dla ziemi; który sprawia, że trawa rośnie na górach;"
     },
     {
-     "c": "27",
+     "c": "147",
      "v": 9,
-     "t": "Nie ukrywaj przede mną twojego oblicza ani nie odtrącaj w gniewie swego sługi; ty jesteś moją pomocą, nie opuszczaj mnie i nie odchodź, Boże mego zbawienia."
+     "t": "Który daje pokarm bydłu i młodym krukom wołającym [do niego]."
     },
     {
-     "c": "27",
+     "c": "147",
      "v": 10,
-     "t": "Choćby ojciec i matka opuścili mnie, to PAN mnie przygarnie."
+     "t": "Nie lubuje się w mocy konia ani nie ma upodobania w goleniach mężczyzny."
     },
     {
-     "c": "27",
+     "c": "147",
      "v": 11,
-     "t": "Naucz mnie, PANIE, twojej drogi i prowadź mnie ścieżką prostą ze względu na moich wrogów."
+     "t": "PAN ma upodobanie w tych, którzy się go boją, którzy ufają jego miłosierdziu."
     },
     {
-     "c": "27",
+     "c": "147",
      "v": 12,
-     "t": "Nie wydawaj mnie na pastwę moich nieprzyjaciół, bo powstali przeciwko mnie fałszywi świadkowie i ci, którzy dyszą okrucieństwem."
+     "t": "Chwal PANA, Jeruzalem; chwal swego Boga, Syjonie."
     },
     {
-     "c": "27",
+     "c": "147",
      "v": 13,
-     "t": "[Zniechęciłbym się], gdybym nie wierzył, że będę oglądał dobroć PANA w ziemi żyjących."
+     "t": "On bowiem umacnia zasuwy twoich bram i błogosławi synów twoich pośród ciebie."
     },
     {
-     "c": "27",
+     "c": "147",
      "v": 14,
-     "t": "Oczekuj PANA, bądź dzielny, [a on] umocni twoje serce; oczekuj więc PANA."
+     "t": "Zapewnia pokój w twoich granicach i syci cię najwyborniejszą pszenicą."
+    },
+    {
+     "c": "147",
+     "v": 15,
+     "t": "On wysyła swój rozkaz na ziemię; szybko biegnie jego słowo."
+    },
+    {
+     "c": "147",
+     "v": 16,
+     "t": "On daje śnieg jak wełnę, rozsypuje szron jak popiół."
+    },
+    {
+     "c": "147",
+     "v": 17,
+     "t": "Rzuca swój lód jak okruchy; któż ostoi się przed jego zimnem?"
+    },
+    {
+     "c": "147",
+     "v": 18,
+     "t": "Posyła swoje słowo i [lody] topnieją; wionie swym wiatrem i wody spływają."
+    },
+    {
+     "c": "147",
+     "v": 19,
+     "t": "Oznajmia swe słowo Jakubowi, swe prawa i sądy Izraelowi."
+    },
+    {
+     "c": "147",
+     "v": 20,
+     "t": "Nie uczynił tak żadnemu narodowi, nie poznali jego sądów. Alleluja."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Mt 9,27-31",
+   "ref": "Mt 9,35-10,1.5a.6-8",
    "verses": [
     {
      "c": "9",
-     "v": 27,
-     "t": "A gdy Jezus odchodził stamtąd, szli za nim dwaj ślepi i wołali: Synu Dawida, zmiłuj się nad nami!"
+     "v": 35,
+     "t": "I obchodził Jezus wszystkie miasta i wioski, nauczając w ich synagogach i głosząc ewangelię królestwa, uzdrawiając wszystkie choroby i wszelkie słabości wśród ludzi."
     },
     {
      "c": "9",
-     "v": 28,
-     "t": "Gdy zaś wszedł do domu, przyszli do niego ślepi. I zapytał ich Jezus: Wierzycie, że mogę to uczynić? Odpowiedzieli mu: Tak, Panie."
+     "v": 36,
+     "t": "A widząc [tłumy] ludzi, użalił się nad nimi, bo byli utrudzeni i rozproszeni jak owce niemające pasterza."
     },
     {
      "c": "9",
-     "v": 29,
-     "t": "Wtedy dotknął ich oczu i powiedział: Według waszej wiary niech się wam stanie."
+     "v": 37,
+     "t": "Wtedy powiedział do swoich uczniów: Żniwo wprawdzie wielkie, ale robotników mało."
     },
     {
      "c": "9",
-     "v": 30,
-     "t": "I otworzyły się ich oczy, a Jezus przykazał im surowo: Uważajcie, aby nikt się [o tym] nie dowiedział."
+     "v": 38,
+     "t": "Proście więc Pana żniwa, aby wysłał robotników na swoje żniwo."
     },
     {
-     "c": "9",
-     "v": 31,
-     "t": "Lecz oni, wyszedłszy, rozsławili go po całej tamtejszej ziemi."
+     "c": "10",
+     "v": 1,
+     "t": "A przywoławszy swoich dwunastu uczniów, dał im moc nad duchami nieczystymi, aby je wypędzali i [aby] uzdrawiali wszystkie choroby i wszelkie słabości."
+    },
+    {
+     "c": "10",
+     "v": 5,
+     "t": "Tych dwunastu posłał Jezus i nakazał im: Nie wchodźcie na drogę pogan i nie wstępujcie do [żadnego] miasta Samarytan."
+    },
+    {
+     "c": "10",
+     "v": 6,
+     "t": "Idźcie raczej do owiec zaginionych z domu Izraela."
+    },
+    {
+     "c": "10",
+     "v": 7,
+     "t": "A idąc, głoście: Przybliżyło się królestwo niebieskie."
+    },
+    {
+     "c": "10",
+     "v": 8,
+     "t": "Uzdrawiajcie chorych, oczyszczajcie trędowatych, wskrzeszajcie umarłych, wypędzajcie demony. Darmo otrzymaliście, darmo dawajcie."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Wytępieni zostaną wszyscy, co za złem gonią: którzy słowem przywodzą drugiego do grzechu (...) (Iz 19,20b-21a)",
+ "quote": "On leczy złamanych na duchu i przewiązuje ich rany (Ps 147,3)",
  "saint_info": [
   {
-   "title": "Ukrzyżowanie Jezusa Chrystusa",
-   "text": "Ukrzyżowanie Jezusa Chrystusa – najważniejsze, obok zmartwychwstania Jezusa Chrystusa, wydarzenie opisane w Nowym Testamencie, dotyczące ukrzyżowania Jezusa Chrystusa. W chrześcijaństwie jest uważane za wydarzenie o charakterze zbawczym i stanowi (obok zmartwychwstania) główny temat nauki o odkupieniu.",
+   "title": "Salomon i królowa Saby",
+   "text": "Salomon i królowa Saby (ang. Solomon and Sheba) – amerykański historyczny dramat kostiumowy, swobodnie nawiązujący do biblijnego przekazu o związkach króla Izraela Salomona z piękną królową Saby. \nZdjęcia kręcono w Madrycie oraz w Saragossie.",
+   "source": "Wikipedia, licencja CC BY-SA 4.0"
+  },
+  {
+   "title": "Pio z Pietrelciny",
+   "text": "Pio z Pietrelciny, właśc. Francesco Forgione, znany jako ojciec Pio – włoski duchowny rzymskokatolicki, prezbiter, kapucyn, stygmatyk i święty Kościoła katolickiego.",
    "source": "Wikipedia, licencja CC BY-SA 4.0"
   }
  ]
