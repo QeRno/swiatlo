@@ -1,226 +1,227 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "source": "https://liturgia.wiara.pl/",
- "day": "1. tydzień Adwentu",
- "psalter": "",
+ "day": "II Niedziela w Adwencie",
+ "psalter": "II tydzień psałterza",
  "lectionary": "",
  "saints": [
-  "Świętego Saby (o)",
-  "I Sobota Miesiąca"
+  "Świętego Mikołaja (bp)"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Iz 30,19-21.23-26",
+   "ref": "Iz 40,1-5.9-11",
    "verses": [
     {
-     "c": "30",
-     "v": 19,
-     "t": "Lud bowiem będzie mieszkał na Syjonie, w Jerozolimie, nie będziesz już płakał. Na pewno zlituje się nad tobą na głos twego wołania, a gdy tylko [cię] usłyszy, odezwie się."
+     "c": "40",
+     "v": 1,
+     "t": "Pocieszajcie, pocieszajcie mój lud, mówi wasz Bóg."
     },
     {
-     "c": "30",
-     "v": 20,
-     "t": "A choć Pan dał wam chleb niedoli i wodę ucisku, to jednak twoi nauczyciele nie będą już usunięci, ale twoje oczy zobaczą twoich nauczycieli;"
+     "c": "40",
+     "v": 2,
+     "t": "Przemawiajcie do serca Jerozolimy, wołajcie do niej, że dopełnił się jej postanowiony czas, że została przebaczona jej nieprawość, bo otrzymała z ręki PANA w dwójnasób za wszystkie swoje grzechy."
     },
     {
-     "c": "30",
-     "v": 21,
-     "t": "Twoje uszy usłyszą słowo wołające za tobą: To jest droga, chodźcie nią – gdybyście zboczyli na prawo lub na lewo."
+     "c": "40",
+     "v": 3,
+     "t": "Głos wołającego na pustyni: Przygotujcie drogę PANA, prostujcie na pustyni ścieżkę naszego Boga."
     },
     {
-     "c": "30",
-     "v": 23,
-     "t": "Bóg ześle deszcz na twój siew, którym obsiewasz ziemię, i chleb z plonów ziemi będzie syty i obfity. W tym dniu twoje bydło będzie się pasło na rozległych pastwiskach."
+     "c": "40",
+     "v": 4,
+     "t": "Każda dolina niech będzie podniesiona, a każda góra i każdy pagórek – obniżone. To, co krzywe, niech się wyprostuje, a wyboiste miejsca niech będą równiną."
     },
     {
-     "c": "30",
-     "v": 24,
-     "t": "Także woły i osły uprawiające ziemię będą się karmić czystą paszą, która została przesiana wiejadłem i szuflą."
+     "c": "40",
+     "v": 5,
+     "t": "Wtedy objawi się chwała PANA i ujrzy to razem wszelkie ciało. Tak bowiem mówiły usta PANA."
     },
     {
-     "c": "30",
-     "v": 25,
-     "t": "Na każdej wysokiej górze i na każdym wyniosłym pagórku będą strumienie i potoki wód, w dniu wielkiej rzezi, gdy wieże upadną."
+     "c": "40",
+     "v": 9,
+     "t": "Wstąp na wysoką górę, Syjonie, który opowiadasz dobre wieści. Podnieś mocno swój głos, Jerozolimo, która opowiadasz dobre wieści; podnieś [go], nie bój się, powiedz miastom Judy: Oto wasz Bóg."
     },
     {
-     "c": "30",
-     "v": 26,
-     "t": "Światło księżyca będzie jak światło słońca, światło słońca będzie siedmiokrotnie [jaśniejsze], jakby światło siedmiu dni – w dniu, kiedy PAN obwiąże złamanie swego ludu i uleczy zadaną mu ranę."
+     "c": "40",
+     "v": 10,
+     "t": "Oto Pan BÓG przyjdzie z mocą, jego ramię będzie panować. Oto jego zapłata z nim, a jego dzieło przed nim."
+    },
+    {
+     "c": "40",
+     "v": 11,
+     "t": "Jak pasterz będzie pasł swoją trzodę, swoim ramieniem zgromadzi baranki, na swoim łonie będzie je nosił, a ciężarne poprowadzi ostrożnie."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps 147A",
+   "ref": "Ps 85",
    "verses": [
     {
-     "c": "147",
+     "c": "85",
      "v": 1,
-     "t": "Chwalcie PANA, bo dobrze [jest] śpiewać naszemu Bogu; jest [to] bowiem miłe i piękna jest chwała."
+     "t": "Przewodnikowi chóru. Psalm dla synów Korego. PANIE, okazałeś łaskę swej ziemi, przyprowadziłeś z niewoli Jakuba."
     },
     {
-     "c": "147",
+     "c": "85",
      "v": 2,
-     "t": "PAN buduje Jeruzalem [i] gromadzi rozproszonych Izraela."
+     "t": "Przebaczyłeś nieprawość twego ludu, zakryłeś wszystkie ich grzechy. Sela."
     },
     {
-     "c": "147",
+     "c": "85",
      "v": 3,
-     "t": "On uzdrawia skruszonych w sercu i opatruje ich rany."
+     "t": "Uśmierzyłeś całe swoje zagniewanie, odwróciłeś się od zapalczywości twojego gniewu."
     },
     {
-     "c": "147",
+     "c": "85",
      "v": 4,
-     "t": "On liczy gwiazdy, nazywa każdą z nich po imieniu."
+     "t": "Odnów nas, Boże naszego zbawienia, i odwróć od nas swój gniew."
     },
     {
-     "c": "147",
+     "c": "85",
      "v": 5,
-     "t": "Wielki [jest] nasz Pan i zasobny w moc; jego mądrość jest niezmierzona."
+     "t": "Czy wiecznie będziesz się na nas gniewać? Czy rozciągniesz swój gniew na wszystkie pokolenia?"
     },
     {
-     "c": "147",
+     "c": "85",
      "v": 6,
-     "t": "PAN podnosi pokornych, [a] niegodziwych poniża aż do ziemi."
+     "t": "Czy nie ożywisz nas na nowo, aby twój lud rozradował się w tobie?"
     },
     {
-     "c": "147",
+     "c": "85",
      "v": 7,
-     "t": "Śpiewajcie PANU z dziękczynieniem; śpiewajcie naszemu Bogu przy dźwiękach harfy;"
+     "t": "PANIE, okaż nam twoje miłosierdzie i daj nam swoje zbawienie."
     },
     {
-     "c": "147",
+     "c": "85",
      "v": 8,
-     "t": "Który okrywa niebiosa obłokami [i] przygotowuje deszcz dla ziemi; który sprawia, że trawa rośnie na górach;"
+     "t": "Posłucham, co będzie mówił Bóg, PAN; zaprawdę, ogłosi pokój swojemu ludowi i swoim świętym, aby tylko nie wracali do [swojej] głupoty."
     },
     {
-     "c": "147",
+     "c": "85",
      "v": 9,
-     "t": "Który daje pokarm bydłu i młodym krukom wołającym [do niego]."
+     "t": "Doprawdy jego zbawienie jest blisko tych, którzy się go boją, [aby jego] chwała zamieszkała w naszej ziemi."
     },
     {
-     "c": "147",
+     "c": "85",
      "v": 10,
-     "t": "Nie lubuje się w mocy konia ani nie ma upodobania w goleniach mężczyzny."
+     "t": "Miłosierdzie i prawda spotkają się ze sobą, sprawiedliwość i pokój ucałują się."
     },
     {
-     "c": "147",
+     "c": "85",
      "v": 11,
-     "t": "PAN ma upodobanie w tych, którzy się go boją, którzy ufają jego miłosierdziu."
+     "t": "Prawda wyrośnie z ziemi, a sprawiedliwość wyjrzy z nieba."
     },
     {
-     "c": "147",
+     "c": "85",
      "v": 12,
-     "t": "Chwal PANA, Jeruzalem; chwal swego Boga, Syjonie."
+     "t": "PAN też obdarzy [tym, co] dobre, a nasza ziemia wyda swój plon."
     },
     {
-     "c": "147",
+     "c": "85",
      "v": 13,
-     "t": "On bowiem umacnia zasuwy twoich bram i błogosławi synów twoich pośród ciebie."
+     "t": "Sprawiedliwość przed nim pójdzie i będzie wytyczać drogę jego krokom."
+    }
+   ],
+   "tr": "UBG"
+  },
+  {
+   "label": "Drugie czytanie",
+   "ref": "2 P 3,8-14",
+   "verses": [
+    {
+     "c": "3",
+     "v": 8,
+     "t": "Ale niech to jedno, umiłowani, nie będzie przed wami zakryte, że jeden dzień u Pana [jest] jak tysiąc lat, a tysiąc lat jak jeden dzień."
     },
     {
-     "c": "147",
+     "c": "3",
+     "v": 9,
+     "t": "Nie zwleka Pan ze [spełnieniem] obietnicy, jak niektórzy uważają, że zwleka, ale okazuje względem nas cierpliwość, nie chcąc, aby ktokolwiek zginął, lecz aby wszyscy doszli do pokuty."
+    },
+    {
+     "c": "3",
+     "v": 10,
+     "t": "A jak złodziej w nocy przyjdzie dzień Pana, w którym niebiosa [z wielkim] hukiem przeminą, żywioły rozpalone ogniem stopią się, a ziemia i dzieła, które są na niej, spłoną."
+    },
+    {
+     "c": "3",
+     "v": 11,
+     "t": "Skoro to wszystko ma się rozpłynąć, to jakimi wy powinniście być w świętym postępowaniu i pobożności;"
+    },
+    {
+     "c": "3",
+     "v": 12,
+     "t": "Oczekując i spiesząc się na przyjście dnia Boga, w którym płonące niebiosa rozpuszczą się, a rozpalone żywioły się roztopią."
+    },
+    {
+     "c": "3",
+     "v": 13,
+     "t": "Lecz my, zgodnie z jego obietnicą, oczekujemy nowych niebios i nowej ziemi, w których mieszka sprawiedliwość."
+    },
+    {
+     "c": "3",
      "v": 14,
-     "t": "Zapewnia pokój w twoich granicach i syci cię najwyborniejszą pszenicą."
-    },
-    {
-     "c": "147",
-     "v": 15,
-     "t": "On wysyła swój rozkaz na ziemię; szybko biegnie jego słowo."
-    },
-    {
-     "c": "147",
-     "v": 16,
-     "t": "On daje śnieg jak wełnę, rozsypuje szron jak popiół."
-    },
-    {
-     "c": "147",
-     "v": 17,
-     "t": "Rzuca swój lód jak okruchy; któż ostoi się przed jego zimnem?"
-    },
-    {
-     "c": "147",
-     "v": 18,
-     "t": "Posyła swoje słowo i [lody] topnieją; wionie swym wiatrem i wody spływają."
-    },
-    {
-     "c": "147",
-     "v": 19,
-     "t": "Oznajmia swe słowo Jakubowi, swe prawa i sądy Izraelowi."
-    },
-    {
-     "c": "147",
-     "v": 20,
-     "t": "Nie uczynił tak żadnemu narodowi, nie poznali jego sądów. Alleluja."
+     "t": "Dlatego, umiłowani, oczekując tego, starajcie się, abyście zostali przez niego znalezieni bez skazy i nienaganni, w pokoju;"
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Mt 9,35-10,1.5a.6-8",
+   "ref": "Mk 1,1-8",
    "verses": [
     {
-     "c": "9",
-     "v": 35,
-     "t": "I obchodził Jezus wszystkie miasta i wioski, nauczając w ich synagogach i głosząc ewangelię królestwa, uzdrawiając wszystkie choroby i wszelkie słabości wśród ludzi."
-    },
-    {
-     "c": "9",
-     "v": 36,
-     "t": "A widząc [tłumy] ludzi, użalił się nad nimi, bo byli utrudzeni i rozproszeni jak owce niemające pasterza."
-    },
-    {
-     "c": "9",
-     "v": 37,
-     "t": "Wtedy powiedział do swoich uczniów: Żniwo wprawdzie wielkie, ale robotników mało."
-    },
-    {
-     "c": "9",
-     "v": 38,
-     "t": "Proście więc Pana żniwa, aby wysłał robotników na swoje żniwo."
-    },
-    {
-     "c": "10",
+     "c": "1",
      "v": 1,
-     "t": "A przywoławszy swoich dwunastu uczniów, dał im moc nad duchami nieczystymi, aby je wypędzali i [aby] uzdrawiali wszystkie choroby i wszelkie słabości."
+     "t": "Początek ewangelii Jezusa Chrystusa, Syna Bożego."
     },
     {
-     "c": "10",
+     "c": "1",
+     "v": 2,
+     "t": "Jak jest napisane u Proroków: Oto ja posyłam mego posłańca przed twoim obliczem, który przygotuje twoją drogę przed tobą."
+    },
+    {
+     "c": "1",
+     "v": 3,
+     "t": "Głos wołającego na pustyni: Przygotujcie drogę Pana, prostujcie jego ścieżki."
+    },
+    {
+     "c": "1",
+     "v": 4,
+     "t": "Jan chrzcił na pustyni i głosił chrzest pokuty na przebaczenie grzechów."
+    },
+    {
+     "c": "1",
      "v": 5,
-     "t": "Tych dwunastu posłał Jezus i nakazał im: Nie wchodźcie na drogę pogan i nie wstępujcie do [żadnego] miasta Samarytan."
+     "t": "I przychodziła do niego cała kraina judzka i mieszkańcy Jerozolimy, i wszyscy byli chrzczeni przez niego w rzece Jordan, wyznając swoje grzechy."
     },
     {
-     "c": "10",
+     "c": "1",
      "v": 6,
-     "t": "Idźcie raczej do owiec zaginionych z domu Izraela."
+     "t": "Jan ubierał się w sierść wielbłądzią i miał skórzany pas wokół swoich bioder, a jadał szarańczę i miód leśny."
     },
     {
-     "c": "10",
+     "c": "1",
      "v": 7,
-     "t": "A idąc, głoście: Przybliżyło się królestwo niebieskie."
+     "t": "I głosił: Idzie za mną mocniejszy ode mnie, któremu nie jestem godny, schyliwszy się, rozwiązać rzemyka u jego obuwia."
     },
     {
-     "c": "10",
+     "c": "1",
      "v": 8,
-     "t": "Uzdrawiajcie chorych, oczyszczajcie trędowatych, wskrzeszajcie umarłych, wypędzajcie demony. Darmo otrzymaliście, darmo dawajcie."
+     "t": "Ja chrzciłem was wodą, ale on będzie was chrzcił Duchem Świętym."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "On leczy złamanych na duchu i przewiązuje ich rany (Ps 147,3)",
+ "quote": "Oczekujemy jednak, według obietnicy, nowego nieba i nowej ziemi, w których zamieszka sprawiedliwość (2P  3,13)",
  "saint_info": [
   {
-   "title": "Salomon i królowa Saby",
-   "text": "Salomon i królowa Saby (ang. Solomon and Sheba) – amerykański historyczny dramat kostiumowy, swobodnie nawiązujący do biblijnego przekazu o związkach króla Izraela Salomona z piękną królową Saby. \nZdjęcia kręcono w Madrycie oraz w Saragossie.",
-   "source": "Wikipedia, licencja CC BY-SA 4.0"
-  },
-  {
-   "title": "Pio z Pietrelciny",
-   "text": "Pio z Pietrelciny, właśc. Francesco Forgione, znany jako ojciec Pio – włoski duchowny rzymskokatolicki, prezbiter, kapucyn, stygmatyk i święty Kościoła katolickiego.",
+   "title": "Święty Mikołaj (kultura masowa)",
+   "text": "Święty Mikołaj (ang. Santa Claus) – postać starszego mężczyzny z białą brodą ubranego w czerwony strój, który wedle różnych legend i baśni w okresie świąt Bożego Narodzenia rozwozi dzieciom prezenty saniami ciągniętymi przez zaprzęg reniferów. Według różnych wersji zamieszkuje wraz z grupą elfów Laponię.\nDzięki sprawnej promocji praktycznie zastąpił on w powszechnej świadomości tradycyjny wizerunek świętego Mikołaja, biskupa Miry.\nObecnie powszechna forma tej postaci wywodzi się z kultur brytyjskiej i amerykańskiej, gdzie jest jedną z atrakcji bożonarodzeniowych.",
    "source": "Wikipedia, licencja CC BY-SA 4.0"
   }
  ]
