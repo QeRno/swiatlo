@@ -1,56 +1,66 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "source": "https://liturgia.wiara.pl/",
- "day": "II Niedziela w Adwencie",
- "psalter": "II tydzień psałterza",
+ "day": "2. tydzień Adwentu",
+ "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętego Mikołaja (bp)"
+  "Świętego Ambrożego, biskupa i doktora Kościoła (wspomnienie)"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Iz 40,1-5.9-11",
+   "ref": "Iz 35,1-10",
    "verses": [
     {
-     "c": "40",
+     "c": "35",
      "v": 1,
-     "t": "Pocieszajcie, pocieszajcie mój lud, mówi wasz Bóg."
+     "t": "Będzie się weselić z tego pustkowie i spieczona ziemia, pustynia rozraduje się i zakwitnie jak róża."
     },
     {
-     "c": "40",
+     "c": "35",
      "v": 2,
-     "t": "Przemawiajcie do serca Jerozolimy, wołajcie do niej, że dopełnił się jej postanowiony czas, że została przebaczona jej nieprawość, bo otrzymała z ręki PANA w dwójnasób za wszystkie swoje grzechy."
+     "t": "Bujnie zakwitnie i rozweseli się w radości i wśród okrzyków. Chwała Libanu będzie jej dana, ozdoba Karmelu i Szaronu. Ujrzą chwałę PANA i wspaniałość naszego Boga."
     },
     {
-     "c": "40",
+     "c": "35",
      "v": 3,
-     "t": "Głos wołającego na pustyni: Przygotujcie drogę PANA, prostujcie na pustyni ścieżkę naszego Boga."
+     "t": "Wzmacniajcie osłabłe ręce i posilcie omdlałe kolana."
     },
     {
-     "c": "40",
+     "c": "35",
      "v": 4,
-     "t": "Każda dolina niech będzie podniesiona, a każda góra i każdy pagórek – obniżone. To, co krzywe, niech się wyprostuje, a wyboiste miejsca niech będą równiną."
+     "t": "Mówcie do zatrwożonych w sercu: Bądźcie mocni, nie bójcie się. Oto wasz Bóg przyjdzie z pomstą, z odpłatą przyjdzie sam Bóg i zbawi was."
     },
     {
-     "c": "40",
+     "c": "35",
      "v": 5,
-     "t": "Wtedy objawi się chwała PANA i ujrzy to razem wszelkie ciało. Tak bowiem mówiły usta PANA."
+     "t": "Wtedy otworzą się oczy ślepych i otworzą się uszy głuchych."
     },
     {
-     "c": "40",
+     "c": "35",
+     "v": 6,
+     "t": "Wtedy chromy podskoczy jak jeleń i język niemych będzie śpiewać. Wytrysną bowiem wody na pustkowiu i potoki na pustyni."
+    },
+    {
+     "c": "35",
+     "v": 7,
+     "t": "Sucha ziemia stanie się jeziorem i spieczona ziemia – źródłami wód. W kryjówkach smoków, gdzie odpoczywały, urośnie trawa, trzcina i sitowie."
+    },
+    {
+     "c": "35",
+     "v": 8,
+     "t": "I będzie tam ścieżka i droga, którą nazwą Drogą Świętą. Nie będzie po niej chodził nieczysty, ale będzie ona dla nich. Ci, którzy tą drogą będą chodzić, nawet głupcy, nie zbłądzą."
+    },
+    {
+     "c": "35",
      "v": 9,
-     "t": "Wstąp na wysoką górę, Syjonie, który opowiadasz dobre wieści. Podnieś mocno swój głos, Jerozolimo, która opowiadasz dobre wieści; podnieś [go], nie bój się, powiedz miastom Judy: Oto wasz Bóg."
+     "t": "Nie będzie tam lwa i żaden drapieżny zwierz po niej nie będzie chodził ani się tam nie znajdzie, ale będą chodzić po niej wybawieni."
     },
     {
-     "c": "40",
+     "c": "35",
      "v": 10,
-     "t": "Oto Pan BÓG przyjdzie z mocą, jego ramię będzie panować. Oto jego zapłata z nim, a jego dzieło przed nim."
-    },
-    {
-     "c": "40",
-     "v": 11,
-     "t": "Jak pasterz będzie pasł swoją trzodę, swoim ramieniem zgromadzi baranki, na swoim łonie będzie je nosił, a ciężarne poprowadzi ostrożnie."
+     "t": "Odkupieni PANA powrócą i przyjdą na Syjon ze śpiewem, a wieczna radość będzie na ich głowach. Dostąpią radości i wesela, a smutek i wzdychanie znikną."
     }
    ],
    "tr": "UBG"
@@ -128,100 +138,68 @@
    "tr": "UBG"
   },
   {
-   "label": "Drugie czytanie",
-   "ref": "2 P 3,8-14",
-   "verses": [
-    {
-     "c": "3",
-     "v": 8,
-     "t": "Ale niech to jedno, umiłowani, nie będzie przed wami zakryte, że jeden dzień u Pana [jest] jak tysiąc lat, a tysiąc lat jak jeden dzień."
-    },
-    {
-     "c": "3",
-     "v": 9,
-     "t": "Nie zwleka Pan ze [spełnieniem] obietnicy, jak niektórzy uważają, że zwleka, ale okazuje względem nas cierpliwość, nie chcąc, aby ktokolwiek zginął, lecz aby wszyscy doszli do pokuty."
-    },
-    {
-     "c": "3",
-     "v": 10,
-     "t": "A jak złodziej w nocy przyjdzie dzień Pana, w którym niebiosa [z wielkim] hukiem przeminą, żywioły rozpalone ogniem stopią się, a ziemia i dzieła, które są na niej, spłoną."
-    },
-    {
-     "c": "3",
-     "v": 11,
-     "t": "Skoro to wszystko ma się rozpłynąć, to jakimi wy powinniście być w świętym postępowaniu i pobożności;"
-    },
-    {
-     "c": "3",
-     "v": 12,
-     "t": "Oczekując i spiesząc się na przyjście dnia Boga, w którym płonące niebiosa rozpuszczą się, a rozpalone żywioły się roztopią."
-    },
-    {
-     "c": "3",
-     "v": 13,
-     "t": "Lecz my, zgodnie z jego obietnicą, oczekujemy nowych niebios i nowej ziemi, w których mieszka sprawiedliwość."
-    },
-    {
-     "c": "3",
-     "v": 14,
-     "t": "Dlatego, umiłowani, oczekując tego, starajcie się, abyście zostali przez niego znalezieni bez skazy i nienaganni, w pokoju;"
-    }
-   ],
-   "tr": "UBG"
-  },
-  {
    "label": "Ewangelia",
-   "ref": "Mk 1,1-8",
+   "ref": "Łk 5,17-26",
    "verses": [
     {
-     "c": "1",
-     "v": 1,
-     "t": "Początek ewangelii Jezusa Chrystusa, Syna Bożego."
+     "c": "5",
+     "v": 17,
+     "t": "Pewnego dnia, gdy nauczał, siedzieli tam też faryzeusze i nauczyciele prawa, którzy się zeszli ze wszystkich miasteczek Galilei, Judei i Jerozolimy. A moc Pana była [obecna], aby ich uzdrawiać."
     },
     {
-     "c": "1",
-     "v": 2,
-     "t": "Jak jest napisane u Proroków: Oto ja posyłam mego posłańca przed twoim obliczem, który przygotuje twoją drogę przed tobą."
+     "c": "5",
+     "v": 18,
+     "t": "A oto [jacyś] mężczyźni nieśli na posłaniu sparaliżowanego. Szukali [sposobu, jak] go wnieść i położyć przed nim."
     },
     {
-     "c": "1",
-     "v": 3,
-     "t": "Głos wołającego na pustyni: Przygotujcie drogę Pana, prostujcie jego ścieżki."
+     "c": "5",
+     "v": 19,
+     "t": "Gdy jednak z powodu tłumu nie znaleźli [drogi], którą by go mogli wnieść, weszli na dach i przez dachówkę spuścili go z posłaniem w sam środek, przed Jezusa."
     },
     {
-     "c": "1",
-     "v": 4,
-     "t": "Jan chrzcił na pustyni i głosił chrzest pokuty na przebaczenie grzechów."
+     "c": "5",
+     "v": 20,
+     "t": "On, widząc ich wiarę, powiedział mu: Człowieku, przebaczone ci są twoje grzechy."
     },
     {
-     "c": "1",
-     "v": 5,
-     "t": "I przychodziła do niego cała kraina judzka i mieszkańcy Jerozolimy, i wszyscy byli chrzczeni przez niego w rzece Jordan, wyznając swoje grzechy."
+     "c": "5",
+     "v": 21,
+     "t": "Wtedy uczeni w Piśmie i faryzeusze zaczęli się zastanawiać i mówić: Kim jest ten, który mówi bluźnierstwa? Któż może przebaczać grzechy oprócz samego Boga?"
     },
     {
-     "c": "1",
-     "v": 6,
-     "t": "Jan ubierał się w sierść wielbłądzią i miał skórzany pas wokół swoich bioder, a jadał szarańczę i miód leśny."
+     "c": "5",
+     "v": 22,
+     "t": "Ale Jezus, poznawszy ich myśli, odpowiedział im: Co myślicie w waszych sercach?"
     },
     {
-     "c": "1",
-     "v": 7,
-     "t": "I głosił: Idzie za mną mocniejszy ode mnie, któremu nie jestem godny, schyliwszy się, rozwiązać rzemyka u jego obuwia."
+     "c": "5",
+     "v": 23,
+     "t": "Cóż jest łatwiej powiedzieć: Przebaczone ci są twoje grzechy, czy powiedzieć: Wstań i chodź?"
     },
     {
-     "c": "1",
-     "v": 8,
-     "t": "Ja chrzciłem was wodą, ale on będzie was chrzcił Duchem Świętym."
+     "c": "5",
+     "v": 24,
+     "t": "Lecz abyście wiedzieli, że Syn Człowieczy ma na ziemi moc przebaczać grzechy – powiedział do sparaliżowanego: Mówię ci: Wstań, weź swoje posłanie i idź do domu."
+    },
+    {
+     "c": "5",
+     "v": 25,
+     "t": "A on natychmiast wstał na ich oczach, wziął to, na czym leżał, i poszedł do domu, wielbiąc Boga."
+    },
+    {
+     "c": "5",
+     "v": 26,
+     "t": "Wtedy wszyscy się zdumieli, chwalili Boga i pełni lęku mówili: Widzieliśmy dziś dziwne rzeczy."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Oczekujemy jednak, według obietnicy, nowego nieba i nowej ziemi, w których zamieszka sprawiedliwość (2P  3,13)",
+ "quote": "Pan sam szczęściem obdarzy, a nasza ziemia wyda swój owoc. Sprawiedliwość będzie kroczyć przed Nim, a śladami Jego kroków zbawienie (Ps 85, 13-14)",
  "saint_info": [
   {
-   "title": "Święty Mikołaj (kultura masowa)",
-   "text": "Święty Mikołaj (ang. Santa Claus) – postać starszego mężczyzny z białą brodą ubranego w czerwony strój, który wedle różnych legend i baśni w okresie świąt Bożego Narodzenia rozwozi dzieciom prezenty saniami ciągniętymi przez zaprzęg reniferów. Według różnych wersji zamieszkuje wraz z grupą elfów Laponię.\nDzięki sprawnej promocji praktycznie zastąpił on w powszechnej świadomości tradycyjny wizerunek świętego Mikołaja, biskupa Miry.\nObecnie powszechna forma tej postaci wywodzi się z kultur brytyjskiej i amerykańskiej, gdzie jest jedną z atrakcji bożonarodzeniowych.",
+   "title": "Ambroży z Mediolanu",
+   "text": "Ambroży z Mediolanu (łac. Ambrosius Aurelius; cs. святитель Амвросий Медиоланский; ur. ok. 340 w Trewirze, zm.",
    "source": "Wikipedia, licencja CC BY-SA 4.0"
   }
  ]
