@@ -1,205 +1,222 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "source": "https://liturgia.wiara.pl/",
  "day": "2. tydzień Adwentu",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętego Ambrożego, biskupa i doktora Kościoła (wspomnienie)"
+  "Niepokalane Poczęcie Najświętszej Maryi Panny (uroczystość)"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Iz 35,1-10",
+   "ref": "Rdz 3,9-15",
    "verses": [
     {
-     "c": "35",
-     "v": 1,
-     "t": "Będzie się weselić z tego pustkowie i spieczona ziemia, pustynia rozraduje się i zakwitnie jak róża."
-    },
-    {
-     "c": "35",
-     "v": 2,
-     "t": "Bujnie zakwitnie i rozweseli się w radości i wśród okrzyków. Chwała Libanu będzie jej dana, ozdoba Karmelu i Szaronu. Ujrzą chwałę PANA i wspaniałość naszego Boga."
-    },
-    {
-     "c": "35",
-     "v": 3,
-     "t": "Wzmacniajcie osłabłe ręce i posilcie omdlałe kolana."
-    },
-    {
-     "c": "35",
-     "v": 4,
-     "t": "Mówcie do zatrwożonych w sercu: Bądźcie mocni, nie bójcie się. Oto wasz Bóg przyjdzie z pomstą, z odpłatą przyjdzie sam Bóg i zbawi was."
-    },
-    {
-     "c": "35",
-     "v": 5,
-     "t": "Wtedy otworzą się oczy ślepych i otworzą się uszy głuchych."
-    },
-    {
-     "c": "35",
-     "v": 6,
-     "t": "Wtedy chromy podskoczy jak jeleń i język niemych będzie śpiewać. Wytrysną bowiem wody na pustkowiu i potoki na pustyni."
-    },
-    {
-     "c": "35",
-     "v": 7,
-     "t": "Sucha ziemia stanie się jeziorem i spieczona ziemia – źródłami wód. W kryjówkach smoków, gdzie odpoczywały, urośnie trawa, trzcina i sitowie."
-    },
-    {
-     "c": "35",
-     "v": 8,
-     "t": "I będzie tam ścieżka i droga, którą nazwą Drogą Świętą. Nie będzie po niej chodził nieczysty, ale będzie ona dla nich. Ci, którzy tą drogą będą chodzić, nawet głupcy, nie zbłądzą."
-    },
-    {
-     "c": "35",
+     "c": "3",
      "v": 9,
-     "t": "Nie będzie tam lwa i żaden drapieżny zwierz po niej nie będzie chodził ani się tam nie znajdzie, ale będą chodzić po niej wybawieni."
+     "t": "I PAN Bóg zawołał na Adama, i zapytał go: Gdzie jesteś?"
     },
     {
-     "c": "35",
+     "c": "3",
      "v": 10,
-     "t": "Odkupieni PANA powrócą i przyjdą na Syjon ze śpiewem, a wieczna radość będzie na ich głowach. Dostąpią radości i wesela, a smutek i wzdychanie znikną."
+     "t": "On odpowiedział: Usłyszałem twój głos w ogrodzie i zląkłem się, gdyż jestem nagi, i ukryłem się."
+    },
+    {
+     "c": "3",
+     "v": 11,
+     "t": "[Bóg] zapytał: Kto ci powiedział, że [jesteś] nagi? Czy zjadłeś z drzewa, z którego zakazałem ci jeść?"
+    },
+    {
+     "c": "3",
+     "v": 12,
+     "t": "Adam odpowiedział: Kobieta, którą mi dałeś, [aby była] ze mną, ona dała mi z tego drzewa i zjadłem."
+    },
+    {
+     "c": "3",
+     "v": 13,
+     "t": "PAN Bóg zapytał kobietę: Co zrobiłaś? I odpowiedziała kobieta: Wąż mnie zwiódł i zjadłam."
+    },
+    {
+     "c": "3",
+     "v": 14,
+     "t": "Wtedy PAN Bóg powiedział do węża: Ponieważ to uczyniłeś, będziesz przeklęty wśród wszelkiego bydła i wśród wszelkich zwierząt polnych. Na brzuchu będziesz się czołgać i proch będziesz jeść po wszystkie dni swego życia."
+    },
+    {
+     "c": "3",
+     "v": 15,
+     "t": "I wprowadzę nieprzyjaźń między tobą a kobietą, między twoim potomstwem a jej potomstwem. Ono zrani ci głowę, a ty zranisz mu piętę."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps 85",
+   "ref": "Ps 98",
    "verses": [
     {
-     "c": "85",
+     "c": "98",
      "v": 1,
-     "t": "Przewodnikowi chóru. Psalm dla synów Korego. PANIE, okazałeś łaskę swej ziemi, przyprowadziłeś z niewoli Jakuba."
+     "t": "Psalm. Śpiewajcie PANU nową pieśń, bo cudownych rzeczy dokonał, jego prawica i święte ramię przyniosły mu zwycięstwo."
     },
     {
-     "c": "85",
+     "c": "98",
      "v": 2,
-     "t": "Przebaczyłeś nieprawość twego ludu, zakryłeś wszystkie ich grzechy. Sela."
+     "t": "PAN objawił swoje zbawienie, okazał swoją sprawiedliwość na oczach pogan."
     },
     {
-     "c": "85",
+     "c": "98",
      "v": 3,
-     "t": "Uśmierzyłeś całe swoje zagniewanie, odwróciłeś się od zapalczywości twojego gniewu."
+     "t": "Pamiętał o swoim miłosierdziu i swojej prawdzie wobec domu Izraela; wszystkie krańce ziemi ujrzały zbawienie naszego Boga."
     },
     {
-     "c": "85",
+     "c": "98",
      "v": 4,
-     "t": "Odnów nas, Boże naszego zbawienia, i odwróć od nas swój gniew."
+     "t": "[Radośnie] wykrzykuj PANU, cała ziemio; wykrzykujcie, weselcie się i śpiewajcie."
     },
     {
-     "c": "85",
+     "c": "98",
      "v": 5,
-     "t": "Czy wiecznie będziesz się na nas gniewać? Czy rozciągniesz swój gniew na wszystkie pokolenia?"
+     "t": "Grajcie PANU na harfie, na harfie, przy słowach pieśni."
     },
     {
-     "c": "85",
+     "c": "98",
      "v": 6,
-     "t": "Czy nie ożywisz nas na nowo, aby twój lud rozradował się w tobie?"
+     "t": "Przy trąbach i dźwięku kornetów wykrzykujcie [radośnie] przed PANEM, Królem."
     },
     {
-     "c": "85",
+     "c": "98",
      "v": 7,
-     "t": "PANIE, okaż nam twoje miłosierdzie i daj nam swoje zbawienie."
+     "t": "Niech zaszumi morze i to, co w nim jest, świat i jego mieszkańcy."
     },
     {
-     "c": "85",
+     "c": "98",
      "v": 8,
-     "t": "Posłucham, co będzie mówił Bóg, PAN; zaprawdę, ogłosi pokój swojemu ludowi i swoim świętym, aby tylko nie wracali do [swojej] głupoty."
+     "t": "Niech rzeki klaszczą w dłonie, niech góry radują się wspólnie;"
     },
     {
-     "c": "85",
+     "c": "98",
      "v": 9,
-     "t": "Doprawdy jego zbawienie jest blisko tych, którzy się go boją, [aby jego] chwała zamieszkała w naszej ziemi."
+     "t": "Przed PANEM, bo przychodzi, by sądzić ziemię. Będzie sądził świat sprawiedliwie i narody według słuszności."
+    }
+   ],
+   "tr": "UBG"
+  },
+  {
+   "label": "Drugie czytanie",
+   "ref": "Ef 1,3-6.11-12",
+   "verses": [
+    {
+     "c": "1",
+     "v": 3,
+     "t": "Błogosławiony niech będzie Bóg i Ojciec naszego Pana Jezusa Chrystusa, który pobłogosławił nas wszelkim duchowym błogosławieństwem w [miejscach] niebiańskich w Chrystusie."
     },
     {
-     "c": "85",
-     "v": 10,
-     "t": "Miłosierdzie i prawda spotkają się ze sobą, sprawiedliwość i pokój ucałują się."
+     "c": "1",
+     "v": 4,
+     "t": "Jak nas wybrał w nim przed założeniem świata, abyśmy byli święci i nienaganni przed jego obliczem w miłości."
     },
     {
-     "c": "85",
+     "c": "1",
+     "v": 5,
+     "t": "Przeznaczył nas dla siebie, ku usynowieniu przez Jezusa Chrystusa, według upodobania swojej woli;"
+    },
+    {
+     "c": "1",
+     "v": 6,
+     "t": "Dla uwielbienia chwały swojej łaski, którą obdarzył nas w umiłowanym;"
+    },
+    {
+     "c": "1",
      "v": 11,
-     "t": "Prawda wyrośnie z ziemi, a sprawiedliwość wyjrzy z nieba."
+     "t": "W nim, [mówię], w którym też dostąpiliśmy udziału, przeznaczeni według postanowienia tego, który dokonuje wszystkiego według rady swojej woli;"
     },
     {
-     "c": "85",
+     "c": "1",
      "v": 12,
-     "t": "PAN też obdarzy [tym, co] dobre, a nasza ziemia wyda swój plon."
-    },
-    {
-     "c": "85",
-     "v": 13,
-     "t": "Sprawiedliwość przed nim pójdzie i będzie wytyczać drogę jego krokom."
+     "t": "Abyśmy istnieli dla uwielbienia jego chwały, [my], którzy wcześniej położyliśmy nadzieję w Chrystusie."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Łk 5,17-26",
+   "ref": "Łk 1,26-38",
    "verses": [
     {
-     "c": "5",
-     "v": 17,
-     "t": "Pewnego dnia, gdy nauczał, siedzieli tam też faryzeusze i nauczyciele prawa, którzy się zeszli ze wszystkich miasteczek Galilei, Judei i Jerozolimy. A moc Pana była [obecna], aby ich uzdrawiać."
-    },
-    {
-     "c": "5",
-     "v": 18,
-     "t": "A oto [jacyś] mężczyźni nieśli na posłaniu sparaliżowanego. Szukali [sposobu, jak] go wnieść i położyć przed nim."
-    },
-    {
-     "c": "5",
-     "v": 19,
-     "t": "Gdy jednak z powodu tłumu nie znaleźli [drogi], którą by go mogli wnieść, weszli na dach i przez dachówkę spuścili go z posłaniem w sam środek, przed Jezusa."
-    },
-    {
-     "c": "5",
-     "v": 20,
-     "t": "On, widząc ich wiarę, powiedział mu: Człowieku, przebaczone ci są twoje grzechy."
-    },
-    {
-     "c": "5",
-     "v": 21,
-     "t": "Wtedy uczeni w Piśmie i faryzeusze zaczęli się zastanawiać i mówić: Kim jest ten, który mówi bluźnierstwa? Któż może przebaczać grzechy oprócz samego Boga?"
-    },
-    {
-     "c": "5",
-     "v": 22,
-     "t": "Ale Jezus, poznawszy ich myśli, odpowiedział im: Co myślicie w waszych sercach?"
-    },
-    {
-     "c": "5",
-     "v": 23,
-     "t": "Cóż jest łatwiej powiedzieć: Przebaczone ci są twoje grzechy, czy powiedzieć: Wstań i chodź?"
-    },
-    {
-     "c": "5",
-     "v": 24,
-     "t": "Lecz abyście wiedzieli, że Syn Człowieczy ma na ziemi moc przebaczać grzechy – powiedział do sparaliżowanego: Mówię ci: Wstań, weź swoje posłanie i idź do domu."
-    },
-    {
-     "c": "5",
-     "v": 25,
-     "t": "A on natychmiast wstał na ich oczach, wziął to, na czym leżał, i poszedł do domu, wielbiąc Boga."
-    },
-    {
-     "c": "5",
+     "c": "1",
      "v": 26,
-     "t": "Wtedy wszyscy się zdumieli, chwalili Boga i pełni lęku mówili: Widzieliśmy dziś dziwne rzeczy."
+     "t": "A w szóstym miesiącu Bóg posłał anioła Gabriela do miasta w Galilei, zwanego Nazaret;"
+    },
+    {
+     "c": "1",
+     "v": 27,
+     "t": "Do dziewicy zaślubionej mężczyźnie, któremu na imię było Józef, z rodu Dawida; a dziewicy było na imię Maria."
+    },
+    {
+     "c": "1",
+     "v": 28,
+     "t": "Kiedy anioł przyszedł do niej, powiedział: Witaj, obdarowana łaską, Pan jest z tobą. Błogosławiona jesteś między kobietami."
+    },
+    {
+     "c": "1",
+     "v": 29,
+     "t": "Ale ona, ujrzawszy [go], zlękła się z powodu jego słów i zastanawiała się, co miałoby znaczyć to pozdrowienie."
+    },
+    {
+     "c": "1",
+     "v": 30,
+     "t": "Wtedy anioł powiedział do niej: Nie bój się, Mario, znalazłaś bowiem łaskę u Boga."
+    },
+    {
+     "c": "1",
+     "v": 31,
+     "t": "Oto poczniesz w [swym] łonie i urodzisz syna, któremu nadasz imię Jezus."
+    },
+    {
+     "c": "1",
+     "v": 32,
+     "t": "Będzie on wielki i będzie nazwany Synem Najwyższego, a Pan Bóg da mu tron jego ojca Dawida."
+    },
+    {
+     "c": "1",
+     "v": 33,
+     "t": "I będzie królował nad domem Jakuba na wieki, a jego królestwu nie będzie końca."
+    },
+    {
+     "c": "1",
+     "v": 34,
+     "t": "Wtedy Maria powiedziała do anioła: Jak to się stanie, skoro nie obcowałam z mężczyzną?"
+    },
+    {
+     "c": "1",
+     "v": 35,
+     "t": "A anioł jej odpowiedział: Duch Święty zstąpi na ciebie i moc Najwyższego zacieni cię. Dlatego też to święte, co się z ciebie narodzi, będzie nazwane Synem Bożym."
+    },
+    {
+     "c": "1",
+     "v": 36,
+     "t": "A oto Elżbieta, twoja krewna, także poczęła syna w swojej starości i jest w szóstym miesiącu ta, którą nazywano niepłodną."
+    },
+    {
+     "c": "1",
+     "v": 37,
+     "t": "Dla Boga bowiem nie ma nic niemożliwego."
+    },
+    {
+     "c": "1",
+     "v": 38,
+     "t": "I powiedziała Maria: Oto służebnica Pana, niech mi się stanie według twego słowa. Wtedy odszedł od niej anioł."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Pan sam szczęściem obdarzy, a nasza ziemia wyda swój owoc. Sprawiedliwość będzie kroczyć przed Nim, a śladami Jego kroków zbawienie (Ps 85, 13-14)",
+ "quote": "Oto Ja służebnica Pańska, niech Mi się stanie według twego słowa! (Łk 1,38)",
  "saint_info": [
   {
-   "title": "Ambroży z Mediolanu",
-   "text": "Ambroży z Mediolanu (łac. Ambrosius Aurelius; cs. святитель Амвросий Медиоланский; ur. ok. 340 w Trewirze, zm.",
+   "title": "Niepokalane poczęcie (obraz Francisco de Zurbarána)",
+   "text": "Niepokalane Poczęcie (hiszp. Inmaculada Concepción) – obraz Francisca Zurbarána namalowany w latach 1630–1635 znajdujący się w National Gallery w Londynie.\n\nW 1649 roku Francisco Pacheco, nauczyciel hiszpańskiego malarza Diega Velazqueza, napisał traktat Arte de la Pintura. W nim pisał: \nObraz Zurbarána, mimo iż powstał wcześniej niż cytowane sugestie Pacheco, mieści się dokładnie w ramach zaleceń i został namalowany zgodnie z obowiązującą wówczas konwencją. Tematyka nawiązuje do tekstu dwunastego rozdziału Apokalipsy św.",
    "source": "Wikipedia, licencja CC BY-SA 4.0"
   }
  ]
