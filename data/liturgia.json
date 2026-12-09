@@ -1,223 +1,195 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "source": "https://liturgia.wiara.pl/",
  "day": "2. tydzień Adwentu",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Niepokalane Poczęcie Najświętszej Maryi Panny (uroczystość)"
+  "Świętego Juana Diego Cuauhtlatoatzin"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Rdz 3,9-15",
+   "ref": "Iz 40,25-31",
    "verses": [
     {
-     "c": "3",
-     "v": 9,
-     "t": "I PAN Bóg zawołał na Adama, i zapytał go: Gdzie jesteś?"
+     "c": "40",
+     "v": 25,
+     "t": "Do kogo więc mnie przyrównacie, abym był do niego podobny? – mówi Święty."
     },
     {
-     "c": "3",
-     "v": 10,
-     "t": "On odpowiedział: Usłyszałem twój głos w ogrodzie i zląkłem się, gdyż jestem nagi, i ukryłem się."
+     "c": "40",
+     "v": 26,
+     "t": "Podnieście w górę swoje oczy i patrzcie: Kto stworzył te rzeczy? Ten, kto wyprowadza ich zastępy według liczby i to wszystko po imieniu nazywa, według ogromu jego siły i wielkiej potęgi, tak że ani jedna z nich nie zginie?"
     },
     {
-     "c": "3",
-     "v": 11,
-     "t": "[Bóg] zapytał: Kto ci powiedział, że [jesteś] nagi? Czy zjadłeś z drzewa, z którego zakazałem ci jeść?"
+     "c": "40",
+     "v": 27,
+     "t": "Czemu więc mówisz, Jakubie, i twierdzisz, Izraelu: Zakryta jest moja droga przed PANEM, a moja sprawa nie dociera do mego Boga?"
     },
     {
-     "c": "3",
-     "v": 12,
-     "t": "Adam odpowiedział: Kobieta, którą mi dałeś, [aby była] ze mną, ona dała mi z tego drzewa i zjadłem."
+     "c": "40",
+     "v": 28,
+     "t": "Czy nie wiesz? Czy nie słyszałeś, że wieczny Bóg, PAN, Stwórca krańców ziemi, nie ustaje ani się nie męczy i że jego mądrość jest niezgłębiona?"
     },
     {
-     "c": "3",
-     "v": 13,
-     "t": "PAN Bóg zapytał kobietę: Co zrobiłaś? I odpowiedziała kobieta: Wąż mnie zwiódł i zjadłam."
+     "c": "40",
+     "v": 29,
+     "t": "On dodaje siły spracowanemu i przymnaża mocy temu, który nie ma żadnej siły."
     },
     {
-     "c": "3",
-     "v": 14,
-     "t": "Wtedy PAN Bóg powiedział do węża: Ponieważ to uczyniłeś, będziesz przeklęty wśród wszelkiego bydła i wśród wszelkich zwierząt polnych. Na brzuchu będziesz się czołgać i proch będziesz jeść po wszystkie dni swego życia."
+     "c": "40",
+     "v": 30,
+     "t": "Młodzież ustaje i mdleje, a młodzieńcy potykają się i padają;"
     },
     {
-     "c": "3",
-     "v": 15,
-     "t": "I wprowadzę nieprzyjaźń między tobą a kobietą, między twoim potomstwem a jej potomstwem. Ono zrani ci głowę, a ty zranisz mu piętę."
+     "c": "40",
+     "v": 31,
+     "t": "Ale ci, którzy oczekują PANA, nabiorą nowych sił; wzbiją się na skrzydłach jak orły, będą biec, a się nie zmęczą, będą chodzić, a nie ustaną."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps 98",
+   "ref": "Ps 103",
    "verses": [
     {
-     "c": "98",
+     "c": "103",
      "v": 1,
-     "t": "Psalm. Śpiewajcie PANU nową pieśń, bo cudownych rzeczy dokonał, jego prawica i święte ramię przyniosły mu zwycięstwo."
+     "t": "Psalm Dawida. Błogosław, moja duszo, PANA, i całe moje wnętrze – jego święte imię."
     },
     {
-     "c": "98",
+     "c": "103",
      "v": 2,
-     "t": "PAN objawił swoje zbawienie, okazał swoją sprawiedliwość na oczach pogan."
+     "t": "Błogosław, moja duszo, PANA, i nie zapominaj o wszystkich jego dobrodziejstwach."
     },
     {
-     "c": "98",
+     "c": "103",
      "v": 3,
-     "t": "Pamiętał o swoim miłosierdziu i swojej prawdzie wobec domu Izraela; wszystkie krańce ziemi ujrzały zbawienie naszego Boga."
+     "t": "On przebacza wszystkie twoje nieprawości, on uzdrawia wszystkie twoje choroby;"
     },
     {
-     "c": "98",
+     "c": "103",
      "v": 4,
-     "t": "[Radośnie] wykrzykuj PANU, cała ziemio; wykrzykujcie, weselcie się i śpiewajcie."
+     "t": "On wybawia twoje życie od zguby, on cię koronuje miłosierdziem i wielką litością."
     },
     {
-     "c": "98",
+     "c": "103",
      "v": 5,
-     "t": "Grajcie PANU na harfie, na harfie, przy słowach pieśni."
+     "t": "On nasyca dobrem twoje usta i odnawia twoją młodość jak u orła."
     },
     {
-     "c": "98",
+     "c": "103",
      "v": 6,
-     "t": "Przy trąbach i dźwięku kornetów wykrzykujcie [radośnie] przed PANEM, Królem."
+     "t": "PAN wymierza sprawiedliwość i sąd wszystkim uciśnionym."
     },
     {
-     "c": "98",
+     "c": "103",
      "v": 7,
-     "t": "Niech zaszumi morze i to, co w nim jest, świat i jego mieszkańcy."
+     "t": "Dał poznać swe drogi Mojżeszowi, a synom Izraela swoje dzieła."
     },
     {
-     "c": "98",
+     "c": "103",
      "v": 8,
-     "t": "Niech rzeki klaszczą w dłonie, niech góry radują się wspólnie;"
+     "t": "Łaskawy i litościwy jest PAN, nieskory do gniewu i [pełen] wielkiego miłosierdzia."
     },
     {
-     "c": "98",
+     "c": "103",
      "v": 9,
-     "t": "Przed PANEM, bo przychodzi, by sądzić ziemię. Będzie sądził świat sprawiedliwie i narody według słuszności."
-    }
-   ],
-   "tr": "UBG"
-  },
-  {
-   "label": "Drugie czytanie",
-   "ref": "Ef 1,3-6.11-12",
-   "verses": [
-    {
-     "c": "1",
-     "v": 3,
-     "t": "Błogosławiony niech będzie Bóg i Ojciec naszego Pana Jezusa Chrystusa, który pobłogosławił nas wszelkim duchowym błogosławieństwem w [miejscach] niebiańskich w Chrystusie."
+     "t": "Nie będzie się spierał bez końca ani wiecznie [gniewu] chował."
     },
     {
-     "c": "1",
-     "v": 4,
-     "t": "Jak nas wybrał w nim przed założeniem świata, abyśmy byli święci i nienaganni przed jego obliczem w miłości."
+     "c": "103",
+     "v": 10,
+     "t": "Nie postępuje z nami według naszych grzechów ani nie odpłaca nam według naszych nieprawości."
     },
     {
-     "c": "1",
-     "v": 5,
-     "t": "Przeznaczył nas dla siebie, ku usynowieniu przez Jezusa Chrystusa, według upodobania swojej woli;"
-    },
-    {
-     "c": "1",
-     "v": 6,
-     "t": "Dla uwielbienia chwały swojej łaski, którą obdarzył nas w umiłowanym;"
-    },
-    {
-     "c": "1",
+     "c": "103",
      "v": 11,
-     "t": "W nim, [mówię], w którym też dostąpiliśmy udziału, przeznaczeni według postanowienia tego, który dokonuje wszystkiego według rady swojej woli;"
+     "t": "Jak wysoko bowiem są niebiosa nad ziemią, [tak] wielkie [jest] jego miłosierdzie nad tymi, którzy się go boją."
     },
     {
-     "c": "1",
+     "c": "103",
      "v": 12,
-     "t": "Abyśmy istnieli dla uwielbienia jego chwały, [my], którzy wcześniej położyliśmy nadzieję w Chrystusie."
+     "t": "Jak daleko jest wschód od zachodu, [tak] daleko oddalił od nas nasze występki."
+    },
+    {
+     "c": "103",
+     "v": 13,
+     "t": "Jak ojciec ma litość nad dziećmi, tak PAN ma litość nad tymi, którzy się go boją."
+    },
+    {
+     "c": "103",
+     "v": 14,
+     "t": "On bowiem wie, z czego jesteśmy ulepieni; pamięta, że jesteśmy prochem."
+    },
+    {
+     "c": "103",
+     "v": 15,
+     "t": "Dni człowieka są jak trawa, kwitnie jak kwiat polny."
+    },
+    {
+     "c": "103",
+     "v": 16,
+     "t": "Wiatr na niego powieje, a już go nie ma i nie pozna go już jego miejsce."
+    },
+    {
+     "c": "103",
+     "v": 17,
+     "t": "Ale miłosierdzie PANA od wieków na wieki nad tymi, którzy się go boją, a jego sprawiedliwość nad synami synów;"
+    },
+    {
+     "c": "103",
+     "v": 18,
+     "t": "[Nad tymi], którzy strzegą jego przymierza i pamiętają, aby wypełnić jego przykazania."
+    },
+    {
+     "c": "103",
+     "v": 19,
+     "t": "PAN na niebiosach ustanowił [swój] tron, a jego królestwo panuje nad wszystkimi."
+    },
+    {
+     "c": "103",
+     "v": 20,
+     "t": "Błogosławcie PANA, jego aniołowie, potężni siłą, którzy wypełniacie jego rozkazy, będąc posłuszni głosowi jego słowa."
+    },
+    {
+     "c": "103",
+     "v": 21,
+     "t": "Błogosławcie PANA, wszystkie jego zastępy, jego słudzy, którzy spełniacie jego wolę."
+    },
+    {
+     "c": "103",
+     "v": 22,
+     "t": "Błogosławcie PANA, wszystkie jego dzieła, we wszystkich miejscach jego panowania. Błogosław, moja duszo, PANA."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Łk 1,26-38",
+   "ref": "Mt 11,28-30",
    "verses": [
     {
-     "c": "1",
-     "v": 26,
-     "t": "A w szóstym miesiącu Bóg posłał anioła Gabriela do miasta w Galilei, zwanego Nazaret;"
-    },
-    {
-     "c": "1",
-     "v": 27,
-     "t": "Do dziewicy zaślubionej mężczyźnie, któremu na imię było Józef, z rodu Dawida; a dziewicy było na imię Maria."
-    },
-    {
-     "c": "1",
+     "c": "11",
      "v": 28,
-     "t": "Kiedy anioł przyszedł do niej, powiedział: Witaj, obdarowana łaską, Pan jest z tobą. Błogosławiona jesteś między kobietami."
+     "t": "Przyjdźcie do mnie wszyscy, którzy jesteście spracowani i obciążeni, a ja wam dam odpoczynek."
     },
     {
-     "c": "1",
+     "c": "11",
      "v": 29,
-     "t": "Ale ona, ujrzawszy [go], zlękła się z powodu jego słów i zastanawiała się, co miałoby znaczyć to pozdrowienie."
+     "t": "Weźcie na siebie moje jarzmo i uczcie się ode mnie, że jestem cichy i pokornego serca, a znajdziecie odpoczynek dla waszych dusz."
     },
     {
-     "c": "1",
+     "c": "11",
      "v": 30,
-     "t": "Wtedy anioł powiedział do niej: Nie bój się, Mario, znalazłaś bowiem łaskę u Boga."
-    },
-    {
-     "c": "1",
-     "v": 31,
-     "t": "Oto poczniesz w [swym] łonie i urodzisz syna, któremu nadasz imię Jezus."
-    },
-    {
-     "c": "1",
-     "v": 32,
-     "t": "Będzie on wielki i będzie nazwany Synem Najwyższego, a Pan Bóg da mu tron jego ojca Dawida."
-    },
-    {
-     "c": "1",
-     "v": 33,
-     "t": "I będzie królował nad domem Jakuba na wieki, a jego królestwu nie będzie końca."
-    },
-    {
-     "c": "1",
-     "v": 34,
-     "t": "Wtedy Maria powiedziała do anioła: Jak to się stanie, skoro nie obcowałam z mężczyzną?"
-    },
-    {
-     "c": "1",
-     "v": 35,
-     "t": "A anioł jej odpowiedział: Duch Święty zstąpi na ciebie i moc Najwyższego zacieni cię. Dlatego też to święte, co się z ciebie narodzi, będzie nazwane Synem Bożym."
-    },
-    {
-     "c": "1",
-     "v": 36,
-     "t": "A oto Elżbieta, twoja krewna, także poczęła syna w swojej starości i jest w szóstym miesiącu ta, którą nazywano niepłodną."
-    },
-    {
-     "c": "1",
-     "v": 37,
-     "t": "Dla Boga bowiem nie ma nic niemożliwego."
-    },
-    {
-     "c": "1",
-     "v": 38,
-     "t": "I powiedziała Maria: Oto służebnica Pana, niech mi się stanie według twego słowa. Wtedy odszedł od niej anioł."
+     "t": "Moje jarzmo bowiem jest przyjemne, a moje brzemię lekkie."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Oto Ja służebnica Pańska, niech Mi się stanie według twego słowa! (Łk 1,38)",
- "saint_info": [
-  {
-   "title": "Niepokalane poczęcie (obraz Francisco de Zurbarána)",
-   "text": "Niepokalane Poczęcie (hiszp. Inmaculada Concepción) – obraz Francisca Zurbarána namalowany w latach 1630–1635 znajdujący się w National Gallery w Londynie.\n\nW 1649 roku Francisco Pacheco, nauczyciel hiszpańskiego malarza Diega Velazqueza, napisał traktat Arte de la Pintura. W nim pisał: \nObraz Zurbarána, mimo iż powstał wcześniej niż cytowane sugestie Pacheco, mieści się dokładnie w ramach zaleceń i został namalowany zgodnie z obowiązującą wówczas konwencją. Tematyka nawiązuje do tekstu dwunastego rozdziału Apokalipsy św.",
-   "source": "Wikipedia, licencja CC BY-SA 4.0"
-  }
- ]
+ "quote": "Pan – to Bóg wieczny, Stwórca krańców ziemi. On się nie męczy ani nie nuży, Jego mądrość jest niezgłębiona (Iz 40,28)",
+ "saint_info": []
 }
