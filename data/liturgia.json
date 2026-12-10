@@ -1,195 +1,205 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "source": "https://liturgia.wiara.pl/",
  "day": "2. tydzień Adwentu",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętego Juana Diego Cuauhtlatoatzin"
+  "Najwiętszej Maryi Panny Loretańskiej; Świętego Grzegorza III (p)"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Iz 40,25-31",
+   "ref": "Iz 41,13-20",
    "verses": [
     {
-     "c": "40",
-     "v": 25,
-     "t": "Do kogo więc mnie przyrównacie, abym był do niego podobny? – mówi Święty."
+     "c": "41",
+     "v": 13,
+     "t": "Ja bowiem, PAN, twój Bóg, trzymam cię za twoją prawicę i mówię: Nie bój się, ja cię wspomogę."
     },
     {
-     "c": "40",
-     "v": 26,
-     "t": "Podnieście w górę swoje oczy i patrzcie: Kto stworzył te rzeczy? Ten, kto wyprowadza ich zastępy według liczby i to wszystko po imieniu nazywa, według ogromu jego siły i wielkiej potęgi, tak że ani jedna z nich nie zginie?"
+     "c": "41",
+     "v": 14,
+     "t": "Nie bój się, robaczku, Jakubie, garstko ludu Izraela; ja cię wspomogę, mówi PAN i twój Odkupiciel, Święty Izraela."
     },
     {
-     "c": "40",
-     "v": 27,
-     "t": "Czemu więc mówisz, Jakubie, i twierdzisz, Izraelu: Zakryta jest moja droga przed PANEM, a moja sprawa nie dociera do mego Boga?"
+     "c": "41",
+     "v": 15,
+     "t": "Oto uczynię z ciebie sanie młockarskie, nowe, z zębami po obu stronach. Będziesz młócił góry i zetrzesz je, a pagórki zamienisz w plewy."
     },
     {
-     "c": "40",
-     "v": 28,
-     "t": "Czy nie wiesz? Czy nie słyszałeś, że wieczny Bóg, PAN, Stwórca krańców ziemi, nie ustaje ani się nie męczy i że jego mądrość jest niezgłębiona?"
+     "c": "41",
+     "v": 16,
+     "t": "Przewiejesz je, a wiatr je porwie i wicher je rozproszy. A ty się rozradujesz w PANU, będziesz się chlubił w Świętym Izraela."
     },
     {
-     "c": "40",
-     "v": 29,
-     "t": "On dodaje siły spracowanemu i przymnaża mocy temu, który nie ma żadnej siły."
+     "c": "41",
+     "v": 17,
+     "t": "Gdy ubodzy i nędzarze szukają wody, a jej nie ma, a ich język usycha z pragnienia, ja, PAN, wysłucham ich, ja, Bóg Izraela, nie opuszczę ich."
     },
     {
-     "c": "40",
-     "v": 30,
-     "t": "Młodzież ustaje i mdleje, a młodzieńcy potykają się i padają;"
+     "c": "41",
+     "v": 18,
+     "t": "Otworzę rzeki w miejscach wysokich, a źródła pośrodku dolin. Zamienię pustynię w jeziora wód, a suchą ziemię w strumienie wód."
     },
     {
-     "c": "40",
-     "v": 31,
-     "t": "Ale ci, którzy oczekują PANA, nabiorą nowych sił; wzbiją się na skrzydłach jak orły, będą biec, a się nie zmęczą, będą chodzić, a nie ustaną."
+     "c": "41",
+     "v": 19,
+     "t": "Posadzę na pustkowiu cedry, akacje, mirty i drzewa oliwne; posadzę na pustyni razem cyprys, wiąz i bukszpan;"
+    },
+    {
+     "c": "41",
+     "v": 20,
+     "t": "Aby widzieli i poznali, rozważali i zrozumieli, że ręka PANA to uczyniła i Święty Izraela to stworzył."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps 103",
+   "ref": "Ps 145",
    "verses": [
     {
-     "c": "103",
+     "c": "145",
      "v": 1,
-     "t": "Psalm Dawida. Błogosław, moja duszo, PANA, i całe moje wnętrze – jego święte imię."
+     "t": "Pieśń pochwalna Dawida. Będę cię wywyższać, Boże mój, królu [mój], i będę błogosławić twe imię na wieki wieków."
     },
     {
-     "c": "103",
+     "c": "145",
      "v": 2,
-     "t": "Błogosław, moja duszo, PANA, i nie zapominaj o wszystkich jego dobrodziejstwach."
+     "t": "Każdego dnia będę cię błogosławić i chwalić twoje imię na wieki wieków."
     },
     {
-     "c": "103",
+     "c": "145",
      "v": 3,
-     "t": "On przebacza wszystkie twoje nieprawości, on uzdrawia wszystkie twoje choroby;"
+     "t": "Wielki jest PAN i godzien wielkiej chwały, a jego wielkość jest niezbadana."
     },
     {
-     "c": "103",
+     "c": "145",
      "v": 4,
-     "t": "On wybawia twoje życie od zguby, on cię koronuje miłosierdziem i wielką litością."
+     "t": "Pokolenie pokoleniu będzie wychwalać twoje dzieła i opowiadać o twoich potężnych czynach."
     },
     {
-     "c": "103",
+     "c": "145",
      "v": 5,
-     "t": "On nasyca dobrem twoje usta i odnawia twoją młodość jak u orła."
+     "t": "Będę wysławiać wspaniałość chwały twojego majestatu i twoje cudowne dzieła."
     },
     {
-     "c": "103",
+     "c": "145",
      "v": 6,
-     "t": "PAN wymierza sprawiedliwość i sąd wszystkim uciśnionym."
+     "t": "I będą mówić o mocy twoich straszliwych [czynów], a [ja] będę opowiadać twoją wielkość."
     },
     {
-     "c": "103",
+     "c": "145",
      "v": 7,
-     "t": "Dał poznać swe drogi Mojżeszowi, a synom Izraela swoje dzieła."
+     "t": "Będą wysławiać pamięć twojej wielkiej dobroci i śpiewać o twojej sprawiedliwości."
     },
     {
-     "c": "103",
+     "c": "145",
      "v": 8,
-     "t": "Łaskawy i litościwy jest PAN, nieskory do gniewu i [pełen] wielkiego miłosierdzia."
+     "t": "Łaskawy jest PAN i litościwy, nieskory do gniewu i bardzo miłosierny."
     },
     {
-     "c": "103",
+     "c": "145",
      "v": 9,
-     "t": "Nie będzie się spierał bez końca ani wiecznie [gniewu] chował."
+     "t": "Dobry jest PAN dla wszystkich, a jego miłosierdzie nad wszystkimi jego dziełami."
     },
     {
-     "c": "103",
+     "c": "145",
      "v": 10,
-     "t": "Nie postępuje z nami według naszych grzechów ani nie odpłaca nam według naszych nieprawości."
+     "t": "Twoje dzieła będą cię wysławiać, PANIE, a twoi święci będą ci błogosławić."
     },
     {
-     "c": "103",
+     "c": "145",
      "v": 11,
-     "t": "Jak wysoko bowiem są niebiosa nad ziemią, [tak] wielkie [jest] jego miłosierdzie nad tymi, którzy się go boją."
+     "t": "Będą opowiadać o chwale twego królestwa i mówić o twojej potędze;"
     },
     {
-     "c": "103",
+     "c": "145",
      "v": 12,
-     "t": "Jak daleko jest wschód od zachodu, [tak] daleko oddalił od nas nasze występki."
+     "t": "Aby oznajmić synom ludzkim jego potężne czyny [i] wspaniałą chwałę jego królestwa."
     },
     {
-     "c": "103",
+     "c": "145",
      "v": 13,
-     "t": "Jak ojciec ma litość nad dziećmi, tak PAN ma litość nad tymi, którzy się go boją."
+     "t": "Twoje królestwo [jest] królestwem wiecznym, a twoje panowanie [trwa] przez wszystkie pokolenia."
     },
     {
-     "c": "103",
+     "c": "145",
      "v": 14,
-     "t": "On bowiem wie, z czego jesteśmy ulepieni; pamięta, że jesteśmy prochem."
+     "t": "PAN podtrzymuje wszystkich, którzy upadają, i podnosi wszystkich przygnębionych."
     },
     {
-     "c": "103",
+     "c": "145",
      "v": 15,
-     "t": "Dni człowieka są jak trawa, kwitnie jak kwiat polny."
+     "t": "Oczy wszystkich oczekują ciebie, a ty im dajesz pokarm we właściwym czasie."
     },
     {
-     "c": "103",
+     "c": "145",
      "v": 16,
-     "t": "Wiatr na niego powieje, a już go nie ma i nie pozna go już jego miejsce."
+     "t": "Otwierasz swoją rękę i nasycasz do woli wszystko, co żyje."
     },
     {
-     "c": "103",
+     "c": "145",
      "v": 17,
-     "t": "Ale miłosierdzie PANA od wieków na wieki nad tymi, którzy się go boją, a jego sprawiedliwość nad synami synów;"
+     "t": "Sprawiedliwy [jest] PAN we wszystkich swoich drogach i miłosierny we wszystkich swoich dziełach."
     },
     {
-     "c": "103",
+     "c": "145",
      "v": 18,
-     "t": "[Nad tymi], którzy strzegą jego przymierza i pamiętają, aby wypełnić jego przykazania."
+     "t": "Bliski [jest] PAN wszystkim, którzy go wzywają; wszystkim, którzy go wzywają w prawdzie."
     },
     {
-     "c": "103",
+     "c": "145",
      "v": 19,
-     "t": "PAN na niebiosach ustanowił [swój] tron, a jego królestwo panuje nad wszystkimi."
+     "t": "Spełni pragnienia tych, którzy się go boją; usłyszy ich wołanie i wybawi ich."
     },
     {
-     "c": "103",
+     "c": "145",
      "v": 20,
-     "t": "Błogosławcie PANA, jego aniołowie, potężni siłą, którzy wypełniacie jego rozkazy, będąc posłuszni głosowi jego słowa."
+     "t": "PAN strzeże wszystkich, którzy go miłują; a wytraci wszystkich niegodziwych."
     },
     {
-     "c": "103",
+     "c": "145",
      "v": 21,
-     "t": "Błogosławcie PANA, wszystkie jego zastępy, jego słudzy, którzy spełniacie jego wolę."
-    },
-    {
-     "c": "103",
-     "v": 22,
-     "t": "Błogosławcie PANA, wszystkie jego dzieła, we wszystkich miejscach jego panowania. Błogosław, moja duszo, PANA."
+     "t": "Moje usta będą głosić chwałę PANA i niech wszelkie ciało błogosławi jego święte imię na wieki wieków."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Mt 11,28-30",
+   "ref": "Mt 11,11-15",
    "verses": [
     {
      "c": "11",
-     "v": 28,
-     "t": "Przyjdźcie do mnie wszyscy, którzy jesteście spracowani i obciążeni, a ja wam dam odpoczynek."
+     "v": 11,
+     "t": "Zaprawdę powiadam wam: Nie powstał z tych, którzy rodzą się z kobiet, większy od Jana Chrzciciela. Ale ten, kto jest najmniejszy w królestwie niebieskim, jest większy niż on."
     },
     {
      "c": "11",
-     "v": 29,
-     "t": "Weźcie na siebie moje jarzmo i uczcie się ode mnie, że jestem cichy i pokornego serca, a znajdziecie odpoczynek dla waszych dusz."
+     "v": 12,
+     "t": "A od dni Jana Chrzciciela aż dotąd królestwo niebieskie doznaje gwałtu i gwałtownicy je zdobywają."
     },
     {
      "c": "11",
-     "v": 30,
-     "t": "Moje jarzmo bowiem jest przyjemne, a moje brzemię lekkie."
+     "v": 13,
+     "t": "Bo wszyscy Prorocy i Prawo prorokowali aż do Jana."
+    },
+    {
+     "c": "11",
+     "v": 14,
+     "t": "A jeśli chcecie [to] przyjąć, on jest Eliaszem, który miał przyjść."
+    },
+    {
+     "c": "11",
+     "v": 15,
+     "t": "Kto ma uszy do słuchania, niech słucha."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Pan – to Bóg wieczny, Stwórca krańców ziemi. On się nie męczy ani nie nuży, Jego mądrość jest niezgłębiona (Iz 40,28)",
+ "quote": "Ja, Pan, twój Bóg, ująłem twą prawicę, mówiąc ci: «Nie lękaj się, przychodzę ci z pomocą» (Iz 41,13)",
  "saint_info": []
 }
