@@ -1,205 +1,106 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "source": "https://liturgia.wiara.pl/",
  "day": "2. tydzień Adwentu",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Najwiętszej Maryi Panny Loretańskiej; Świętego Grzegorza III (p)"
+  "Świętego Damazego I (p)"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Iz 41,13-20",
+   "ref": "Iz 48,17-19",
    "verses": [
     {
-     "c": "41",
-     "v": 13,
-     "t": "Ja bowiem, PAN, twój Bóg, trzymam cię za twoją prawicę i mówię: Nie bój się, ja cię wspomogę."
-    },
-    {
-     "c": "41",
-     "v": 14,
-     "t": "Nie bój się, robaczku, Jakubie, garstko ludu Izraela; ja cię wspomogę, mówi PAN i twój Odkupiciel, Święty Izraela."
-    },
-    {
-     "c": "41",
-     "v": 15,
-     "t": "Oto uczynię z ciebie sanie młockarskie, nowe, z zębami po obu stronach. Będziesz młócił góry i zetrzesz je, a pagórki zamienisz w plewy."
-    },
-    {
-     "c": "41",
-     "v": 16,
-     "t": "Przewiejesz je, a wiatr je porwie i wicher je rozproszy. A ty się rozradujesz w PANU, będziesz się chlubił w Świętym Izraela."
-    },
-    {
-     "c": "41",
+     "c": "48",
      "v": 17,
-     "t": "Gdy ubodzy i nędzarze szukają wody, a jej nie ma, a ich język usycha z pragnienia, ja, PAN, wysłucham ich, ja, Bóg Izraela, nie opuszczę ich."
+     "t": "Tak mówi PAN, twój Odkupiciel, Święty Izraela: Ja jestem PANEM, twoim Bogiem, który cię uczy tego, co jest pożyteczne, i prowadzi cię drogą, którą masz chodzić."
     },
     {
-     "c": "41",
+     "c": "48",
      "v": 18,
-     "t": "Otworzę rzeki w miejscach wysokich, a źródła pośrodku dolin. Zamienię pustynię w jeziora wód, a suchą ziemię w strumienie wód."
+     "t": "O gdybyś zważał na moje przykazania, twój pokój byłby jak rzeka i twoja sprawiedliwość jak fale morskie."
     },
     {
-     "c": "41",
+     "c": "48",
      "v": 19,
-     "t": "Posadzę na pustkowiu cedry, akacje, mirty i drzewa oliwne; posadzę na pustyni razem cyprys, wiąz i bukszpan;"
-    },
-    {
-     "c": "41",
-     "v": 20,
-     "t": "Aby widzieli i poznali, rozważali i zrozumieli, że ręka PANA to uczyniła i Święty Izraela to stworzył."
+     "t": "Twoje potomstwo byłoby jak piasek i płód twego łona jak jego ziarnko; jego imię nie zostałoby wytępione ani zgładzone sprzed mego oblicza."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps 145",
+   "ref": "Ps 1",
    "verses": [
     {
-     "c": "145",
+     "c": "1",
      "v": 1,
-     "t": "Pieśń pochwalna Dawida. Będę cię wywyższać, Boże mój, królu [mój], i będę błogosławić twe imię na wieki wieków."
+     "t": "Błogosławiony człowiek, który nie idzie za radą niegodziwych, nie stoi na drodze grzeszników i nie zasiada w gronie szyderców;"
     },
     {
-     "c": "145",
+     "c": "1",
      "v": 2,
-     "t": "Każdego dnia będę cię błogosławić i chwalić twoje imię na wieki wieków."
+     "t": "Lecz ma upodobanie w prawie PANA i nad jego prawem rozmyśla we dnie i w nocy."
     },
     {
-     "c": "145",
+     "c": "1",
      "v": 3,
-     "t": "Wielki jest PAN i godzien wielkiej chwały, a jego wielkość jest niezbadana."
+     "t": "Będzie on bowiem jak drzewo zasadzone nad strumieniami wód, które wydaje swój owoc w swoim czasie; jego liść nie zwiędnie i wszystko, co robi, powiedzie się."
     },
     {
-     "c": "145",
+     "c": "1",
      "v": 4,
-     "t": "Pokolenie pokoleniu będzie wychwalać twoje dzieła i opowiadać o twoich potężnych czynach."
+     "t": "Nie tak niegodziwi; oni są jak plewa, którą wiatr rozmiata."
     },
     {
-     "c": "145",
+     "c": "1",
      "v": 5,
-     "t": "Będę wysławiać wspaniałość chwały twojego majestatu i twoje cudowne dzieła."
+     "t": "Dlatego niegodziwi nie ostoją się na sądzie ani grzesznicy w zgromadzeniu sprawiedliwych."
     },
     {
-     "c": "145",
+     "c": "1",
      "v": 6,
-     "t": "I będą mówić o mocy twoich straszliwych [czynów], a [ja] będę opowiadać twoją wielkość."
-    },
-    {
-     "c": "145",
-     "v": 7,
-     "t": "Będą wysławiać pamięć twojej wielkiej dobroci i śpiewać o twojej sprawiedliwości."
-    },
-    {
-     "c": "145",
-     "v": 8,
-     "t": "Łaskawy jest PAN i litościwy, nieskory do gniewu i bardzo miłosierny."
-    },
-    {
-     "c": "145",
-     "v": 9,
-     "t": "Dobry jest PAN dla wszystkich, a jego miłosierdzie nad wszystkimi jego dziełami."
-    },
-    {
-     "c": "145",
-     "v": 10,
-     "t": "Twoje dzieła będą cię wysławiać, PANIE, a twoi święci będą ci błogosławić."
-    },
-    {
-     "c": "145",
-     "v": 11,
-     "t": "Będą opowiadać o chwale twego królestwa i mówić o twojej potędze;"
-    },
-    {
-     "c": "145",
-     "v": 12,
-     "t": "Aby oznajmić synom ludzkim jego potężne czyny [i] wspaniałą chwałę jego królestwa."
-    },
-    {
-     "c": "145",
-     "v": 13,
-     "t": "Twoje królestwo [jest] królestwem wiecznym, a twoje panowanie [trwa] przez wszystkie pokolenia."
-    },
-    {
-     "c": "145",
-     "v": 14,
-     "t": "PAN podtrzymuje wszystkich, którzy upadają, i podnosi wszystkich przygnębionych."
-    },
-    {
-     "c": "145",
-     "v": 15,
-     "t": "Oczy wszystkich oczekują ciebie, a ty im dajesz pokarm we właściwym czasie."
-    },
-    {
-     "c": "145",
-     "v": 16,
-     "t": "Otwierasz swoją rękę i nasycasz do woli wszystko, co żyje."
-    },
-    {
-     "c": "145",
-     "v": 17,
-     "t": "Sprawiedliwy [jest] PAN we wszystkich swoich drogach i miłosierny we wszystkich swoich dziełach."
-    },
-    {
-     "c": "145",
-     "v": 18,
-     "t": "Bliski [jest] PAN wszystkim, którzy go wzywają; wszystkim, którzy go wzywają w prawdzie."
-    },
-    {
-     "c": "145",
-     "v": 19,
-     "t": "Spełni pragnienia tych, którzy się go boją; usłyszy ich wołanie i wybawi ich."
-    },
-    {
-     "c": "145",
-     "v": 20,
-     "t": "PAN strzeże wszystkich, którzy go miłują; a wytraci wszystkich niegodziwych."
-    },
-    {
-     "c": "145",
-     "v": 21,
-     "t": "Moje usta będą głosić chwałę PANA i niech wszelkie ciało błogosławi jego święte imię na wieki wieków."
+     "t": "PAN bowiem zna drogę sprawiedliwych, ale droga niegodziwych zaginie."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Mt 11,11-15",
+   "ref": "Mt 11,16-19",
    "verses": [
     {
      "c": "11",
-     "v": 11,
-     "t": "Zaprawdę powiadam wam: Nie powstał z tych, którzy rodzą się z kobiet, większy od Jana Chrzciciela. Ale ten, kto jest najmniejszy w królestwie niebieskim, jest większy niż on."
+     "v": 16,
+     "t": "Ale do kogo przyrównam to pokolenie? Podobne jest do dzieci, które siedzą na rynku i wołają na swoich towarzyszy:"
     },
     {
      "c": "11",
-     "v": 12,
-     "t": "A od dni Jana Chrzciciela aż dotąd królestwo niebieskie doznaje gwałtu i gwałtownicy je zdobywają."
+     "v": 17,
+     "t": "Graliśmy wam na flecie, a nie tańczyliście; śpiewaliśmy pieśni żałobne, a nie płakaliście."
     },
     {
      "c": "11",
-     "v": 13,
-     "t": "Bo wszyscy Prorocy i Prawo prorokowali aż do Jana."
+     "v": 18,
+     "t": "Przyszedł bowiem Jan, nie jadł i nie pił, a mówią: Ma demona."
     },
     {
      "c": "11",
-     "v": 14,
-     "t": "A jeśli chcecie [to] przyjąć, on jest Eliaszem, który miał przyjść."
-    },
-    {
-     "c": "11",
-     "v": 15,
-     "t": "Kto ma uszy do słuchania, niech słucha."
+     "v": 19,
+     "t": "Przyszedł Syn Człowieczy, jedząc i pijąc, a mówią: Oto żarłok i pijak, przyjaciel celników i grzeszników. Lecz usprawiedliwiona jest mądrość przez swoje dzieci."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Ja, Pan, twój Bóg, ująłem twą prawicę, mówiąc ci: «Nie lękaj się, przychodzę ci z pomocą» (Iz 41,13)",
- "saint_info": []
+ "quote": "Szczęśliwy człowiek, który nie idzie za radą występnych, nie wchodzi na drogę grzeszników i nie zasiada w gronie szyderców (Ps 1,1)",
+ "saint_info": [
+  {
+   "title": "Damazy I",
+   "text": "Damazy I – wyznawca, święty Kościoła katolickiego, 37. papież w okresie od 1 października 366 do 11 grudnia 384.",
+   "source": "Wikipedia, licencja CC BY-SA 4.0"
+  }
+ ]
 }
