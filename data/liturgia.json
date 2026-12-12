@@ -1,105 +1,154 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "source": "https://liturgia.wiara.pl/",
  "day": "2. tydzień Adwentu",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętego Damazego I (p)"
+  "Najświętszej Maryi Panny z Guadalupe"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Iz 48,17-19",
-   "verses": [
-    {
-     "c": "48",
-     "v": 17,
-     "t": "Tak mówi PAN, twój Odkupiciel, Święty Izraela: Ja jestem PANEM, twoim Bogiem, który cię uczy tego, co jest pożyteczne, i prowadzi cię drogą, którą masz chodzić."
-    },
-    {
-     "c": "48",
-     "v": 18,
-     "t": "O gdybyś zważał na moje przykazania, twój pokój byłby jak rzeka i twoja sprawiedliwość jak fale morskie."
-    },
-    {
-     "c": "48",
-     "v": 19,
-     "t": "Twoje potomstwo byłoby jak piasek i płód twego łona jak jego ziarnko; jego imię nie zostałoby wytępione ani zgładzone sprzed mego oblicza."
-    }
-   ],
-   "tr": "UBG"
+   "ref": "Syr 48,1-4.9-11",
+   "verses": null,
+   "tr": null
   },
   {
    "label": "Psalm",
-   "ref": "Ps 1",
+   "ref": "Ps 80",
    "verses": [
     {
-     "c": "1",
+     "c": "80",
      "v": 1,
-     "t": "Błogosławiony człowiek, który nie idzie za radą niegodziwych, nie stoi na drodze grzeszników i nie zasiada w gronie szyderców;"
+     "t": "Przewodnikowi chóru, na Sosannim. Psalm świadectwa Asafa. Posłuchaj, Pasterzu Izraela, ty, który prowadzisz Józefa jak stado owiec, ty, który zasiadasz między cherubinami, zabłyśnij."
     },
     {
-     "c": "1",
+     "c": "80",
      "v": 2,
-     "t": "Lecz ma upodobanie w prawie PANA i nad jego prawem rozmyśla we dnie i w nocy."
+     "t": "Przed Efraimem, Beniaminem i Manassesem wzbudź swoją moc i przyjdź nas zbawić."
     },
     {
-     "c": "1",
+     "c": "80",
      "v": 3,
-     "t": "Będzie on bowiem jak drzewo zasadzone nad strumieniami wód, które wydaje swój owoc w swoim czasie; jego liść nie zwiędnie i wszystko, co robi, powiedzie się."
+     "t": "Boże, odnów nas, rozjaśnij [nad nami] swoje oblicze, a będziemy wybawieni."
     },
     {
-     "c": "1",
+     "c": "80",
      "v": 4,
-     "t": "Nie tak niegodziwi; oni są jak plewa, którą wiatr rozmiata."
+     "t": "PANIE, Boże zastępów, jak długo będziesz się gniewał na modlitwę swego ludu?"
     },
     {
-     "c": "1",
+     "c": "80",
      "v": 5,
-     "t": "Dlatego niegodziwi nie ostoją się na sądzie ani grzesznicy w zgromadzeniu sprawiedliwych."
+     "t": "Nakarmiłeś ich chlebem płaczu i napoiłeś ich łzami nad miarę."
     },
     {
-     "c": "1",
+     "c": "80",
      "v": 6,
-     "t": "PAN bowiem zna drogę sprawiedliwych, ale droga niegodziwych zaginie."
+     "t": "Zrobiłeś z nas przedmiot sporu dla naszych sąsiadów, a nasi wrogowie śmieją się z nas."
+    },
+    {
+     "c": "80",
+     "v": 7,
+     "t": "Boże zastępów, odnów nas, rozjaśnij [nad nami] swoje oblicze, a będziemy wybawieni."
+    },
+    {
+     "c": "80",
+     "v": 8,
+     "t": "Ty przeniosłeś winorośl z Egiptu; wygnałeś pogan, a ją zasadziłeś."
+    },
+    {
+     "c": "80",
+     "v": 9,
+     "t": "Przygotowałeś jej miejsce i sprawiłeś, że zapuściła korzenie i napełniła ziemię."
+    },
+    {
+     "c": "80",
+     "v": 10,
+     "t": "Góry okryły się jej cieniem, a jej gałęzie [były jak] najwyższe cedry."
+    },
+    {
+     "c": "80",
+     "v": 11,
+     "t": "Wypuściła swe latorośle aż do morza i swoje pędy aż do rzeki."
+    },
+    {
+     "c": "80",
+     "v": 12,
+     "t": "Dlaczego [więc] zburzyłeś jej ogrodzenie, tak że obrywają ją wszyscy, którzy przechodzą drogą?"
+    },
+    {
+     "c": "80",
+     "v": 13,
+     "t": "Niszczy ją dzik leśny, a zwierzę polne pożera ją."
+    },
+    {
+     "c": "80",
+     "v": 14,
+     "t": "O Boże zastępów, proszę, powróć, spójrz z nieba i zobacz, nawiedź tę winorośl;"
+    },
+    {
+     "c": "80",
+     "v": 15,
+     "t": "Tę winnicę, którą zasadziła twoja prawica, i latorośl, [którą] umocniłeś dla siebie."
+    },
+    {
+     "c": "80",
+     "v": 16,
+     "t": "Spalona jest ogniem i wycięta; giną od zgromienia twojego oblicza."
+    },
+    {
+     "c": "80",
+     "v": 17,
+     "t": "Niech twoja ręka będzie nad mężem twojej prawicy, nad synem człowieczym, którego umocniłeś dla siebie."
+    },
+    {
+     "c": "80",
+     "v": 18,
+     "t": "A my nie odstąpimy od ciebie; zachowaj nas przy życiu, a będziemy wzywać twego imienia."
+    },
+    {
+     "c": "80",
+     "v": 19,
+     "t": "PANIE, Boże zastępów, odnów nas, rozjaśnij [nad nami] swoje oblicze, a będziemy wybawieni."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Mt 11,16-19",
+   "ref": "Mt 17,10-13",
    "verses": [
     {
-     "c": "11",
-     "v": 16,
-     "t": "Ale do kogo przyrównam to pokolenie? Podobne jest do dzieci, które siedzą na rynku i wołają na swoich towarzyszy:"
+     "c": "17",
+     "v": 10,
+     "t": "I pytali go jego uczniowie: Dlaczego więc uczeni w Piśmie mówią, że najpierw ma przyjść Eliasz?"
     },
     {
-     "c": "11",
-     "v": 17,
-     "t": "Graliśmy wam na flecie, a nie tańczyliście; śpiewaliśmy pieśni żałobne, a nie płakaliście."
+     "c": "17",
+     "v": 11,
+     "t": "A Jezus im odpowiedział: Istotnie, najpierw przyjdzie Eliasz i wszystko odnowi."
     },
     {
-     "c": "11",
-     "v": 18,
-     "t": "Przyszedł bowiem Jan, nie jadł i nie pił, a mówią: Ma demona."
+     "c": "17",
+     "v": 12,
+     "t": "Lecz mówię wam, że Eliasz już przyszedł, jednak nie poznali go, ale zrobili z nim, co chcieli. Tak i Syn Człowieczy dozna od nich cierpień."
     },
     {
-     "c": "11",
-     "v": 19,
-     "t": "Przyszedł Syn Człowieczy, jedząc i pijąc, a mówią: Oto żarłok i pijak, przyjaciel celników i grzeszników. Lecz usprawiedliwiona jest mądrość przez swoje dzieci."
+     "c": "17",
+     "v": 13,
+     "t": "Wtedy uczniowie zrozumieli, że mówił im o Janie Chrzcicielu."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Szczęśliwy człowiek, który nie idzie za radą występnych, nie wchodzi na drogę grzeszników i nie zasiada w gronie szyderców (Ps 1,1)",
+ "quote": "Powróć, Boże zastępów, wejrzyj z nieba, spójrz i nawiedź tę winorośl. Chroń to, co zasadziła Twoja prawica, latorośl, którą umocniłeś dla siebie (Ps 80,15-16)",
  "saint_info": [
   {
-   "title": "Damazy I",
-   "text": "Damazy I – wyznawca, święty Kościoła katolickiego, 37. papież w okresie od 1 października 366 do 11 grudnia 384.",
+   "title": "Katedra Najświętszej Maryi Panny z Guadalupe w Anchorage",
+   "text": "Katedra Najświętszej Maryi Panny z Guadalupe w Anchorage – archikatedra rzymskokatolickiej Metropolii Anchorage-Juneau położona w Anchorage, oddana do użytku 12 grudnia 2005 roku.",
    "source": "Wikipedia, licencja CC BY-SA 4.0"
   }
  ]
