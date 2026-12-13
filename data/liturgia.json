@@ -1,149 +1,177 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "source": "https://liturgia.wiara.pl/",
- "day": "2. tydzień Adwentu",
- "psalter": "",
+ "day": "III Niedziela w Adwencie",
+ "psalter": "III tydzień psałterza",
  "lectionary": "",
  "saints": [
-  "Najświętszej Maryi Panny z Guadalupe"
+  "Świętej Łucji (dz m)"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Syr 48,1-4.9-11",
+   "ref": "Iz 61, 1-2a. 10-11",
+   "verses": [
+    {
+     "c": "61",
+     "v": 1,
+     "t": "Duch Pana BOGA jest nade mną, bo PAN mnie namaścił, abym głosił dobrą nowinę cichym, posłał mnie, abym opatrzył rany skruszonym w sercu, abym zwiastował uwięzionym wyzwolenie, a związanym otworzenie więzienia;"
+    },
+    {
+     "c": "61",
+     "v": 2,
+     "t": "Abym ogłosił miłościwy rok PANA i dzień pomsty naszego Boga; abym pocieszył wszystkich płaczących;"
+    },
+    {
+     "c": "61",
+     "v": 10,
+     "t": "Będę się wielce radować w PANU i moja dusza rozraduje się w moim Bogu, bo przyoblekł mnie w szaty zbawienia i przyodział mnie w płaszcz sprawiedliwości, jak przyozdobionego oblubieńca i jak oblubienicę ozdobioną swoimi klejnotami."
+    },
+    {
+     "c": "61",
+     "v": 11,
+     "t": "Jak ziemia bowiem wydaje swe plony i jak ogród wydaje nasienie, tak Pan BÓG sprawi, że wzejdzie sprawiedliwość i chwała przed wszystkimi narodami."
+    }
+   ],
+   "tr": "UBG"
+  },
+  {
+   "label": "Psalm",
+   "ref": "Ps: Łk 1",
    "verses": null,
    "tr": null
   },
   {
-   "label": "Psalm",
-   "ref": "Ps 80",
+   "label": "Drugie czytanie",
+   "ref": "1 Tes 5,16-24",
    "verses": [
     {
-     "c": "80",
-     "v": 1,
-     "t": "Przewodnikowi chóru, na Sosannim. Psalm świadectwa Asafa. Posłuchaj, Pasterzu Izraela, ty, który prowadzisz Józefa jak stado owiec, ty, który zasiadasz między cherubinami, zabłyśnij."
-    },
-    {
-     "c": "80",
-     "v": 2,
-     "t": "Przed Efraimem, Beniaminem i Manassesem wzbudź swoją moc i przyjdź nas zbawić."
-    },
-    {
-     "c": "80",
-     "v": 3,
-     "t": "Boże, odnów nas, rozjaśnij [nad nami] swoje oblicze, a będziemy wybawieni."
-    },
-    {
-     "c": "80",
-     "v": 4,
-     "t": "PANIE, Boże zastępów, jak długo będziesz się gniewał na modlitwę swego ludu?"
-    },
-    {
-     "c": "80",
-     "v": 5,
-     "t": "Nakarmiłeś ich chlebem płaczu i napoiłeś ich łzami nad miarę."
-    },
-    {
-     "c": "80",
-     "v": 6,
-     "t": "Zrobiłeś z nas przedmiot sporu dla naszych sąsiadów, a nasi wrogowie śmieją się z nas."
-    },
-    {
-     "c": "80",
-     "v": 7,
-     "t": "Boże zastępów, odnów nas, rozjaśnij [nad nami] swoje oblicze, a będziemy wybawieni."
-    },
-    {
-     "c": "80",
-     "v": 8,
-     "t": "Ty przeniosłeś winorośl z Egiptu; wygnałeś pogan, a ją zasadziłeś."
-    },
-    {
-     "c": "80",
-     "v": 9,
-     "t": "Przygotowałeś jej miejsce i sprawiłeś, że zapuściła korzenie i napełniła ziemię."
-    },
-    {
-     "c": "80",
-     "v": 10,
-     "t": "Góry okryły się jej cieniem, a jej gałęzie [były jak] najwyższe cedry."
-    },
-    {
-     "c": "80",
-     "v": 11,
-     "t": "Wypuściła swe latorośle aż do morza i swoje pędy aż do rzeki."
-    },
-    {
-     "c": "80",
-     "v": 12,
-     "t": "Dlaczego [więc] zburzyłeś jej ogrodzenie, tak że obrywają ją wszyscy, którzy przechodzą drogą?"
-    },
-    {
-     "c": "80",
-     "v": 13,
-     "t": "Niszczy ją dzik leśny, a zwierzę polne pożera ją."
-    },
-    {
-     "c": "80",
-     "v": 14,
-     "t": "O Boże zastępów, proszę, powróć, spójrz z nieba i zobacz, nawiedź tę winorośl;"
-    },
-    {
-     "c": "80",
-     "v": 15,
-     "t": "Tę winnicę, którą zasadziła twoja prawica, i latorośl, [którą] umocniłeś dla siebie."
-    },
-    {
-     "c": "80",
+     "c": "5",
      "v": 16,
-     "t": "Spalona jest ogniem i wycięta; giną od zgromienia twojego oblicza."
+     "t": "Zawsze się radujcie."
     },
     {
-     "c": "80",
+     "c": "5",
      "v": 17,
-     "t": "Niech twoja ręka będzie nad mężem twojej prawicy, nad synem człowieczym, którego umocniłeś dla siebie."
+     "t": "Nieustannie się módlcie."
     },
     {
-     "c": "80",
+     "c": "5",
      "v": 18,
-     "t": "A my nie odstąpimy od ciebie; zachowaj nas przy życiu, a będziemy wzywać twego imienia."
+     "t": "Za wszystko dziękujcie. Taka jest bowiem wola Boga w Chrystusie Jezusie względem was."
     },
     {
-     "c": "80",
+     "c": "5",
      "v": 19,
-     "t": "PANIE, Boże zastępów, odnów nas, rozjaśnij [nad nami] swoje oblicze, a będziemy wybawieni."
+     "t": "Ducha nie gaście."
+    },
+    {
+     "c": "5",
+     "v": 20,
+     "t": "Proroctw nie lekceważcie."
+    },
+    {
+     "c": "5",
+     "v": 21,
+     "t": "Wszystko badajcie, a trzymajcie się tego, co dobre."
+    },
+    {
+     "c": "5",
+     "v": 22,
+     "t": "Od wszelkiego pozoru zła powstrzymujcie się."
+    },
+    {
+     "c": "5",
+     "v": 23,
+     "t": "A sam Bóg pokoju niech was w pełni uświęci, a cały wasz duch, dusza i ciało niech będą zachowane bez zarzutu na przyjście naszego Pana Jezusa Chrystusa."
+    },
+    {
+     "c": "5",
+     "v": 24,
+     "t": "Wierny jest ten, który was powołuje; on też tego dokona."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Mt 17,10-13",
+   "ref": "J 1,6-8.19-28",
    "verses": [
     {
-     "c": "17",
-     "v": 10,
-     "t": "I pytali go jego uczniowie: Dlaczego więc uczeni w Piśmie mówią, że najpierw ma przyjść Eliasz?"
+     "c": "1",
+     "v": 6,
+     "t": "Był człowiek posłany od Boga, któremu na imię było Jan."
     },
     {
-     "c": "17",
-     "v": 11,
-     "t": "A Jezus im odpowiedział: Istotnie, najpierw przyjdzie Eliasz i wszystko odnowi."
+     "c": "1",
+     "v": 7,
+     "t": "Przyszedł on na świadectwo, aby świadczyć o tej światłości, by wszyscy przez niego uwierzyli."
     },
     {
-     "c": "17",
-     "v": 12,
-     "t": "Lecz mówię wam, że Eliasz już przyszedł, jednak nie poznali go, ale zrobili z nim, co chcieli. Tak i Syn Człowieczy dozna od nich cierpień."
+     "c": "1",
+     "v": 8,
+     "t": "Nie był on tą światłością, ale [przyszedł], aby świadczyć o tej światłości."
     },
     {
-     "c": "17",
-     "v": 13,
-     "t": "Wtedy uczniowie zrozumieli, że mówił im o Janie Chrzcicielu."
+     "c": "1",
+     "v": 19,
+     "t": "A takie jest świadectwo Jana, gdy Żydzi posłali z Jerozolimy kapłanów i lewitów, aby go zapytali: Kim ty jesteś?"
+    },
+    {
+     "c": "1",
+     "v": 20,
+     "t": "I wyznał, a nie zaprzeczył, ale wyznał: Ja nie jestem Chrystusem."
+    },
+    {
+     "c": "1",
+     "v": 21,
+     "t": "I pytali go: Kim więc jesteś? Jesteś Eliaszem? A [on] powiedział: Nie jestem. A [oni]: Jesteś [tym] prorokiem? I odpowiedział: Nie [jestem]."
+    },
+    {
+     "c": "1",
+     "v": 22,
+     "t": "Wtedy go zapytali: Kim jesteś, abyśmy [mogli] dać odpowiedź tym, którzy nas posłali? Co mówisz sam o sobie?"
+    },
+    {
+     "c": "1",
+     "v": 23,
+     "t": "Odpowiedział: Ja [jestem] głosem wołającego na pustyni: Prostujcie drogę Pana, jak powiedział prorok Izajasz."
+    },
+    {
+     "c": "1",
+     "v": 24,
+     "t": "A ci, którzy byli posłani, byli z faryzeuszy."
+    },
+    {
+     "c": "1",
+     "v": 25,
+     "t": "I zapytali go: Czemu więc chrzcisz, jeśli nie jesteś Chrystusem ani Eliaszem, ani tym prorokiem?"
+    },
+    {
+     "c": "1",
+     "v": 26,
+     "t": "Odpowiedział im Jan: Ja chrzczę wodą, ale pośród was stoi ten, którego wy nie znacie."
+    },
+    {
+     "c": "1",
+     "v": 27,
+     "t": "To jest ten, który przyszedłszy po mnie, uprzedził mnie, któremu ja nie jestem godny rozwiązać rzemyka u jego obuwia."
+    },
+    {
+     "c": "1",
+     "v": 28,
+     "t": "Działo się to w Betabarze za Jordanem, gdzie Jan chrzcił."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Powróć, Boże zastępów, wejrzyj z nieba, spójrz i nawiedź tę winorośl. Chroń to, co zasadziła Twoja prawica, latorośl, którą umocniłeś dla siebie (Ps 80,15-16)",
- "saint_info": []
+ "quote": "W każdym położeniu dziękujcie, taka jest bowiem wola Boża w Jezusie Chrystusie względem was (1Tes 5,18)",
+ "saint_info": [
+  {
+   "title": "Mistrz Legendy św. Łucji",
+   "text": "Mistrz Legendy św. Łucji – flamandzki malarz czynny w Brugii w latach 1480–1502.",
+   "source": "Wikipedia, licencja CC BY-SA 4.0"
+  }
+ ]
 }
