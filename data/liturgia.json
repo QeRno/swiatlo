@@ -1,177 +1,215 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "source": "https://liturgia.wiara.pl/",
- "day": "III Niedziela w Adwencie",
- "psalter": "III tydzień psałterza",
+ "day": "3. tydzień Adwentu",
+ "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętej Łucji (dz m)"
+  "Świętego Jana od Krzyża, prezbitera i doktora Kościoła (wspomnienie)"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Iz 61, 1-2a. 10-11",
+   "ref": "Lb 24,2-7.15-17a",
    "verses": [
     {
-     "c": "61",
-     "v": 1,
-     "t": "Duch Pana BOGA jest nade mną, bo PAN mnie namaścił, abym głosił dobrą nowinę cichym, posłał mnie, abym opatrzył rany skruszonym w sercu, abym zwiastował uwięzionym wyzwolenie, a związanym otworzenie więzienia;"
-    },
-    {
-     "c": "61",
+     "c": "24",
      "v": 2,
-     "t": "Abym ogłosił miłościwy rok PANA i dzień pomsty naszego Boga; abym pocieszył wszystkich płaczących;"
+     "t": "I Balaam podniósł swoje oczy, i zobaczył Izraela obozującego według swoich pokoleń. Wtedy Duch Boży spoczął na nim."
     },
     {
-     "c": "61",
-     "v": 10,
-     "t": "Będę się wielce radować w PANU i moja dusza rozraduje się w moim Bogu, bo przyoblekł mnie w szaty zbawienia i przyodział mnie w płaszcz sprawiedliwości, jak przyozdobionego oblubieńca i jak oblubienicę ozdobioną swoimi klejnotami."
+     "c": "24",
+     "v": 3,
+     "t": "I rozpoczął swoją przypowieść tymi słowy: Wypowiedź Balaama, syna Beora, wypowiedź człowieka, który ma otwarte oczy;"
     },
     {
-     "c": "61",
-     "v": 11,
-     "t": "Jak ziemia bowiem wydaje swe plony i jak ogród wydaje nasienie, tak Pan BÓG sprawi, że wzejdzie sprawiedliwość i chwała przed wszystkimi narodami."
+     "c": "24",
+     "v": 4,
+     "t": "Wypowiedź tego, który słyszał słowa Boga, który miał widzenie Wszechmocnego, a padając, miał otwarte oczy:"
+    },
+    {
+     "c": "24",
+     "v": 5,
+     "t": "Jak piękne są twoje namioty, Jakubie, twoje przybytki, Izraelu!"
+    },
+    {
+     "c": "24",
+     "v": 6,
+     "t": "Rozciągnęły się jak doliny, jak ogrody przy rzece, jak aloesy, które PAN zasadził, jak cedry nad wodami."
+    },
+    {
+     "c": "24",
+     "v": 7,
+     "t": "Popłynie woda z jego wiadra, jego nasienie [będzie] w wielu wodach, jego król przewyższy Agaga i jego królestwo będzie wyniesione."
+    },
+    {
+     "c": "24",
+     "v": 15,
+     "t": "I rozpoczął swoją przypowieść tymi słowy: Wypowiedź Balaama, syna Beora, wypowiedź człowieka, który ma otwarte oczy;"
+    },
+    {
+     "c": "24",
+     "v": 16,
+     "t": "Wypowiedź tego, który słyszał słowa Boga, który ma wiedzę o Najwyższym, który miał widzenie Wszechmocnego, a padając, miał otwarte oczy:"
+    },
+    {
+     "c": "24",
+     "v": 17,
+     "t": "Ujrzę go, ale nie teraz; zobaczę go, ale nie z bliska; gwiazda wzejdzie z Jakuba, berło powstanie z Izraela i pobije książąt Moabu oraz wytraci wszystkich synów Seta."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps: Łk 1",
-   "verses": null,
-   "tr": null
-  },
-  {
-   "label": "Drugie czytanie",
-   "ref": "1 Tes 5,16-24",
+   "ref": "Ps 25",
    "verses": [
     {
-     "c": "5",
+     "c": "25",
+     "v": 1,
+     "t": "Psalm Dawida. Do ciebie, PANIE, wznoszę moją duszę."
+    },
+    {
+     "c": "25",
+     "v": 2,
+     "t": "Mój Boże, tobie ufam, niech nie doznam wstydu; niech moi wrogowie nie tryumfują nade mną."
+    },
+    {
+     "c": "25",
+     "v": 3,
+     "t": "Zaprawdę nikt, kto ciebie oczekuje, nie dozna wstydu; zawstydzą się ci, którzy bez powodu popełniają nieprawość."
+    },
+    {
+     "c": "25",
+     "v": 4,
+     "t": "PANIE, daj mi poznać twe drogi, naucz mnie twoich ścieżek."
+    },
+    {
+     "c": "25",
+     "v": 5,
+     "t": "Prowadź mnie w twojej prawdzie i pouczaj mnie, bo ty jesteś Bogiem mego zbawienia; ciebie co dzień oczekuję."
+    },
+    {
+     "c": "25",
+     "v": 6,
+     "t": "Pamiętaj o swoim miłosierdziu, PANIE, i o twoich łaskach, które trwają od wieków."
+    },
+    {
+     "c": "25",
+     "v": 7,
+     "t": "I nie wspominaj grzechów mojej młodości i moich występków; pamiętaj o mnie według twego miłosierdzia, ze względu na twą dobroć, PANIE."
+    },
+    {
+     "c": "25",
+     "v": 8,
+     "t": "PAN [jest] dobry i prawy, dlatego grzeszników naucza drogi."
+    },
+    {
+     "c": "25",
+     "v": 9,
+     "t": "Poprowadzi pokornych w sprawiedliwości, pokornych nauczy swojej drogi."
+    },
+    {
+     "c": "25",
+     "v": 10,
+     "t": "Wszystkie ścieżki PANA [to] miłosierdzie i prawda dla tych, którzy strzegą jego przymierza i świadectwa."
+    },
+    {
+     "c": "25",
+     "v": 11,
+     "t": "PANIE, przez wzgląd na twoje imię przebacz moją nieprawość, bo jest wielka."
+    },
+    {
+     "c": "25",
+     "v": 12,
+     "t": "Który to człowiek, co się boi PANA? Nauczy go drogi, którą ma wybrać."
+    },
+    {
+     "c": "25",
+     "v": 13,
+     "t": "Jego dusza będzie trwać w szczęściu i jego potomstwo odziedziczy ziemię."
+    },
+    {
+     "c": "25",
+     "v": 14,
+     "t": "Tajemnica PANA jest objawiona tym, którzy się go boją, oznajmi im swoje przymierze."
+    },
+    {
+     "c": "25",
+     "v": 15,
+     "t": "Moje oczy nieustannie [patrzą] na PANA, bo on wyrwie z sidła moje nogi."
+    },
+    {
+     "c": "25",
      "v": 16,
-     "t": "Zawsze się radujcie."
+     "t": "Zwróć się ku mnie i zmiłuj się nade mną, bo jestem nędzny i opuszczony."
     },
     {
-     "c": "5",
+     "c": "25",
      "v": 17,
-     "t": "Nieustannie się módlcie."
+     "t": "Utrapienia mego serca rozmnożyły się, wyzwól mnie z moich udręczeń."
     },
     {
-     "c": "5",
+     "c": "25",
      "v": 18,
-     "t": "Za wszystko dziękujcie. Taka jest bowiem wola Boga w Chrystusie Jezusie względem was."
+     "t": "Spójrz na moje utrapienie i trud i przebacz wszystkie moje grzechy."
     },
     {
-     "c": "5",
+     "c": "25",
      "v": 19,
-     "t": "Ducha nie gaście."
+     "t": "Popatrz, jak wielu jest moich wrogów i jak strasznie mnie nienawidzą."
     },
     {
-     "c": "5",
+     "c": "25",
      "v": 20,
-     "t": "Proroctw nie lekceważcie."
+     "t": "Strzeż mojej duszy i ocal mnie, abym nie doznał wstydu; w tobie bowiem pokładam nadzieję."
     },
     {
-     "c": "5",
+     "c": "25",
      "v": 21,
-     "t": "Wszystko badajcie, a trzymajcie się tego, co dobre."
+     "t": "Niech mnie strzegą uczciwość i prawość, bo ciebie oczekuję."
     },
     {
-     "c": "5",
+     "c": "25",
      "v": 22,
-     "t": "Od wszelkiego pozoru zła powstrzymujcie się."
-    },
-    {
-     "c": "5",
-     "v": 23,
-     "t": "A sam Bóg pokoju niech was w pełni uświęci, a cały wasz duch, dusza i ciało niech będą zachowane bez zarzutu na przyjście naszego Pana Jezusa Chrystusa."
-    },
-    {
-     "c": "5",
-     "v": 24,
-     "t": "Wierny jest ten, który was powołuje; on też tego dokona."
+     "t": "Boże, wybaw Izraela ze wszystkich jego udręczeń."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "J 1,6-8.19-28",
+   "ref": "Mt 21,23-27",
    "verses": [
     {
-     "c": "1",
-     "v": 6,
-     "t": "Był człowiek posłany od Boga, któremu na imię było Jan."
-    },
-    {
-     "c": "1",
-     "v": 7,
-     "t": "Przyszedł on na świadectwo, aby świadczyć o tej światłości, by wszyscy przez niego uwierzyli."
-    },
-    {
-     "c": "1",
-     "v": 8,
-     "t": "Nie był on tą światłością, ale [przyszedł], aby świadczyć o tej światłości."
-    },
-    {
-     "c": "1",
-     "v": 19,
-     "t": "A takie jest świadectwo Jana, gdy Żydzi posłali z Jerozolimy kapłanów i lewitów, aby go zapytali: Kim ty jesteś?"
-    },
-    {
-     "c": "1",
-     "v": 20,
-     "t": "I wyznał, a nie zaprzeczył, ale wyznał: Ja nie jestem Chrystusem."
-    },
-    {
-     "c": "1",
-     "v": 21,
-     "t": "I pytali go: Kim więc jesteś? Jesteś Eliaszem? A [on] powiedział: Nie jestem. A [oni]: Jesteś [tym] prorokiem? I odpowiedział: Nie [jestem]."
-    },
-    {
-     "c": "1",
-     "v": 22,
-     "t": "Wtedy go zapytali: Kim jesteś, abyśmy [mogli] dać odpowiedź tym, którzy nas posłali? Co mówisz sam o sobie?"
-    },
-    {
-     "c": "1",
+     "c": "21",
      "v": 23,
-     "t": "Odpowiedział: Ja [jestem] głosem wołającego na pustyni: Prostujcie drogę Pana, jak powiedział prorok Izajasz."
+     "t": "A gdy przyszedł do świątyni i nauczał, podeszli do niego naczelni kapłani i starsi ludu, pytając: Jakim prawem to czynisz? I kto dał ci tę władzę?"
     },
     {
-     "c": "1",
+     "c": "21",
      "v": 24,
-     "t": "A ci, którzy byli posłani, byli z faryzeuszy."
+     "t": "A Jezus im odpowiedział: I ja was spytam o pewną rzecz. Jeśli mi odpowiecie, i ja wam powiem, jakim prawem to czynię."
     },
     {
-     "c": "1",
+     "c": "21",
      "v": 25,
-     "t": "I zapytali go: Czemu więc chrzcisz, jeśli nie jesteś Chrystusem ani Eliaszem, ani tym prorokiem?"
+     "t": "Skąd pochodził chrzest Jana? Z nieba czy od ludzi? A oni zastanawiali się między sobą i mówili: Jeśli powiemy, że z nieba, zapyta nas: Czemu więc mu nie uwierzyliście?"
     },
     {
-     "c": "1",
+     "c": "21",
      "v": 26,
-     "t": "Odpowiedział im Jan: Ja chrzczę wodą, ale pośród was stoi ten, którego wy nie znacie."
+     "t": "Jeśli zaś powiemy, że od ludzi – boimy się tłumu, bo wszyscy uważają Jana za proroka."
     },
     {
-     "c": "1",
+     "c": "21",
      "v": 27,
-     "t": "To jest ten, który przyszedłszy po mnie, uprzedził mnie, któremu ja nie jestem godny rozwiązać rzemyka u jego obuwia."
-    },
-    {
-     "c": "1",
-     "v": 28,
-     "t": "Działo się to w Betabarze za Jordanem, gdzie Jan chrzcił."
+     "t": "Odpowiedzieli więc Jezusowi: Nie wiemy. On również im odpowiedział: I ja wam nie powiem, jakim prawem to czynię."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "W każdym położeniu dziękujcie, taka jest bowiem wola Boża w Jezusie Chrystusie względem was (1Tes 5,18)",
- "saint_info": [
-  {
-   "title": "Mistrz Legendy św. Łucji",
-   "text": "Mistrz Legendy św. Łucji – flamandzki malarz czynny w Brugii w latach 1480–1502.",
-   "source": "Wikipedia, licencja CC BY-SA 4.0"
-  }
- ]
+ "quote": "Daj mi poznać Twoje drogi, Panie, naucz mnie chodzić Twoimi ścieżkami (Ps 25,4)",
+ "saint_info": []
 }
