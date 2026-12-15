@@ -1,205 +1,181 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "source": "https://liturgia.wiara.pl/",
  "day": "3. tydzień Adwentu",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętej Marii Crucifissy (dz)"
+  "Świętej Adelajdy (ces)"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "So 3,1-2.9-13",
+   "ref": "Iz 45,6b-8.18.21b-25",
    "verses": [
     {
-     "c": "3",
-     "v": 1,
-     "t": "Biada brudnemu i splugawionemu miastu ucisku!"
+     "c": "45",
+     "v": 6,
+     "t": "Aby poznali od wschodu i od zachodu, że nie ma nikogo oprócz mnie. Ja jestem PANEM i nie ma żadnego innego;"
     },
     {
-     "c": "3",
-     "v": 2,
-     "t": "Nie słuchało głosu ani nie przyjmuje upomnienia, nie zaufało PANU, nie zbliżyło się do swego Boga."
+     "c": "45",
+     "v": 7,
+     "t": "Ja tworzę światłość i stwarzam ciemność. Czynię pokój i stwarzam nieszczęście. Ja, PAN, czynię to wszystko."
     },
     {
-     "c": "3",
-     "v": 9,
-     "t": "Wówczas bowiem przywrócę narodom czyste wargi, aby wszyscy wzywali imienia PANA i służyli mu jednomyślnie."
+     "c": "45",
+     "v": 8,
+     "t": "Niebiosa, spuśćcie rosę z góry i niech obłoki wylewają sprawiedliwość. Niech ziemia się otworzy i niech wyrośnie zbawienie, a razem z nim niech zakwitnie sprawiedliwość. Ja, PAN, to stworzyłem."
     },
     {
-     "c": "3",
-     "v": 10,
-     "t": "Zza rzek Etiopii przyniosą mi dary moi czciciele, córka moich rozproszonych."
+     "c": "45",
+     "v": 18,
+     "t": "Bo tak mówi PAN, który stworzył niebiosa, Bóg, który stworzył ziemię i uczynił ją, który ją utwierdził, nie na próżno stworzył ją, [lecz] na mieszkanie ją utworzył: Ja jestem PANEM i nie ma żadnego innego."
     },
     {
-     "c": "3",
-     "v": 11,
-     "t": "W tym dniu nie zawstydzisz się z powodu wszystkich twoich uczynków, którymi wystąpiłeś przeciwko mnie. Wtedy bowiem usunę spośród ciebie tych, którzy chełpią się twoją sławą, i już nie będziesz się wywyższać na mojej świętej górze."
+     "c": "45",
+     "v": 21,
+     "t": "Oznajmijcie i przyprowadźcie ich, niech naradzają się razem: Kto to od dawna przepowiadał? Kto od tamtego czasu to ogłaszał? Czy nie ja, PAN? A nie ma żadnego innego Boga oprócz mnie. Nie ma Boga sprawiedliwego ani innego Zbawiciela oprócz mnie."
     },
     {
-     "c": "3",
-     "v": 12,
-     "t": "I pozostawię pośród ciebie lud ubogi i nędzny, i będzie ufać imieniu PANA."
+     "c": "45",
+     "v": 22,
+     "t": "Spójrzcie na mnie, abyście byli zbawieni, wszystkie krańce ziemi, gdyż ja jestem Bogiem i nie ma żadnego innego."
     },
     {
-     "c": "3",
-     "v": 13,
-     "t": "Resztka Izraela nie będzie czynić nieprawości ani nie będzie mówić kłamstwa; nie znajdzie się w jej ustach język zdradliwy. Ale będzie się paść i odpoczywać, a nikt nie będzie jej straszyć."
+     "c": "45",
+     "v": 23,
+     "t": "Przysiągłem na siebie, z moich ust wyszło słowo sprawiedliwe, które jest nieodwołalne: Przede mną będzie się zginać każde kolano, będzie przysięgać każdy język;"
+    },
+    {
+     "c": "45",
+     "v": 24,
+     "t": "Mówiąc: Tylko w PANU mam wszelką sprawiedliwość i siłę. Ci do niego przyjdą, ale będą zhańbieni wszyscy, którzy płoną gniewem przeciwko niemu."
+    },
+    {
+     "c": "45",
+     "v": 25,
+     "t": "W PANU będzie usprawiedliwione i będzie się chlubić całe potomstwo Izraela."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps 34",
+   "ref": "Ps 85",
    "verses": [
     {
-     "c": "34",
+     "c": "85",
      "v": 1,
-     "t": "Psalm Dawida, gdy zmienił swoje zachowanie przed Abimelekiem i wypędzony przez niego, odszedł. Będę błogosławił PANA w każdym czasie, jego chwała zawsze [będzie] na moich ustach."
+     "t": "Przewodnikowi chóru. Psalm dla synów Korego. PANIE, okazałeś łaskę swej ziemi, przyprowadziłeś z niewoli Jakuba."
     },
     {
-     "c": "34",
+     "c": "85",
      "v": 2,
-     "t": "Moja dusza będzie się chlubić PANEM; pokorni [to] usłyszą i rozradują się."
+     "t": "Przebaczyłeś nieprawość twego ludu, zakryłeś wszystkie ich grzechy. Sela."
     },
     {
-     "c": "34",
+     "c": "85",
      "v": 3,
-     "t": "Uwielbiajcie PANA ze mną i wspólnie wywyższajmy jego imię."
+     "t": "Uśmierzyłeś całe swoje zagniewanie, odwróciłeś się od zapalczywości twojego gniewu."
     },
     {
-     "c": "34",
+     "c": "85",
      "v": 4,
-     "t": "Szukałem PANA, a on mnie wysłuchał i uwolnił od wszystkich mych trwóg."
+     "t": "Odnów nas, Boże naszego zbawienia, i odwróć od nas swój gniew."
     },
     {
-     "c": "34",
+     "c": "85",
      "v": 5,
-     "t": "Spojrzeli na niego i rozpromienili się, a ich oblicza nie doznały wstydu."
+     "t": "Czy wiecznie będziesz się na nas gniewać? Czy rozciągniesz swój gniew na wszystkie pokolenia?"
     },
     {
-     "c": "34",
+     "c": "85",
      "v": 6,
-     "t": "Ten oto biedak wołał, a PAN wysłuchał i wybawił go ze wszystkich jego utrapień."
+     "t": "Czy nie ożywisz nas na nowo, aby twój lud rozradował się w tobie?"
     },
     {
-     "c": "34",
+     "c": "85",
      "v": 7,
-     "t": "Anioł PANA rozbija obóz dokoła tych, którzy się go boją, i wybawia ich."
+     "t": "PANIE, okaż nam twoje miłosierdzie i daj nam swoje zbawienie."
     },
     {
-     "c": "34",
+     "c": "85",
      "v": 8,
-     "t": "Skosztujcie i zobaczcie, jak dobry jest PAN: Błogosławiony człowiek, który mu ufa."
+     "t": "Posłucham, co będzie mówił Bóg, PAN; zaprawdę, ogłosi pokój swojemu ludowi i swoim świętym, aby tylko nie wracali do [swojej] głupoty."
     },
     {
-     "c": "34",
+     "c": "85",
      "v": 9,
-     "t": "Bójcie się PANA, jego święci, bo niczego nie braknie tym, którzy się go boją."
+     "t": "Doprawdy jego zbawienie jest blisko tych, którzy się go boją, [aby jego] chwała zamieszkała w naszej ziemi."
     },
     {
-     "c": "34",
+     "c": "85",
      "v": 10,
-     "t": "Lwięta cierpią niedostatek i głód, lecz szukającym PANA nie zabraknie żadnego dobra."
+     "t": "Miłosierdzie i prawda spotkają się ze sobą, sprawiedliwość i pokój ucałują się."
     },
     {
-     "c": "34",
+     "c": "85",
      "v": 11,
-     "t": "Chodźcie, synowie, słuchajcie mnie; nauczę was bojaźni PANA."
+     "t": "Prawda wyrośnie z ziemi, a sprawiedliwość wyjrzy z nieba."
     },
     {
-     "c": "34",
+     "c": "85",
      "v": 12,
-     "t": "Który człowiek chce [długo] żyć i pragnie [wiele] dni, aby móc oglądać dobro?"
+     "t": "PAN też obdarzy [tym, co] dobre, a nasza ziemia wyda swój plon."
     },
     {
-     "c": "34",
+     "c": "85",
      "v": 13,
-     "t": "Strzeż swego języka od zła, a swoich warg od podstępnej mowy."
-    },
-    {
-     "c": "34",
-     "v": 14,
-     "t": "Odwróć się od zła i czyń dobrze, szukaj pokoju i dąż do niego."
-    },
-    {
-     "c": "34",
-     "v": 15,
-     "t": "Oczy PANA [są zwrócone] na sprawiedliwych, a jego uszy [nachylone] na ich wołanie;"
-    },
-    {
-     "c": "34",
-     "v": 16,
-     "t": "[Lecz] oblicze PANA [jest] przeciwko złoczyńcom, aby pamięć o nich wymazać z ziemi."
-    },
-    {
-     "c": "34",
-     "v": 17,
-     "t": "Wołają [sprawiedliwi], a PAN wysłuchuje ich i uwalnia od wszelkich trudności."
-    },
-    {
-     "c": "34",
-     "v": 18,
-     "t": "Bliski [jest] PAN skruszonym w sercu i wybawia złamanych na duchu."
-    },
-    {
-     "c": "34",
-     "v": 19,
-     "t": "Liczne [są] cierpienia sprawiedliwego, ale PAN uwalnia go od nich wszystkich."
-    },
-    {
-     "c": "34",
-     "v": 20,
-     "t": "On strzeże wszystkich jego kości; ani jedna z nich nie będzie złamana."
-    },
-    {
-     "c": "34",
-     "v": 21,
-     "t": "Zło zabija niegodziwego i ci, którzy nienawidzą sprawiedliwego, będą zniszczeni;"
-    },
-    {
-     "c": "34",
-     "v": 22,
-     "t": "PAN odkupi dusze swoich sług i nie będą zniszczeni ci, którzy mu ufają."
+     "t": "Sprawiedliwość przed nim pójdzie i będzie wytyczać drogę jego krokom."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Mt 21,28-32",
+   "ref": "Łk 7,18b-23",
    "verses": [
     {
-     "c": "21",
-     "v": 28,
-     "t": "Jak wam się wydaje? [Pewien] człowiek miał dwóch synów. Podszedł do pierwszego i powiedział: Synu, idź, pracuj dziś w mojej winnicy."
+     "c": "7",
+     "v": 18,
+     "t": "O tym wszystkim oznajmili Janowi jego uczniowie."
     },
     {
-     "c": "21",
-     "v": 29,
-     "t": "Ale on odpowiedział: Nie chcę. Lecz potem odczuł żal i poszedł."
+     "c": "7",
+     "v": 19,
+     "t": "A [Jan], wezwawszy dwóch spośród swoich uczniów, posłał ich do Jezusa z zapytaniem: Czy ty jesteś tym, który ma przyjść, czy mamy oczekiwać innego?"
     },
     {
-     "c": "21",
-     "v": 30,
-     "t": "Podszedł do drugiego i powiedział to samo. On zaś odpowiedział: [Idę], panie. Ale nie poszedł."
+     "c": "7",
+     "v": 20,
+     "t": "A gdy ci mężczyźni przyszli do niego, powiedzieli: Jan Chrzciciel przysłał nas do ciebie z zapytaniem: Czy ty jesteś tym, który ma przyjść, czy mamy oczekiwać innego?"
     },
     {
-     "c": "21",
-     "v": 31,
-     "t": "Który z tych dwóch wypełnił wolę ojca? Odpowiedzieli mu: Ten pierwszy. Jezus im powiedział: Zaprawdę powiadam wam, że celnicy i nierządnice wchodzą przed wami do królestwa Bożego."
+     "c": "7",
+     "v": 21,
+     "t": "A w tym właśnie czasie wielu uzdrowił z chorób i dolegliwości i [uwolnił] od złych duchów, a wielu ślepych obdarzył wzrokiem."
     },
     {
-     "c": "21",
-     "v": 32,
-     "t": "Przyszedł bowiem do was Jan drogą sprawiedliwości, a nie uwierzyliście mu, ale celnicy i nierządnice mu uwierzyli. A wy, chociaż [to] widzieliście, nie odczuliście żalu, aby mu uwierzyć."
+     "c": "7",
+     "v": 22,
+     "t": "Jezus więc odpowiedział im: Idźcie i oznajmijcie Janowi to, co widzieliście i słyszeliście: Ślepi widzą, chromi chodzą, trędowaci zostają oczyszczeni, głusi słyszą, umarli zmartwychwstają, a ubogim głoszona jest ewangelia."
+    },
+    {
+     "c": "7",
+     "v": 23,
+     "t": "A błogosławiony jest ten, kto się nie zgorszy z mojego powodu."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Pan jest blisko ludzi skruszonych w sercu, ocala upadłych na duchu (Ps 34,19)",
- "saint_info": []
+ "quote": "Błogosławiony jest ten, kto nie zwątpi we Mnie (Łk 7,23)",
+ "saint_info": [
+  {
+   "title": "Adelajda Biała Knegini",
+   "text": "Adelajda Biała Knegini – rzekoma siostra lub córka Mieszka I, żona węgierskiego księcia Gejzy. Po raz pierwszy wspomina o niej Kronika polsko-węgierska z XIII wieku. Postać obecna w dawniejszej historiografii oraz po dziś dzień w literaturze popularnonaukowej. Badania przeprowadzone pod koniec XIX wieku wykazały, że Adelajda Biała Knegini to postać fikcyjna, a jedyną żoną Gejzy była Sarolta, nosząca przydomek Beleknegini.",
+   "source": "Wikipedia, licencja CC BY-SA 4.0"
+  }
+ ]
 }
