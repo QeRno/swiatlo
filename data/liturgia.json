@@ -1,215 +1,205 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "source": "https://liturgia.wiara.pl/",
  "day": "3. tydzień Adwentu",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętego Jana od Krzyża, prezbitera i doktora Kościoła (wspomnienie)"
+  "Świętej Marii Crucifissy (dz)"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Lb 24,2-7.15-17a",
+   "ref": "So 3,1-2.9-13",
    "verses": [
     {
-     "c": "24",
+     "c": "3",
+     "v": 1,
+     "t": "Biada brudnemu i splugawionemu miastu ucisku!"
+    },
+    {
+     "c": "3",
      "v": 2,
-     "t": "I Balaam podniósł swoje oczy, i zobaczył Izraela obozującego według swoich pokoleń. Wtedy Duch Boży spoczął na nim."
+     "t": "Nie słuchało głosu ani nie przyjmuje upomnienia, nie zaufało PANU, nie zbliżyło się do swego Boga."
     },
     {
-     "c": "24",
-     "v": 3,
-     "t": "I rozpoczął swoją przypowieść tymi słowy: Wypowiedź Balaama, syna Beora, wypowiedź człowieka, który ma otwarte oczy;"
+     "c": "3",
+     "v": 9,
+     "t": "Wówczas bowiem przywrócę narodom czyste wargi, aby wszyscy wzywali imienia PANA i służyli mu jednomyślnie."
     },
     {
-     "c": "24",
-     "v": 4,
-     "t": "Wypowiedź tego, który słyszał słowa Boga, który miał widzenie Wszechmocnego, a padając, miał otwarte oczy:"
+     "c": "3",
+     "v": 10,
+     "t": "Zza rzek Etiopii przyniosą mi dary moi czciciele, córka moich rozproszonych."
     },
     {
-     "c": "24",
-     "v": 5,
-     "t": "Jak piękne są twoje namioty, Jakubie, twoje przybytki, Izraelu!"
+     "c": "3",
+     "v": 11,
+     "t": "W tym dniu nie zawstydzisz się z powodu wszystkich twoich uczynków, którymi wystąpiłeś przeciwko mnie. Wtedy bowiem usunę spośród ciebie tych, którzy chełpią się twoją sławą, i już nie będziesz się wywyższać na mojej świętej górze."
     },
     {
-     "c": "24",
-     "v": 6,
-     "t": "Rozciągnęły się jak doliny, jak ogrody przy rzece, jak aloesy, które PAN zasadził, jak cedry nad wodami."
+     "c": "3",
+     "v": 12,
+     "t": "I pozostawię pośród ciebie lud ubogi i nędzny, i będzie ufać imieniu PANA."
     },
     {
-     "c": "24",
-     "v": 7,
-     "t": "Popłynie woda z jego wiadra, jego nasienie [będzie] w wielu wodach, jego król przewyższy Agaga i jego królestwo będzie wyniesione."
-    },
-    {
-     "c": "24",
-     "v": 15,
-     "t": "I rozpoczął swoją przypowieść tymi słowy: Wypowiedź Balaama, syna Beora, wypowiedź człowieka, który ma otwarte oczy;"
-    },
-    {
-     "c": "24",
-     "v": 16,
-     "t": "Wypowiedź tego, który słyszał słowa Boga, który ma wiedzę o Najwyższym, który miał widzenie Wszechmocnego, a padając, miał otwarte oczy:"
-    },
-    {
-     "c": "24",
-     "v": 17,
-     "t": "Ujrzę go, ale nie teraz; zobaczę go, ale nie z bliska; gwiazda wzejdzie z Jakuba, berło powstanie z Izraela i pobije książąt Moabu oraz wytraci wszystkich synów Seta."
+     "c": "3",
+     "v": 13,
+     "t": "Resztka Izraela nie będzie czynić nieprawości ani nie będzie mówić kłamstwa; nie znajdzie się w jej ustach język zdradliwy. Ale będzie się paść i odpoczywać, a nikt nie będzie jej straszyć."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps 25",
+   "ref": "Ps 34",
    "verses": [
     {
-     "c": "25",
+     "c": "34",
      "v": 1,
-     "t": "Psalm Dawida. Do ciebie, PANIE, wznoszę moją duszę."
+     "t": "Psalm Dawida, gdy zmienił swoje zachowanie przed Abimelekiem i wypędzony przez niego, odszedł. Będę błogosławił PANA w każdym czasie, jego chwała zawsze [będzie] na moich ustach."
     },
     {
-     "c": "25",
+     "c": "34",
      "v": 2,
-     "t": "Mój Boże, tobie ufam, niech nie doznam wstydu; niech moi wrogowie nie tryumfują nade mną."
+     "t": "Moja dusza będzie się chlubić PANEM; pokorni [to] usłyszą i rozradują się."
     },
     {
-     "c": "25",
+     "c": "34",
      "v": 3,
-     "t": "Zaprawdę nikt, kto ciebie oczekuje, nie dozna wstydu; zawstydzą się ci, którzy bez powodu popełniają nieprawość."
+     "t": "Uwielbiajcie PANA ze mną i wspólnie wywyższajmy jego imię."
     },
     {
-     "c": "25",
+     "c": "34",
      "v": 4,
-     "t": "PANIE, daj mi poznać twe drogi, naucz mnie twoich ścieżek."
+     "t": "Szukałem PANA, a on mnie wysłuchał i uwolnił od wszystkich mych trwóg."
     },
     {
-     "c": "25",
+     "c": "34",
      "v": 5,
-     "t": "Prowadź mnie w twojej prawdzie i pouczaj mnie, bo ty jesteś Bogiem mego zbawienia; ciebie co dzień oczekuję."
+     "t": "Spojrzeli na niego i rozpromienili się, a ich oblicza nie doznały wstydu."
     },
     {
-     "c": "25",
+     "c": "34",
      "v": 6,
-     "t": "Pamiętaj o swoim miłosierdziu, PANIE, i o twoich łaskach, które trwają od wieków."
+     "t": "Ten oto biedak wołał, a PAN wysłuchał i wybawił go ze wszystkich jego utrapień."
     },
     {
-     "c": "25",
+     "c": "34",
      "v": 7,
-     "t": "I nie wspominaj grzechów mojej młodości i moich występków; pamiętaj o mnie według twego miłosierdzia, ze względu na twą dobroć, PANIE."
+     "t": "Anioł PANA rozbija obóz dokoła tych, którzy się go boją, i wybawia ich."
     },
     {
-     "c": "25",
+     "c": "34",
      "v": 8,
-     "t": "PAN [jest] dobry i prawy, dlatego grzeszników naucza drogi."
+     "t": "Skosztujcie i zobaczcie, jak dobry jest PAN: Błogosławiony człowiek, który mu ufa."
     },
     {
-     "c": "25",
+     "c": "34",
      "v": 9,
-     "t": "Poprowadzi pokornych w sprawiedliwości, pokornych nauczy swojej drogi."
+     "t": "Bójcie się PANA, jego święci, bo niczego nie braknie tym, którzy się go boją."
     },
     {
-     "c": "25",
+     "c": "34",
      "v": 10,
-     "t": "Wszystkie ścieżki PANA [to] miłosierdzie i prawda dla tych, którzy strzegą jego przymierza i świadectwa."
+     "t": "Lwięta cierpią niedostatek i głód, lecz szukającym PANA nie zabraknie żadnego dobra."
     },
     {
-     "c": "25",
+     "c": "34",
      "v": 11,
-     "t": "PANIE, przez wzgląd na twoje imię przebacz moją nieprawość, bo jest wielka."
+     "t": "Chodźcie, synowie, słuchajcie mnie; nauczę was bojaźni PANA."
     },
     {
-     "c": "25",
+     "c": "34",
      "v": 12,
-     "t": "Który to człowiek, co się boi PANA? Nauczy go drogi, którą ma wybrać."
+     "t": "Który człowiek chce [długo] żyć i pragnie [wiele] dni, aby móc oglądać dobro?"
     },
     {
-     "c": "25",
+     "c": "34",
      "v": 13,
-     "t": "Jego dusza będzie trwać w szczęściu i jego potomstwo odziedziczy ziemię."
+     "t": "Strzeż swego języka od zła, a swoich warg od podstępnej mowy."
     },
     {
-     "c": "25",
+     "c": "34",
      "v": 14,
-     "t": "Tajemnica PANA jest objawiona tym, którzy się go boją, oznajmi im swoje przymierze."
+     "t": "Odwróć się od zła i czyń dobrze, szukaj pokoju i dąż do niego."
     },
     {
-     "c": "25",
+     "c": "34",
      "v": 15,
-     "t": "Moje oczy nieustannie [patrzą] na PANA, bo on wyrwie z sidła moje nogi."
+     "t": "Oczy PANA [są zwrócone] na sprawiedliwych, a jego uszy [nachylone] na ich wołanie;"
     },
     {
-     "c": "25",
+     "c": "34",
      "v": 16,
-     "t": "Zwróć się ku mnie i zmiłuj się nade mną, bo jestem nędzny i opuszczony."
+     "t": "[Lecz] oblicze PANA [jest] przeciwko złoczyńcom, aby pamięć o nich wymazać z ziemi."
     },
     {
-     "c": "25",
+     "c": "34",
      "v": 17,
-     "t": "Utrapienia mego serca rozmnożyły się, wyzwól mnie z moich udręczeń."
+     "t": "Wołają [sprawiedliwi], a PAN wysłuchuje ich i uwalnia od wszelkich trudności."
     },
     {
-     "c": "25",
+     "c": "34",
      "v": 18,
-     "t": "Spójrz na moje utrapienie i trud i przebacz wszystkie moje grzechy."
+     "t": "Bliski [jest] PAN skruszonym w sercu i wybawia złamanych na duchu."
     },
     {
-     "c": "25",
+     "c": "34",
      "v": 19,
-     "t": "Popatrz, jak wielu jest moich wrogów i jak strasznie mnie nienawidzą."
+     "t": "Liczne [są] cierpienia sprawiedliwego, ale PAN uwalnia go od nich wszystkich."
     },
     {
-     "c": "25",
+     "c": "34",
      "v": 20,
-     "t": "Strzeż mojej duszy i ocal mnie, abym nie doznał wstydu; w tobie bowiem pokładam nadzieję."
+     "t": "On strzeże wszystkich jego kości; ani jedna z nich nie będzie złamana."
     },
     {
-     "c": "25",
+     "c": "34",
      "v": 21,
-     "t": "Niech mnie strzegą uczciwość i prawość, bo ciebie oczekuję."
+     "t": "Zło zabija niegodziwego i ci, którzy nienawidzą sprawiedliwego, będą zniszczeni;"
     },
     {
-     "c": "25",
+     "c": "34",
      "v": 22,
-     "t": "Boże, wybaw Izraela ze wszystkich jego udręczeń."
+     "t": "PAN odkupi dusze swoich sług i nie będą zniszczeni ci, którzy mu ufają."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Mt 21,23-27",
+   "ref": "Mt 21,28-32",
    "verses": [
     {
      "c": "21",
-     "v": 23,
-     "t": "A gdy przyszedł do świątyni i nauczał, podeszli do niego naczelni kapłani i starsi ludu, pytając: Jakim prawem to czynisz? I kto dał ci tę władzę?"
+     "v": 28,
+     "t": "Jak wam się wydaje? [Pewien] człowiek miał dwóch synów. Podszedł do pierwszego i powiedział: Synu, idź, pracuj dziś w mojej winnicy."
     },
     {
      "c": "21",
-     "v": 24,
-     "t": "A Jezus im odpowiedział: I ja was spytam o pewną rzecz. Jeśli mi odpowiecie, i ja wam powiem, jakim prawem to czynię."
+     "v": 29,
+     "t": "Ale on odpowiedział: Nie chcę. Lecz potem odczuł żal i poszedł."
     },
     {
      "c": "21",
-     "v": 25,
-     "t": "Skąd pochodził chrzest Jana? Z nieba czy od ludzi? A oni zastanawiali się między sobą i mówili: Jeśli powiemy, że z nieba, zapyta nas: Czemu więc mu nie uwierzyliście?"
+     "v": 30,
+     "t": "Podszedł do drugiego i powiedział to samo. On zaś odpowiedział: [Idę], panie. Ale nie poszedł."
     },
     {
      "c": "21",
-     "v": 26,
-     "t": "Jeśli zaś powiemy, że od ludzi – boimy się tłumu, bo wszyscy uważają Jana za proroka."
+     "v": 31,
+     "t": "Który z tych dwóch wypełnił wolę ojca? Odpowiedzieli mu: Ten pierwszy. Jezus im powiedział: Zaprawdę powiadam wam, że celnicy i nierządnice wchodzą przed wami do królestwa Bożego."
     },
     {
      "c": "21",
-     "v": 27,
-     "t": "Odpowiedzieli więc Jezusowi: Nie wiemy. On również im odpowiedział: I ja wam nie powiem, jakim prawem to czynię."
+     "v": 32,
+     "t": "Przyszedł bowiem do was Jan drogą sprawiedliwości, a nie uwierzyliście mu, ale celnicy i nierządnice mu uwierzyli. A wy, chociaż [to] widzieliście, nie odczuliście żalu, aby mu uwierzyć."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Daj mi poznać Twoje drogi, Panie, naucz mnie chodzić Twoimi ścieżkami (Ps 25,4)",
+ "quote": "Pan jest blisko ludzi skruszonych w sercu, ocala upadłych na duchu (Ps 34,19)",
  "saint_info": []
 }
