@@ -1,181 +1,245 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "source": "https://liturgia.wiara.pl/",
  "day": "3. tydzień Adwentu",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętej Adelajdy (ces)"
+  "Świętego Jana z Matha (zał)"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Iz 45,6b-8.18.21b-25",
+   "ref": "Rdz 49,1a.2.8-10",
    "verses": [
     {
-     "c": "45",
-     "v": 6,
-     "t": "Aby poznali od wschodu i od zachodu, że nie ma nikogo oprócz mnie. Ja jestem PANEM i nie ma żadnego innego;"
+     "c": "49",
+     "v": 1,
+     "t": "Potem Jakub wezwał swoich synów i powiedział: Zbierzcie się, a oznajmię wam, co was spotka w [waszych] ostatnich dniach."
     },
     {
-     "c": "45",
-     "v": 7,
-     "t": "Ja tworzę światłość i stwarzam ciemność. Czynię pokój i stwarzam nieszczęście. Ja, PAN, czynię to wszystko."
+     "c": "49",
+     "v": 2,
+     "t": "Zbierzcie się i słuchajcie, synowie Jakuba, a słuchajcie waszego ojca Izraela."
     },
     {
-     "c": "45",
+     "c": "49",
      "v": 8,
-     "t": "Niebiosa, spuśćcie rosę z góry i niech obłoki wylewają sprawiedliwość. Niech ziemia się otworzy i niech wyrośnie zbawienie, a razem z nim niech zakwitnie sprawiedliwość. Ja, PAN, to stworzyłem."
+     "t": "Judo, to ciebie będą chwalić twoi bracia, twoja ręka będzie na karku twoich nieprzyjaciół, synowie twego ojca będą ci się kłaniać."
     },
     {
-     "c": "45",
-     "v": 18,
-     "t": "Bo tak mówi PAN, który stworzył niebiosa, Bóg, który stworzył ziemię i uczynił ją, który ją utwierdził, nie na próżno stworzył ją, [lecz] na mieszkanie ją utworzył: Ja jestem PANEM i nie ma żadnego innego."
+     "c": "49",
+     "v": 9,
+     "t": "Judo, szczenię lwie, wróciłeś od łupu, mój synu. Skłonił się i położył się jak lew i jak lwica. Któż go obudzi?"
     },
     {
-     "c": "45",
-     "v": 21,
-     "t": "Oznajmijcie i przyprowadźcie ich, niech naradzają się razem: Kto to od dawna przepowiadał? Kto od tamtego czasu to ogłaszał? Czy nie ja, PAN? A nie ma żadnego innego Boga oprócz mnie. Nie ma Boga sprawiedliwego ani innego Zbawiciela oprócz mnie."
-    },
-    {
-     "c": "45",
-     "v": 22,
-     "t": "Spójrzcie na mnie, abyście byli zbawieni, wszystkie krańce ziemi, gdyż ja jestem Bogiem i nie ma żadnego innego."
-    },
-    {
-     "c": "45",
-     "v": 23,
-     "t": "Przysiągłem na siebie, z moich ust wyszło słowo sprawiedliwe, które jest nieodwołalne: Przede mną będzie się zginać każde kolano, będzie przysięgać każdy język;"
-    },
-    {
-     "c": "45",
-     "v": 24,
-     "t": "Mówiąc: Tylko w PANU mam wszelką sprawiedliwość i siłę. Ci do niego przyjdą, ale będą zhańbieni wszyscy, którzy płoną gniewem przeciwko niemu."
-    },
-    {
-     "c": "45",
-     "v": 25,
-     "t": "W PANU będzie usprawiedliwione i będzie się chlubić całe potomstwo Izraela."
+     "c": "49",
+     "v": 10,
+     "t": "Nie będzie odjęte berło od Judy ani prawodawca spomiędzy jego nóg, aż przyjdzie Szylo i jemu będą posłuszne narody."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps 85",
+   "ref": "Ps 72",
    "verses": [
     {
-     "c": "85",
+     "c": "72",
      "v": 1,
-     "t": "Przewodnikowi chóru. Psalm dla synów Korego. PANIE, okazałeś łaskę swej ziemi, przyprowadziłeś z niewoli Jakuba."
+     "t": "Psalm dla Salomona. Boże, daj królowi swoje sądy i swoją sprawiedliwość synowi króla;"
     },
     {
-     "c": "85",
+     "c": "72",
      "v": 2,
-     "t": "Przebaczyłeś nieprawość twego ludu, zakryłeś wszystkie ich grzechy. Sela."
+     "t": "Będzie sądził twój lud w sprawiedliwości, a twoich ubogich w prawości."
     },
     {
-     "c": "85",
+     "c": "72",
      "v": 3,
-     "t": "Uśmierzyłeś całe swoje zagniewanie, odwróciłeś się od zapalczywości twojego gniewu."
+     "t": "Góry przyniosą ludowi pokój, a pagórki sprawiedliwość."
     },
     {
-     "c": "85",
+     "c": "72",
      "v": 4,
-     "t": "Odnów nas, Boże naszego zbawienia, i odwróć od nas swój gniew."
+     "t": "Będzie sądził ubogich z ludu, wybawi synów potrzebującego, a zgniecie ciemiężyciela."
     },
     {
-     "c": "85",
+     "c": "72",
      "v": 5,
-     "t": "Czy wiecznie będziesz się na nas gniewać? Czy rozciągniesz swój gniew na wszystkie pokolenia?"
+     "t": "Będą się bać ciebie, póki trwać będzie słońce i księżyc, z pokolenia na pokolenie."
     },
     {
-     "c": "85",
+     "c": "72",
      "v": 6,
-     "t": "Czy nie ożywisz nas na nowo, aby twój lud rozradował się w tobie?"
+     "t": "Zstąpi jak deszcz na skoszoną trawę, jak krople deszczu nawadniające ziemię."
     },
     {
-     "c": "85",
+     "c": "72",
      "v": 7,
-     "t": "PANIE, okaż nam twoje miłosierdzie i daj nam swoje zbawienie."
+     "t": "Za jego dni zakwitnie sprawiedliwy i [będzie] obfitość pokoju, dopóki księżyc trwa."
     },
     {
-     "c": "85",
+     "c": "72",
      "v": 8,
-     "t": "Posłucham, co będzie mówił Bóg, PAN; zaprawdę, ogłosi pokój swojemu ludowi i swoim świętym, aby tylko nie wracali do [swojej] głupoty."
+     "t": "Będzie panował od morza do morza, od rzeki aż po krańce ziemi."
     },
     {
-     "c": "85",
+     "c": "72",
      "v": 9,
-     "t": "Doprawdy jego zbawienie jest blisko tych, którzy się go boją, [aby jego] chwała zamieszkała w naszej ziemi."
+     "t": "Przed nim upadną mieszkańcy pustyni, a jego wrogowie będą proch lizać."
     },
     {
-     "c": "85",
+     "c": "72",
      "v": 10,
-     "t": "Miłosierdzie i prawda spotkają się ze sobą, sprawiedliwość i pokój ucałują się."
+     "t": "Królowie Tarszisz i wysp przyniosą dary, królowie Szeby i Saby złożą daninę."
     },
     {
-     "c": "85",
+     "c": "72",
      "v": 11,
-     "t": "Prawda wyrośnie z ziemi, a sprawiedliwość wyjrzy z nieba."
+     "t": "I oddadzą mu pokłon wszyscy królowie; wszystkie narody będą mu służyć."
     },
     {
-     "c": "85",
+     "c": "72",
      "v": 12,
-     "t": "PAN też obdarzy [tym, co] dobre, a nasza ziemia wyda swój plon."
+     "t": "Ocali bowiem ubogiego, gdy zawoła, i nędznego, który nie ma pomocnika."
     },
     {
-     "c": "85",
+     "c": "72",
      "v": 13,
-     "t": "Sprawiedliwość przed nim pójdzie i będzie wytyczać drogę jego krokom."
+     "t": "Zmiłuje się nad ubogim i potrzebującym i wybawi dusze nędzarzy."
+    },
+    {
+     "c": "72",
+     "v": 14,
+     "t": "Wybawi ich dusze od podstępu i przemocy, bo ich krew [jest] cenna w jego oczach."
+    },
+    {
+     "c": "72",
+     "v": 15,
+     "t": "I będzie żył, i dadzą mu złoto z Szeby; nieustannie będą się za niego modlić i codziennie mu błogosławić."
+    },
+    {
+     "c": "72",
+     "v": 16,
+     "t": "Gdy się zasieje garść zboża w ziemi na szczytach gór, jego plon zaszumi jak Liban, a mieszkańcy miast zakwitną jak polna trawa."
+    },
+    {
+     "c": "72",
+     "v": 17,
+     "t": "Jego imię [trwać] będzie na wieki; póki słońce trwa, trwać będzie jego imię; [ludzie] będą błogosławieni w nim, a wszystkie narody nazwą go błogosławionym."
+    },
+    {
+     "c": "72",
+     "v": 18,
+     "t": "Błogosławiony niech będzie PAN Bóg, Bóg Izraela, który sam jeden czyni cuda."
+    },
+    {
+     "c": "72",
+     "v": 19,
+     "t": "I błogosławione na wieki jego chwalebne imię; niech cała ziemia będzie napełniona jego chwałą. Amen, amen."
+    },
+    {
+     "c": "72",
+     "v": 20,
+     "t": "[I tu] się kończą modlitwy Dawida, syna Jessego."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Łk 7,18b-23",
+   "ref": "Mt 1,1-17",
    "verses": [
     {
-     "c": "7",
-     "v": 18,
-     "t": "O tym wszystkim oznajmili Janowi jego uczniowie."
+     "c": "1",
+     "v": 1,
+     "t": "Księga rodu Jezusa Chrystusa, syna Dawida, syna Abrahama."
     },
     {
-     "c": "7",
-     "v": 19,
-     "t": "A [Jan], wezwawszy dwóch spośród swoich uczniów, posłał ich do Jezusa z zapytaniem: Czy ty jesteś tym, który ma przyjść, czy mamy oczekiwać innego?"
+     "c": "1",
+     "v": 2,
+     "t": "Abraham spłodził Izaaka, a Izaak spłodził Jakuba, a Jakub spłodził Judę i jego braci."
     },
     {
-     "c": "7",
-     "v": 20,
-     "t": "A gdy ci mężczyźni przyszli do niego, powiedzieli: Jan Chrzciciel przysłał nas do ciebie z zapytaniem: Czy ty jesteś tym, który ma przyjść, czy mamy oczekiwać innego?"
+     "c": "1",
+     "v": 3,
+     "t": "A Juda spłodził z Tamar Faresa i Zarę, a Fares spłodził Ezroma, a Ezrom spłodził Arama."
     },
     {
-     "c": "7",
-     "v": 21,
-     "t": "A w tym właśnie czasie wielu uzdrowił z chorób i dolegliwości i [uwolnił] od złych duchów, a wielu ślepych obdarzył wzrokiem."
+     "c": "1",
+     "v": 4,
+     "t": "A Aram spłodził Aminadaba, a Aminadab spłodził Naasona, a Naason spłodził Salmona."
     },
     {
-     "c": "7",
-     "v": 22,
-     "t": "Jezus więc odpowiedział im: Idźcie i oznajmijcie Janowi to, co widzieliście i słyszeliście: Ślepi widzą, chromi chodzą, trędowaci zostają oczyszczeni, głusi słyszą, umarli zmartwychwstają, a ubogim głoszona jest ewangelia."
+     "c": "1",
+     "v": 5,
+     "t": "A Salmon spłodził z Rachab Booza, a Booz spłodził z Rut Obeda, a Obed spłodził Jessego."
     },
     {
-     "c": "7",
-     "v": 23,
-     "t": "A błogosławiony jest ten, kto się nie zgorszy z mojego powodu."
+     "c": "1",
+     "v": 6,
+     "t": "A Jesse spłodził króla Dawida, a król Dawid spłodził Salomona z tej, która [była żoną] Uriasza."
+    },
+    {
+     "c": "1",
+     "v": 7,
+     "t": "A Salomon spłodził Roboama, a Roboam spłodził Abiasza, a Abiasz spłodził Azę."
+    },
+    {
+     "c": "1",
+     "v": 8,
+     "t": "A Aza spłodził Jozafata, a Jozafat spłodził Jorama, a Joram spłodził Ozjasza."
+    },
+    {
+     "c": "1",
+     "v": 9,
+     "t": "A Ozjasz spłodził Joatama, a Joatam spłodził Achaza, a Achaz spłodził Ezechiasza."
+    },
+    {
+     "c": "1",
+     "v": 10,
+     "t": "A Ezechiasz spłodził Manassesa, a Manasses spłodził Amona, a Amon spłodził Jozjasza."
+    },
+    {
+     "c": "1",
+     "v": 11,
+     "t": "A Jozjasz spłodził Jechoniasza i jego braci w czasie uprowadzenia do Babilonu."
+    },
+    {
+     "c": "1",
+     "v": 12,
+     "t": "A po uprowadzeniu do Babilonu Jechoniasz spłodził Salatiela, a Salatiel spłodził Zorobabela."
+    },
+    {
+     "c": "1",
+     "v": 13,
+     "t": "A Zorobabel spłodził Abiuda, a Abiud spłodził Eliakima, a Eliakim spłodził Azora."
+    },
+    {
+     "c": "1",
+     "v": 14,
+     "t": "A Azor spłodził Sadoka, a Sadok spłodził Achima, a Achim spłodził Eliuda."
+    },
+    {
+     "c": "1",
+     "v": 15,
+     "t": "A Eliud spłodził Eleazara, a Eleazar spłodził Matana, a Matan spłodził Jakuba."
+    },
+    {
+     "c": "1",
+     "v": 16,
+     "t": "A Jakub spłodził Józefa, męża Marii, z której narodził się Jezus, zwany Chrystusem."
+    },
+    {
+     "c": "1",
+     "v": 17,
+     "t": "Tak więc wszystkich pokoleń od Abrahama aż do Dawida [jest] czternaście; a od Dawida aż do uprowadzenia do Babilonu – pokoleń czternaście; a od uprowadzenia do Babilonu aż do Chrystusa – pokoleń czternaście."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Błogosławiony jest ten, kto nie zwątpi we Mnie (Łk 7,23)",
- "saint_info": [
-  {
-   "title": "Adelajda Biała Knegini",
-   "text": "Adelajda Biała Knegini – rzekoma siostra lub córka Mieszka I, żona węgierskiego księcia Gejzy. Po raz pierwszy wspomina o niej Kronika polsko-węgierska z XIII wieku. Postać obecna w dawniejszej historiografii oraz po dziś dzień w literaturze popularnonaukowej. Badania przeprowadzone pod koniec XIX wieku wykazały, że Adelajda Biała Knegini to postać fikcyjna, a jedyną żoną Gejzy była Sarolta, nosząca przydomek Beleknegini.",
-   "source": "Wikipedia, licencja CC BY-SA 4.0"
-  }
- ]
+ "quote": "Niech góry przyniosą pokój ludowi, a wzgórza sprawiedliwość (Ps 72,3)",
+ "saint_info": []
 }
