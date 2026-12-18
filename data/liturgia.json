@@ -1,41 +1,36 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "source": "https://liturgia.wiara.pl/",
  "day": "3. tydzień Adwentu",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętego Jana z Matha (zał)"
+  "Świętego Auksencjusza (bp)"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Rdz 49,1a.2.8-10",
+   "ref": "Jr 23,5-8",
    "verses": [
     {
-     "c": "49",
-     "v": 1,
-     "t": "Potem Jakub wezwał swoich synów i powiedział: Zbierzcie się, a oznajmię wam, co was spotka w [waszych] ostatnich dniach."
+     "c": "23",
+     "v": 5,
+     "t": "Oto nadchodzą dni, mówi PAN, w których wzbudzę Dawidowi sprawiedliwą Latorośl i będzie panować Król, i będzie mu się szczęściło; będzie wykonywał sąd i sprawiedliwość na ziemi."
     },
     {
-     "c": "49",
-     "v": 2,
-     "t": "Zbierzcie się i słuchajcie, synowie Jakuba, a słuchajcie waszego ojca Izraela."
+     "c": "23",
+     "v": 6,
+     "t": "Za jego dni Juda będzie zbawiona, a Izrael będzie mieszkał bezpiecznie. A to jest jego imię, którym będą go nazywać: PAN NASZĄ SPRAWIEDLIWOŚCIĄ."
     },
     {
-     "c": "49",
+     "c": "23",
+     "v": 7,
+     "t": "Dlatego oto nadejdą dni, mówi PAN, że nie będą mówić już: Jak żyje PAN, który wyprowadził synów Izraela z ziemi Egiptu;"
+    },
+    {
+     "c": "23",
      "v": 8,
-     "t": "Judo, to ciebie będą chwalić twoi bracia, twoja ręka będzie na karku twoich nieprzyjaciół, synowie twego ojca będą ci się kłaniać."
-    },
-    {
-     "c": "49",
-     "v": 9,
-     "t": "Judo, szczenię lwie, wróciłeś od łupu, mój synu. Skłonił się i położył się jak lew i jak lwica. Któż go obudzi?"
-    },
-    {
-     "c": "49",
-     "v": 10,
-     "t": "Nie będzie odjęte berło od Judy ani prawodawca spomiędzy jego nóg, aż przyjdzie Szylo i jemu będą posłuszne narody."
+     "t": "Ale: Jak żyje PAN, który wyprowadził i który sprowadził potomstwo domu Izraela z kraju północnego i ze wszystkich krajów, do których rozpędziłem ich, i będą mieszkać w swojej ziemi."
     }
    ],
    "tr": "UBG"
@@ -149,97 +144,53 @@
   },
   {
    "label": "Ewangelia",
-   "ref": "Mt 1,1-17",
+   "ref": "Mt 1,18-24",
    "verses": [
     {
      "c": "1",
-     "v": 1,
-     "t": "Księga rodu Jezusa Chrystusa, syna Dawida, syna Abrahama."
+     "v": 18,
+     "t": "A z narodzeniem Jezusa Chrystusa było tak: Gdy Maria, jego matka, została zaślubiona Józefowi, zanim się zeszli, okazało się, że jest brzemienna z Ducha Świętego."
     },
     {
      "c": "1",
-     "v": 2,
-     "t": "Abraham spłodził Izaaka, a Izaak spłodził Jakuba, a Jakub spłodził Judę i jego braci."
+     "v": 19,
+     "t": "Ale Józef, jej mąż, będąc sprawiedliwym i nie chcąc jej zniesławić, chciał ją potajemnie oddalić."
     },
     {
      "c": "1",
-     "v": 3,
-     "t": "A Juda spłodził z Tamar Faresa i Zarę, a Fares spłodził Ezroma, a Ezrom spłodził Arama."
+     "v": 20,
+     "t": "A gdy o tym rozmyślał, oto anioł Pana ukazał mu się we śnie i powiedział: Józefie, synu Dawida, nie bój się przyjąć Marii, twojej żony. To bowiem, co się w niej poczęło, jest z Ducha Świętego."
     },
     {
      "c": "1",
-     "v": 4,
-     "t": "A Aram spłodził Aminadaba, a Aminadab spłodził Naasona, a Naason spłodził Salmona."
+     "v": 21,
+     "t": "I urodzi syna, któremu nadasz imię Jezus. On bowiem zbawi swój lud od jego grzechów."
     },
     {
      "c": "1",
-     "v": 5,
-     "t": "A Salmon spłodził z Rachab Booza, a Booz spłodził z Rut Obeda, a Obed spłodził Jessego."
+     "v": 22,
+     "t": "A to wszystko się stało, aby się wypełniło, co powiedział Pan przez proroka:"
     },
     {
      "c": "1",
-     "v": 6,
-     "t": "A Jesse spłodził króla Dawida, a król Dawid spłodził Salomona z tej, która [była żoną] Uriasza."
+     "v": 23,
+     "t": "Oto dziewica będzie brzemienna i urodzi syna, któremu nadadzą imię Emmanuel, co się tłumaczy: Bóg z nami."
     },
     {
      "c": "1",
-     "v": 7,
-     "t": "A Salomon spłodził Roboama, a Roboam spłodził Abiasza, a Abiasz spłodził Azę."
-    },
-    {
-     "c": "1",
-     "v": 8,
-     "t": "A Aza spłodził Jozafata, a Jozafat spłodził Jorama, a Joram spłodził Ozjasza."
-    },
-    {
-     "c": "1",
-     "v": 9,
-     "t": "A Ozjasz spłodził Joatama, a Joatam spłodził Achaza, a Achaz spłodził Ezechiasza."
-    },
-    {
-     "c": "1",
-     "v": 10,
-     "t": "A Ezechiasz spłodził Manassesa, a Manasses spłodził Amona, a Amon spłodził Jozjasza."
-    },
-    {
-     "c": "1",
-     "v": 11,
-     "t": "A Jozjasz spłodził Jechoniasza i jego braci w czasie uprowadzenia do Babilonu."
-    },
-    {
-     "c": "1",
-     "v": 12,
-     "t": "A po uprowadzeniu do Babilonu Jechoniasz spłodził Salatiela, a Salatiel spłodził Zorobabela."
-    },
-    {
-     "c": "1",
-     "v": 13,
-     "t": "A Zorobabel spłodził Abiuda, a Abiud spłodził Eliakima, a Eliakim spłodził Azora."
-    },
-    {
-     "c": "1",
-     "v": 14,
-     "t": "A Azor spłodził Sadoka, a Sadok spłodził Achima, a Achim spłodził Eliuda."
-    },
-    {
-     "c": "1",
-     "v": 15,
-     "t": "A Eliud spłodził Eleazara, a Eleazar spłodził Matana, a Matan spłodził Jakuba."
-    },
-    {
-     "c": "1",
-     "v": 16,
-     "t": "A Jakub spłodził Józefa, męża Marii, z której narodził się Jezus, zwany Chrystusem."
-    },
-    {
-     "c": "1",
-     "v": 17,
-     "t": "Tak więc wszystkich pokoleń od Abrahama aż do Dawida [jest] czternaście; a od Dawida aż do uprowadzenia do Babilonu – pokoleń czternaście; a od uprowadzenia do Babilonu aż do Chrystusa – pokoleń czternaście."
+     "v": 24,
+     "t": "Wtedy Józef, obudziwszy się ze snu, uczynił tak, jak mu rozkazał anioł Pana, i przyjął swoją żonę."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Niech góry przyniosą pokój ludowi, a wzgórza sprawiedliwość (Ps 72,3)",
- "saint_info": []
+ "quote": "Pan wyzwoli biedaka, który go wzywa, i ubogiego, który nie ma opieki (Ps 72,12)",
+ "saint_info": [
+  {
+   "title": "Auksencja",
+   "text": "Auksencja – imię żeńskie pochodzenia grecko-łacińskiego, oznaczające „kwitnąca”. Pochodzi od nazwy rodowej utworzonej od gr. Auxēnōn, Auksanon, związanego z czasownikiem αυξάνω – „kwitnę”.\nIstnieje przynajmniej sześciu chrześcijańskich patronów tego imienia, w tym święty Auksencjusz z Bitynii.\nAuksencja imieniny obchodzi 14 lutego, 27 lutego, 13 grudnia i 18 grudnia.",
+   "source": "Wikipedia, licencja CC BY-SA 4.0"
+  }
+ ]
 }
