@@ -1,196 +1,300 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "source": "https://liturgia.wiara.pl/",
  "day": "3. tydzień Adwentu",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętego Auksencjusza (bp)"
+  "Świętego Anastazego I (p); Błogosławionego Urbana V (p)"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Jr 23,5-8",
+   "ref": "Sdz 13,2-7.24-25a",
    "verses": [
     {
-     "c": "23",
+     "c": "13",
+     "v": 2,
+     "t": "A był pewien mężczyzna z Sorea, z pokolenia Dana, imieniem Manoach, a jego żona była niepłodna i nie rodziła."
+    },
+    {
+     "c": "13",
+     "v": 3,
+     "t": "I Anioł PANA ukazał się tej kobiecie, i powiedział do niej: Oto jesteś niepłodna i nie rodziłaś, ale poczniesz i urodzisz syna."
+    },
+    {
+     "c": "13",
+     "v": 4,
+     "t": "Dlatego teraz strzeż się, nie pij wina ani mocnego napoju i nie jedz nic nieczystego;"
+    },
+    {
+     "c": "13",
      "v": 5,
-     "t": "Oto nadchodzą dni, mówi PAN, w których wzbudzę Dawidowi sprawiedliwą Latorośl i będzie panować Król, i będzie mu się szczęściło; będzie wykonywał sąd i sprawiedliwość na ziemi."
+     "t": "Bo oto poczniesz i urodzisz syna, a brzytwa nie dotknie jego głowy, bo to dziecko będzie nazirejczykiem dla Boga [już] od łona. I zacznie on wybawiać Izraela z rąk Filistynów."
     },
     {
-     "c": "23",
+     "c": "13",
      "v": 6,
-     "t": "Za jego dni Juda będzie zbawiona, a Izrael będzie mieszkał bezpiecznie. A to jest jego imię, którym będą go nazywać: PAN NASZĄ SPRAWIEDLIWOŚCIĄ."
+     "t": "Wtedy kobieta przyszła i powiedziała swemu mężowi: Przyszedł do mnie mąż Boży, którego oblicze było jak oblicze Anioła Boga, bardzo straszne. Nie pytałam go, skąd jest, nie oznajmił mi też swego imienia."
     },
     {
-     "c": "23",
+     "c": "13",
      "v": 7,
-     "t": "Dlatego oto nadejdą dni, mówi PAN, że nie będą mówić już: Jak żyje PAN, który wyprowadził synów Izraela z ziemi Egiptu;"
+     "t": "Powiedział mi tylko: Oto poczniesz i urodzisz syna. Teraz więc nie pij wina ani mocnego napoju i nie jedz niczego nieczystego, gdyż dziecko będzie nazirejczykiem dla Boga [już] od łona aż do dnia swojej śmierci."
     },
     {
-     "c": "23",
-     "v": 8,
-     "t": "Ale: Jak żyje PAN, który wyprowadził i który sprowadził potomstwo domu Izraela z kraju północnego i ze wszystkich krajów, do których rozpędziłem ich, i będą mieszkać w swojej ziemi."
+     "c": "13",
+     "v": 24,
+     "t": "Kobieta urodziła więc syna i nadała mu imię Samson. I dziecko rosło, a PAN mu błogosławił."
+    },
+    {
+     "c": "13",
+     "v": 25,
+     "t": "I Duch PANA zaczął go pobudzać w obozie Dan, między Sorea a Esztaol."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps 72",
+   "ref": "Ps 71",
    "verses": [
     {
-     "c": "72",
+     "c": "71",
      "v": 1,
-     "t": "Psalm dla Salomona. Boże, daj królowi swoje sądy i swoją sprawiedliwość synowi króla;"
+     "t": "W tobie, PANIE, pokładam ufność, niech nigdy nie będę zawstydzony."
     },
     {
-     "c": "72",
+     "c": "71",
      "v": 2,
-     "t": "Będzie sądził twój lud w sprawiedliwości, a twoich ubogich w prawości."
+     "t": "Według swej sprawiedliwości ocal mnie i wyzwól; nakłoń ku mnie ucha i wybaw mnie."
     },
     {
-     "c": "72",
+     "c": "71",
      "v": 3,
-     "t": "Góry przyniosą ludowi pokój, a pagórki sprawiedliwość."
+     "t": "Bądź mi skałą schronienia, gdzie zawsze mogę uciec; przykazałeś, aby mnie wybawiono, bo ty jesteś moją skałą i twierdzą."
     },
     {
-     "c": "72",
+     "c": "71",
      "v": 4,
-     "t": "Będzie sądził ubogich z ludu, wybawi synów potrzebującego, a zgniecie ciemiężyciela."
+     "t": "Mój Boże, wyzwól mnie z ręki niegodziwego, z ręki przewrotnego i ciemiężyciela."
     },
     {
-     "c": "72",
+     "c": "71",
      "v": 5,
-     "t": "Będą się bać ciebie, póki trwać będzie słońce i księżyc, z pokolenia na pokolenie."
+     "t": "Ty bowiem jesteś moją nadzieją, Panie BOŻE, moją ufnością od młodości."
     },
     {
-     "c": "72",
+     "c": "71",
      "v": 6,
-     "t": "Zstąpi jak deszcz na skoszoną trawę, jak krople deszczu nawadniające ziemię."
+     "t": "Ty byłeś moją podporą od narodzin, ty mnie wyprowadziłeś z łona mojej matki; w tobie zawsze będzie moja chwała."
     },
     {
-     "c": "72",
+     "c": "71",
      "v": 7,
-     "t": "Za jego dni zakwitnie sprawiedliwy i [będzie] obfitość pokoju, dopóki księżyc trwa."
+     "t": "Dla wielu jestem jakby cudem, lecz ty jesteś moim potężnym schronieniem."
     },
     {
-     "c": "72",
+     "c": "71",
      "v": 8,
-     "t": "Będzie panował od morza do morza, od rzeki aż po krańce ziemi."
+     "t": "Niech moje usta będą pełne twojej chwały, twojej sławy przez cały dzień."
     },
     {
-     "c": "72",
+     "c": "71",
      "v": 9,
-     "t": "Przed nim upadną mieszkańcy pustyni, a jego wrogowie będą proch lizać."
+     "t": "Nie odrzucaj mnie w czasie starości; gdy ustanie moja siła, nie opuszczaj mnie."
     },
     {
-     "c": "72",
+     "c": "71",
      "v": 10,
-     "t": "Królowie Tarszisz i wysp przyniosą dary, królowie Szeby i Saby złożą daninę."
+     "t": "Moi wrogowie bowiem mówili przeciwko mnie, a ci, którzy czyhają na moją duszę, wspólnie się naradzają;"
     },
     {
-     "c": "72",
+     "c": "71",
      "v": 11,
-     "t": "I oddadzą mu pokłon wszyscy królowie; wszystkie narody będą mu służyć."
+     "t": "Mówiąc: Bóg go opuścił, gońcie go i schwytajcie, bo nie ma [nikogo], kto by go ocalił."
     },
     {
-     "c": "72",
+     "c": "71",
      "v": 12,
-     "t": "Ocali bowiem ubogiego, gdy zawoła, i nędznego, który nie ma pomocnika."
+     "t": "Boże, nie oddalaj się ode mnie; mój Boże, pospiesz mi na pomoc."
     },
     {
-     "c": "72",
+     "c": "71",
      "v": 13,
-     "t": "Zmiłuje się nad ubogim i potrzebującym i wybawi dusze nędzarzy."
+     "t": "Niech się zawstydzą i zginą przeciwnicy mojej duszy, niech się okryją hańbą i wstydem ci, którzy szukają mego nieszczęścia."
     },
     {
-     "c": "72",
+     "c": "71",
      "v": 14,
-     "t": "Wybawi ich dusze od podstępu i przemocy, bo ich krew [jest] cenna w jego oczach."
+     "t": "Ja zaś zawsze będę ufał i jeszcze bardziej pomnożę twoją chwałę."
     },
     {
-     "c": "72",
+     "c": "71",
      "v": 15,
-     "t": "I będzie żył, i dadzą mu złoto z Szeby; nieustannie będą się za niego modlić i codziennie mu błogosławić."
+     "t": "Moje usta głosić będą twoją sprawiedliwość i twoje zbawienie przez cały dzień, choć nie znam [ich] miary."
     },
     {
-     "c": "72",
+     "c": "71",
      "v": 16,
-     "t": "Gdy się zasieje garść zboża w ziemi na szczytach gór, jego plon zaszumi jak Liban, a mieszkańcy miast zakwitną jak polna trawa."
+     "t": "Pójdę w wielkiej mocy Pana BOGA, będę wspominał tylko twoją sprawiedliwość."
     },
     {
-     "c": "72",
+     "c": "71",
      "v": 17,
-     "t": "Jego imię [trwać] będzie na wieki; póki słońce trwa, trwać będzie jego imię; [ludzie] będą błogosławieni w nim, a wszystkie narody nazwą go błogosławionym."
+     "t": "Boże, uczyłeś mnie od mojej młodości i dotąd głoszę twoje cudowne dzieła."
     },
     {
-     "c": "72",
+     "c": "71",
      "v": 18,
-     "t": "Błogosławiony niech będzie PAN Bóg, Bóg Izraela, który sam jeden czyni cuda."
+     "t": "Dlatego i w starości, gdy będę już siwy, nie opuszczaj mnie, Boże, aż opowiem o twojej mocy [temu] pokoleniu i wszystkim potomkom o twojej potędze."
     },
     {
-     "c": "72",
+     "c": "71",
      "v": 19,
-     "t": "I błogosławione na wieki jego chwalebne imię; niech cała ziemia będzie napełniona jego chwałą. Amen, amen."
+     "t": "Twoja sprawiedliwość, Boże, jest wywyższona, czynisz wielkie rzeczy; Boże, któż jest podobny do ciebie?"
     },
     {
-     "c": "72",
+     "c": "71",
      "v": 20,
-     "t": "[I tu] się kończą modlitwy Dawida, syna Jessego."
+     "t": "Zesłałeś na mnie wielkie i ciężkie utrapienia, lecz znowu przywrócisz mi życie i z głębi ziemi znów mnie wydobędziesz."
+    },
+    {
+     "c": "71",
+     "v": 21,
+     "t": "Pomnożysz moje dostojeństwo i znowu mnie pocieszysz."
+    },
+    {
+     "c": "71",
+     "v": 22,
+     "t": "A ja na instrumentach muzycznych będę wysławiać ciebie i twoją prawdę, mój Boże; będę ci śpiewał z harfą, Święty Izraela!"
+    },
+    {
+     "c": "71",
+     "v": 23,
+     "t": "Rozradują się moje wargi, gdy będę ci śpiewał, i moja dusza, którą odkupiłeś."
+    },
+    {
+     "c": "71",
+     "v": 24,
+     "t": "Również mój język będzie głosił przez cały dzień twoją sprawiedliwość, bo okryli się wstydem i hańbą ci, którzy szukali mego nieszczęścia."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Mt 1,18-24",
+   "ref": "Łk 1,5-25",
    "verses": [
     {
      "c": "1",
+     "v": 5,
+     "t": "Za dni Heroda, króla Judei, żył pewien kapłan imieniem Zachariasz, ze zmiany Abiasza. Miał on za żonę [jedną] z córek Aarona, której na imię było Elżbieta."
+    },
+    {
+     "c": "1",
+     "v": 6,
+     "t": "Oboje byli sprawiedliwi w oczach Boga, postępując nienagannie według wszystkich przykazań i nakazów Pana."
+    },
+    {
+     "c": "1",
+     "v": 7,
+     "t": "Nie mieli jednak dziecka, ponieważ Elżbieta była niepłodna, i oboje byli w podeszłym wieku."
+    },
+    {
+     "c": "1",
+     "v": 8,
+     "t": "A gdy pełnił służbę kapłańską przed Bogiem w kolejności swojej zmiany;"
+    },
+    {
+     "c": "1",
+     "v": 9,
+     "t": "Zgodnie ze zwyczajem urzędu kapłańskiego padł na niego los, aby wejść do świątyni Pana i palić kadzidło."
+    },
+    {
+     "c": "1",
+     "v": 10,
+     "t": "A cała rzesza ludzi modliła się na zewnątrz w czasie kadzenia."
+    },
+    {
+     "c": "1",
+     "v": 11,
+     "t": "Wtedy ukazał mu się anioł Pana stojący po prawej stronie ołtarza kadzenia."
+    },
+    {
+     "c": "1",
+     "v": 12,
+     "t": "I przeraził się Zachariasz na jego widok, i ogarnął go strach."
+    },
+    {
+     "c": "1",
+     "v": 13,
+     "t": "Lecz anioł powiedział do niego: Nie bój się, Zachariaszu, bo twoja modlitwa została wysłuchana. Elżbieta, twoja żona, urodzi ci syna, któremu nadasz imię Jan."
+    },
+    {
+     "c": "1",
+     "v": 14,
+     "t": "Będzie to dla ciebie radość i wesele; i wielu będzie się radować z jego narodzin."
+    },
+    {
+     "c": "1",
+     "v": 15,
+     "t": "Będzie bowiem wielki w oczach Pana. Nie będzie pił wina ani mocnego napoju i zostanie napełniony Duchem Świętym już w łonie swojej matki."
+    },
+    {
+     "c": "1",
+     "v": 16,
+     "t": "I wielu z synów Izraela nawróci do Pana, ich Boga."
+    },
+    {
+     "c": "1",
+     "v": 17,
+     "t": "On bowiem pójdzie przed nim w duchu i mocy Eliasza, aby zwrócić serca ojców ku dzieciom, a opornych ku roztropności sprawiedliwych, aby przygotować Panu lud gotowy."
+    },
+    {
+     "c": "1",
      "v": 18,
-     "t": "A z narodzeniem Jezusa Chrystusa było tak: Gdy Maria, jego matka, została zaślubiona Józefowi, zanim się zeszli, okazało się, że jest brzemienna z Ducha Świętego."
+     "t": "I powiedział Zachariasz do anioła: Po czym to poznam? Bo ja jestem stary i moja żona jest w podeszłym wieku."
     },
     {
      "c": "1",
      "v": 19,
-     "t": "Ale Józef, jej mąż, będąc sprawiedliwym i nie chcąc jej zniesławić, chciał ją potajemnie oddalić."
+     "t": "A anioł mu odpowiedział: Ja jestem Gabriel, który stoi przed Bogiem. Zostałem posłany, aby mówić do ciebie i przynieść ci tę radosną nowinę."
     },
     {
      "c": "1",
      "v": 20,
-     "t": "A gdy o tym rozmyślał, oto anioł Pana ukazał mu się we śnie i powiedział: Józefie, synu Dawida, nie bój się przyjąć Marii, twojej żony. To bowiem, co się w niej poczęło, jest z Ducha Świętego."
+     "t": "I będziesz niemy, i nie będziesz mógł mówić aż do dnia, kiedy się to stanie, dlatego że nie uwierzyłeś moim słowom, które się wypełnią w swoim czasie."
     },
     {
      "c": "1",
      "v": 21,
-     "t": "I urodzi syna, któremu nadasz imię Jezus. On bowiem zbawi swój lud od jego grzechów."
+     "t": "A ludzie czekali na Zachariasza i dziwili się, że tak długo przebywa w świątyni."
     },
     {
      "c": "1",
      "v": 22,
-     "t": "A to wszystko się stało, aby się wypełniło, co powiedział Pan przez proroka:"
+     "t": "Kiedy wyszedł, nie mógł do nich mówić. I zrozumieli, że miał widzenie w świątyni, bo dawał im znaki, i pozostał niemy."
     },
     {
      "c": "1",
      "v": 23,
-     "t": "Oto dziewica będzie brzemienna i urodzi syna, któremu nadadzą imię Emmanuel, co się tłumaczy: Bóg z nami."
+     "t": "A gdy skończyły się dni jego posługi, wrócił do swego domu."
     },
     {
      "c": "1",
      "v": 24,
-     "t": "Wtedy Józef, obudziwszy się ze snu, uczynił tak, jak mu rozkazał anioł Pana, i przyjął swoją żonę."
+     "t": "Po tych dniach Elżbieta, jego żona, poczęła i ukrywała się przez pięć miesięcy, mówiąc:"
+    },
+    {
+     "c": "1",
+     "v": 25,
+     "t": "Tak mi uczynił Pan w dniach, kiedy wejrzał [na mnie], aby zdjąć moją hańbę w oczach ludzi."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Pan wyzwoli biedaka, który go wzywa, i ubogiego, który nie ma opieki (Ps 72,12)",
- "saint_info": [
-  {
-   "title": "Auksencja",
-   "text": "Auksencja – imię żeńskie pochodzenia grecko-łacińskiego, oznaczające „kwitnąca”. Pochodzi od nazwy rodowej utworzonej od gr. Auxēnōn, Auksanon, związanego z czasownikiem αυξάνω – „kwitnę”.\nIstnieje przynajmniej sześciu chrześcijańskich patronów tego imienia, w tym święty Auksencjusz z Bitynii.\nAuksencja imieniny obchodzi 14 lutego, 27 lutego, 13 grudnia i 18 grudnia.",
-   "source": "Wikipedia, licencja CC BY-SA 4.0"
-  }
- ]
+ "quote": "Ty jesteś moją opoką i twierdzą. Boże mój, wyrwij mnie z rąk niegodziwca (Ps 71,4)",
+ "saint_info": []
 }
