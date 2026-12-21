@@ -1,447 +1,220 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "source": "https://liturgia.wiara.pl/",
- "day": "IV Niedziela w Adwencie",
- "psalter": "IV tydzień psałterza",
+ "day": "4. tydzien Adwentu",
+ "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętego Dominika (o)"
+  "Świętego Piotra Kanizjusza (prez dK)"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "2 Sm 7,1-5.8b-12.14a.16",
+   "ref": "Pnp 2,8-14",
    "verses": [
     {
-     "c": "7",
-     "v": 1,
-     "t": "Gdy król zamieszkał w swoim domu, a PAN dał mu odpoczynek od wszystkich jego wrogów wokoło;"
-    },
-    {
-     "c": "7",
-     "v": 2,
-     "t": "Król powiedział do proroka Natana: Zobacz, proszę, ja mieszkam w domu cedrowym, a arka Boga mieszka za zasłoną."
-    },
-    {
-     "c": "7",
-     "v": 3,
-     "t": "Wtedy Natan odpowiedział królowi: Idź i uczyń wszystko, co jest w twoim sercu, gdyż PAN jest z tobą."
-    },
-    {
-     "c": "7",
-     "v": 4,
-     "t": "Lecz tej samej nocy doszło do Natana słowo PANA:"
-    },
-    {
-     "c": "7",
-     "v": 5,
-     "t": "Idź i powiedz mojemu słudze Dawidowi: Tak mówi PAN: Czy ty zbudujesz mi dom, abym w nim mieszkał?"
-    },
-    {
-     "c": "7",
+     "c": "2",
      "v": 8,
-     "t": "Teraz więc tak powiesz mojemu słudze Dawidowi: Tak mówi PAN zastępów: Wziąłem ciebie z owczarni, gdzie chodziłeś za owcami, abyś był wodzem nad moim ludem, nad Izraelem."
+     "t": "Głos mego umiłowanego! Oto idzie, skacząc po górach, a podskakując po pagórkach."
     },
     {
-     "c": "7",
+     "c": "2",
      "v": 9,
-     "t": "I byłem z tobą wszędzie, dokądkolwiek chodziłeś, wytraciłem przed tobą wszystkich twoich wrogów i uczyniłem twoje imię wielkim jak imię wielkich ludzi, którzy są na ziemi."
+     "t": "Mój umiłowany podobny jest do sarny albo młodego jelenia. Oto stoi za naszym murem, zagląda przez okna, patrzy przez kraty."
     },
     {
-     "c": "7",
+     "c": "2",
      "v": 10,
-     "t": "Ustanowię miejsce dla mojego ludu Izraela i zasadzę go [tam], by mógł mieszkać na swoim miejscu, i nie poruszy się więcej ani już nie będą go uciskać synowie nieprawości jak dawniej;"
+     "t": "Mój umiłowany odezwał się i powiedział mi: Wstań, moja umiłowana, moja piękna, i chodź!"
     },
     {
-     "c": "7",
+     "c": "2",
      "v": 11,
-     "t": "Od czasu, kiedy ustanowiłem sędziów nad moim ludem Izraelem i dałem ci odpoczynek od wszystkich twoich wrogów. Tobie też PAN oznajmia, że zbuduje ci dom."
+     "t": "Oto bowiem minęła zima, deszcz ustał i przeszedł."
     },
     {
-     "c": "7",
+     "c": "2",
      "v": 12,
-     "t": "Gdy się dopełnią twoje dni i zaśniesz ze swoimi ojcami, wzbudzę po tobie twojego potomka, który wyjdzie z twego wnętrza, i umocnię jego królestwo."
+     "t": "Kwiatki pokazały się na ziemi, nadszedł czas śpiewania i głos synogarlicy słychać w naszej ziemi."
     },
     {
-     "c": "7",
+     "c": "2",
+     "v": 13,
+     "t": "Drzewo figowe już wypuściło swoje niedojrzałe figi, a kwitnąca winorośl wydaje swoją woń. Wstań, moja umiłowana, moja piękna, i chodź!"
+    },
+    {
+     "c": "2",
      "v": 14,
-     "t": "Ja będę mu ojcem, a on będzie mi synem. Jeśli zgrzeszy, skarcę go rózgą ludzką i razami synów ludzkich."
-    },
-    {
-     "c": "7",
-     "v": 16,
-     "t": "I twój dom, i twoje królestwo będą utwierdzone na wieki przed tobą, a twój tron będzie trwał na wieki."
+     "t": "Moja gołębico, [mieszkająca] w skalnych szczelinach, w stromych kryjówkach, ukaż mi swoją twarz, daj mi usłyszeć swój głos, gdyż twój głos jest słodki i twoja twarz piękna."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps 89",
+   "ref": "Ps 33",
    "verses": [
     {
-     "c": "89",
+     "c": "33",
      "v": 1,
-     "t": "Pieśń pouczający Etana Ezrachity. Będę śpiewać o miłosierdziu PANA na wieki, swymi ustami będę głosił twoją wierność przez wszystkie pokolenia."
+     "t": "Weselcie się w PANU, sprawiedliwi, [bo] prawym przystoi chwała."
     },
     {
-     "c": "89",
+     "c": "33",
      "v": 2,
-     "t": "Powiedziałem bowiem: Miłosierdzie będzie budowane na wieki, na niebiosach utwierdziłeś swoją wierność."
+     "t": "Wysławiajcie PANA na harfie, śpiewajcie mu przy cytrze [i] z instrumentem o dziesięciu strunach."
     },
     {
-     "c": "89",
+     "c": "33",
      "v": 3,
-     "t": "Zawarłem przymierze z moim wybrańcem; przysiągłem Dawidowi, swemu słudze;"
+     "t": "Śpiewajcie mu nową pieśń, pięknie i głośno mu grajcie."
     },
     {
-     "c": "89",
+     "c": "33",
      "v": 4,
-     "t": "Na wieki utwierdzę twoje potomstwo i zbuduję twój tron na wszystkie pokolenia. Sela."
+     "t": "Słowo PANA bowiem [jest] prawe i wszystkie jego dzieła [są dokonane w] wierności."
     },
     {
-     "c": "89",
+     "c": "33",
      "v": 5,
-     "t": "PANIE, niebiosa wysławiają twoje cuda i twoją wierność w zgromadzeniu świętych."
+     "t": "On miłuje sprawiedliwość i sąd, pełna jest ziemia miłosierdzia PANA."
     },
     {
-     "c": "89",
+     "c": "33",
      "v": 6,
-     "t": "Któż bowiem na niebie może się równać z PANEM? [Kto] pośród synów mocarzy jest podobny do PANA?"
+     "t": "Słowem PANA zostały uczynione niebiosa i tchnieniem jego ust wszystkie ich zastępy."
     },
     {
-     "c": "89",
+     "c": "33",
      "v": 7,
-     "t": "Bóg jest straszliwy w zgromadzeniu świętych i budzi grozę wśród wszystkich, [którzy są] wokół niego."
+     "t": "On gromadzi wody morskie jak na stos i w skarbcach zbiera głębiny."
     },
     {
-     "c": "89",
+     "c": "33",
      "v": 8,
-     "t": "PANIE, Boże zastępów, któż [jest] jak ty, PAN mocny? Twoja wierność bowiem cię otacza."
+     "t": "Niech cała ziemia boi się PANA, niech się go lękają wszyscy mieszkańcy świata."
     },
     {
-     "c": "89",
+     "c": "33",
      "v": 9,
-     "t": "Ty panujesz nad wzburzonym morzem; gdy się podnoszą jego fale, ty je poskramiasz."
+     "t": "On bowiem przemówił i stało się; on rozkazał i powstało."
     },
     {
-     "c": "89",
+     "c": "33",
      "v": 10,
-     "t": "Ty zmiażdżyłeś Rahaba jak rannego, mocą twego ramienia rozproszyłeś swoich wrogów."
+     "t": "PAN udaremnia zamiary narodów, niweczy zamysły ludów."
     },
     {
-     "c": "89",
+     "c": "33",
      "v": 11,
-     "t": "Twoje [są] niebiosa, twoja też ziemia; ty ugruntowałeś świat i wszystko, co go napełnia."
+     "t": "Zamiar PANA trwa na wieki, myśli jego serca z pokolenia na pokolenie."
     },
     {
-     "c": "89",
+     "c": "33",
      "v": 12,
-     "t": "Ty stworzyłeś północ i południe; Tabor i Hermon śpiewają o twoim imieniu."
+     "t": "Błogosławiony naród, którego Bogiem jest PAN; lud, który on wybrał sobie na dziedzictwo."
     },
     {
-     "c": "89",
+     "c": "33",
      "v": 13,
-     "t": "Twoje ramię jest mocne, twoja ręka potężna, a twoja prawica wzniesiona."
+     "t": "PAN patrzy z nieba, widzi wszystkich synów ludzkich."
     },
     {
-     "c": "89",
+     "c": "33",
      "v": 14,
-     "t": "Sprawiedliwość i sąd są podstawą twego tronu, miłosierdzie i prawda idą przed twoim obliczem."
+     "t": "Z miejsca, w którym przebywa, spogląda na wszystkich mieszkańców ziemi."
     },
     {
-     "c": "89",
+     "c": "33",
      "v": 15,
-     "t": "Błogosławiony lud, który zna okrzyk radości; będzie chodzić w świetle twego oblicza, PANIE."
+     "t": "Ukształtował serce każdego z nich, przygląda się wszystkim ich czynom."
     },
     {
-     "c": "89",
+     "c": "33",
      "v": 16,
-     "t": "W twoim imieniu będą się weselić każdego dnia, a w twojej sprawiedliwości będą wywyższeni."
+     "t": "Nie wybawi króla liczne wojsko [ani] nie ocali wojownika wielka siła."
     },
     {
-     "c": "89",
+     "c": "33",
      "v": 17,
-     "t": "Ty bowiem jesteś chwałą ich mocy i z twojej woli nasz róg będzie wzniesiony."
+     "t": "Koń jest zwodniczy w wybawieniu, nie ocali swą wielką siłą."
     },
     {
-     "c": "89",
+     "c": "33",
      "v": 18,
-     "t": "Bo PAN jest naszą tarczą, a Święty Izraela naszym królem."
+     "t": "Oto oko PANA nad tymi, którzy się go boją, nad tymi, którzy ufają jego miłosierdziu;"
     },
     {
-     "c": "89",
+     "c": "33",
      "v": 19,
-     "t": "Powiedziałeś wtedy w widzeniu do twego świętego: Udzieliłem pomocy mocarzowi, wywyższyłem wybranego z ludu."
+     "t": "Aby ocalić od śmierci ich duszę i żywić ich w czasie głodu."
     },
     {
-     "c": "89",
+     "c": "33",
      "v": 20,
-     "t": "Znalazłem Dawida, mego sługę, namaściłem go swoim świętym olejem."
+     "t": "Nasza dusza oczekuje PANA, on [jest] naszą pomocą i tarczą."
     },
     {
-     "c": "89",
+     "c": "33",
      "v": 21,
-     "t": "Moja ręka będzie przy nim i wzmocni go moje ramię."
+     "t": "W nim bowiem rozraduje się nasze serce, bo ufamy jego świętemu imieniu."
     },
     {
-     "c": "89",
+     "c": "33",
      "v": 22,
-     "t": "Nie będzie uciskany przez wroga, a syn nieprawości go nie pognębi."
-    },
-    {
-     "c": "89",
-     "v": 23,
-     "t": "Zetrę na jego oczach jego przeciwników, a tych, którzy go nienawidzą, powalę."
-    },
-    {
-     "c": "89",
-     "v": 24,
-     "t": "Ponadto moja prawda i miłosierdzie będą z nim, a w moim imieniu jego róg będzie wzniesiony."
-    },
-    {
-     "c": "89",
-     "v": 25,
-     "t": "I położę na morzu jego rękę i na rzekach jego prawicę."
-    },
-    {
-     "c": "89",
-     "v": 26,
-     "t": "On zawoła: Ty jesteś moim ojcem, moim Bogiem i skałą mego zbawienia."
-    },
-    {
-     "c": "89",
-     "v": 27,
-     "t": "Ja też uczynię go pierworodnym [i] najwyższym wśród królów ziemi."
-    },
-    {
-     "c": "89",
-     "v": 28,
-     "t": "Na wieki zachowam dla niego swoje miłosierdzie, a moje przymierze z nim będzie trwałe."
-    },
-    {
-     "c": "89",
-     "v": 29,
-     "t": "Jego potomstwo utrwalę na wieki, a jego tron – jak dni niebios."
-    },
-    {
-     "c": "89",
-     "v": 30,
-     "t": "Ale jeśli jego synowie porzucą moje prawo i nie będą postępowali według moich nakazów;"
-    },
-    {
-     "c": "89",
-     "v": 31,
-     "t": "Jeśli moje ustawy znieważą, a moich przykazań nie będą przestrzegać;"
-    },
-    {
-     "c": "89",
-     "v": 32,
-     "t": "Wtedy ukarzę rózgą ich przestępstwo, a ich nieprawość biczami."
-    },
-    {
-     "c": "89",
-     "v": 33,
-     "t": "Ale nie odbiorę mu mojego miłosierdzia ani nie zawiodę w mojej wierności."
-    },
-    {
-     "c": "89",
-     "v": 34,
-     "t": "Nie złamię mego przymierza ani nie zmienię tego, co wyszło z moich ust."
-    },
-    {
-     "c": "89",
-     "v": 35,
-     "t": "Raz przysiągłem na moją świętość, że nie skłamię Dawidowi."
-    },
-    {
-     "c": "89",
-     "v": 36,
-     "t": "Jego potomstwo będzie trwać na wieki, a jego tron jak słońce przede mną;"
-    },
-    {
-     "c": "89",
-     "v": 37,
-     "t": "Jak księżyc będzie utwierdzone na wieki i [jak] wierny świadek na niebie. Sela."
-    },
-    {
-     "c": "89",
-     "v": 38,
-     "t": "A jednak odrzuciłeś [go] i wzgardziłeś nim, rozgniewałeś się na twego pomazańca."
-    },
-    {
-     "c": "89",
-     "v": 39,
-     "t": "Zerwałeś przymierze z twoim sługą, strąciłeś na ziemię jego koronę."
-    },
-    {
-     "c": "89",
-     "v": 40,
-     "t": "Zburzyłeś wszystkie jego płoty i rozwaliłeś jego baszty."
-    },
-    {
-     "c": "89",
-     "v": 41,
-     "t": "Grabią go wszyscy, którzy przechodzą drogą; stał się pośmiewiskiem dla swoich sąsiadów."
-    },
-    {
-     "c": "89",
-     "v": 42,
-     "t": "Podniosłeś prawicę jego przeciwników, sprawiłeś radość wszystkim jego wrogom."
-    },
-    {
-     "c": "89",
-     "v": 43,
-     "t": "Stępiłeś też ostrze jego miecza i nie wsparłeś go w walce."
-    },
-    {
-     "c": "89",
-     "v": 44,
-     "t": "Położyłeś koniec jego chwale, a jego tron obaliłeś na ziemię."
-    },
-    {
-     "c": "89",
-     "v": 45,
-     "t": "Skróciłeś dni jego młodości, okryłeś go hańbą. Sela."
-    },
-    {
-     "c": "89",
-     "v": 46,
-     "t": "Jak długo, PANIE? Czy wiecznie będziesz się ukrywał? Czy twoja zapalczywość będzie płonąć jak ogień?"
-    },
-    {
-     "c": "89",
-     "v": 47,
-     "t": "Pamiętaj, jak krótkie jest moje życie; czy na próżno stworzyłeś wszystkich synów ludzkich?"
-    },
-    {
-     "c": "89",
-     "v": 48,
-     "t": "Któż z ludzi może żyć i nie ujrzeć śmierci? [Któż] wyrwie swą duszę z mocy grobu? Sela."
-    },
-    {
-     "c": "89",
-     "v": 49,
-     "t": "Gdzie są, o Panie, twoje dawne łaski, [które] przysiągłeś Dawidowi w swej prawdzie?"
-    },
-    {
-     "c": "89",
-     "v": 50,
-     "t": "Pamiętaj, Panie, o zniewadze twoich sług; [o tym], że noszę w swym zanadrzu [wzgardę] wszystkich możnych narodów;"
-    },
-    {
-     "c": "89",
-     "v": 51,
-     "t": "Którą twoi wrogowie znieważają, PANIE, którą znieważają ścieżki twego pomazańca."
-    },
-    {
-     "c": "89",
-     "v": 52,
-     "t": "Błogosławiony [niech będzie] PAN na wieki. Amen, amen."
-    }
-   ],
-   "tr": "UBG"
-  },
-  {
-   "label": "Drugie czytanie",
-   "ref": "Rz 16,25-27",
-   "verses": [
-    {
-     "c": "16",
-     "v": 25,
-     "t": "A temu, który was może utwierdzić według mojej ewangelii i głoszenia Jezusa Chrystusa, według objawienia tajemnicy od wieków okrytej milczeniem;"
-    },
-    {
-     "c": "16",
-     "v": 26,
-     "t": "Lecz teraz objawionej i przez Pisma proroków według postanowienia wiecznego Boga oznajmionej wszystkim narodom, [by przywieść je] do posłuszeństwa wierze;"
-    },
-    {
-     "c": "16",
-     "v": 27,
-     "t": "[Temu], jedynemu mądremu Bogu, [niech będzie] chwała przez Jezusa Chrystusa na wieki. Amen. [List do Rzymian został napisany z Koryntu, i wysłany przez Febę, służebnicę kościoła w Kenchrach]."
+     "t": "Niech będzie nad nami twoje miłosierdzie, PANIE, według pokładanej w tobie nadziei."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Łk 1,26-38",
+   "ref": "Łk 1,39-45",
    "verses": [
     {
      "c": "1",
-     "v": 26,
-     "t": "A w szóstym miesiącu Bóg posłał anioła Gabriela do miasta w Galilei, zwanego Nazaret;"
+     "v": 39,
+     "t": "W tych dniach Maria wstała i poszła z pośpiechem w góry do miasta w Judei."
     },
     {
      "c": "1",
-     "v": 27,
-     "t": "Do dziewicy zaślubionej mężczyźnie, któremu na imię było Józef, z rodu Dawida; a dziewicy było na imię Maria."
+     "v": 40,
+     "t": "Weszła do domu Zachariasza i pozdrowiła Elżbietę."
     },
     {
      "c": "1",
-     "v": 28,
-     "t": "Kiedy anioł przyszedł do niej, powiedział: Witaj, obdarowana łaską, Pan jest z tobą. Błogosławiona jesteś między kobietami."
+     "v": 41,
+     "t": "A gdy Elżbieta usłyszała pozdrowienie Marii, poruszyło się dziecko w jej łonie i Elżbieta została napełniona Duchem Świętym."
     },
     {
      "c": "1",
-     "v": 29,
-     "t": "Ale ona, ujrzawszy [go], zlękła się z powodu jego słów i zastanawiała się, co miałoby znaczyć to pozdrowienie."
+     "v": 42,
+     "t": "I zawołała donośnym głosem: Błogosławiona jesteś między kobietami i błogosławiony jest owoc twego łona."
     },
     {
      "c": "1",
-     "v": 30,
-     "t": "Wtedy anioł powiedział do niej: Nie bój się, Mario, znalazłaś bowiem łaskę u Boga."
+     "v": 43,
+     "t": "A skądże mi to, że matka mego Pana przyszła do mnie?"
     },
     {
      "c": "1",
-     "v": 31,
-     "t": "Oto poczniesz w [swym] łonie i urodzisz syna, któremu nadasz imię Jezus."
+     "v": 44,
+     "t": "Gdy bowiem głos twego pozdrowienia zabrzmiał w moich uszach, poruszyło się z radości dziecko w moim łonie."
     },
     {
      "c": "1",
-     "v": 32,
-     "t": "Będzie on wielki i będzie nazwany Synem Najwyższego, a Pan Bóg da mu tron jego ojca Dawida."
-    },
-    {
-     "c": "1",
-     "v": 33,
-     "t": "I będzie królował nad domem Jakuba na wieki, a jego królestwu nie będzie końca."
-    },
-    {
-     "c": "1",
-     "v": 34,
-     "t": "Wtedy Maria powiedziała do anioła: Jak to się stanie, skoro nie obcowałam z mężczyzną?"
-    },
-    {
-     "c": "1",
-     "v": 35,
-     "t": "A anioł jej odpowiedział: Duch Święty zstąpi na ciebie i moc Najwyższego zacieni cię. Dlatego też to święte, co się z ciebie narodzi, będzie nazwane Synem Bożym."
-    },
-    {
-     "c": "1",
-     "v": 36,
-     "t": "A oto Elżbieta, twoja krewna, także poczęła syna w swojej starości i jest w szóstym miesiącu ta, którą nazywano niepłodną."
-    },
-    {
-     "c": "1",
-     "v": 37,
-     "t": "Dla Boga bowiem nie ma nic niemożliwego."
-    },
-    {
-     "c": "1",
-     "v": 38,
-     "t": "I powiedziała Maria: Oto służebnica Pana, niech mi się stanie według twego słowa. Wtedy odszedł od niej anioł."
+     "v": 45,
+     "t": "A błogosławiona, która uwierzyła. Spełni się bowiem to, co zostało jej powiedziane przez Pana."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Bogu, który jedynie jest mądry, przez Jezusa Chrystusa, niech będzie chwała na wieki wieków! Amen. (Rz 16,27)",
+ "quote": "Zamiary Pana trwają na wieki, zamysły Jego serca przez pokolenia (Ps 33,11)",
  "saint_info": [
   {
-   "title": "Dominik Guzmán",
-   "text": "Dominik Guzmán (hiszp. Domingo Nuñez de Guzmán; ur. ok. 1171–1173 w Caleruedze, zm. 6 sierpnia 1221 w Bolonii) – kastylijski prezbiter, założyciel Zakonu Kaznodziejskiego, święty Kościoła katolickiego.",
+   "title": "Piotr Kanizjusz",
+   "text": "Piotr Kanizjusz, Piotr Kanizy, Peter Kanijs, właściwie Pieter de Hondt – święty Kościoła katolickiego, jezuicki teolog i kaznodzieja, doktor Kościoła.",
    "source": "Wikipedia, licencja CC BY-SA 4.0"
   }
  ]
