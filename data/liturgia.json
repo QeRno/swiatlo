@@ -1,220 +1,119 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "source": "https://liturgia.wiara.pl/",
- "day": "4. tydzien Adwentu",
+ "day": "4. tydzień Adwentu",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętego Piotra Kanizjusza (prez dK)"
+  "Świętej Franciszki Cabrini (zał)"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Pnp 2,8-14",
+   "ref": "1 Sm 1,24-28",
    "verses": [
     {
-     "c": "2",
-     "v": 8,
-     "t": "Głos mego umiłowanego! Oto idzie, skacząc po górach, a podskakując po pagórkach."
+     "c": "1",
+     "v": 24,
+     "t": "A gdy go odstawiła, wzięła go ze sobą wraz z trzema cielcami, z jedną efą mąki i bukłakiem wina i przyprowadziła go do domu PANA w Szilo; a dziecko [było] małe."
     },
     {
-     "c": "2",
-     "v": 9,
-     "t": "Mój umiłowany podobny jest do sarny albo młodego jelenia. Oto stoi za naszym murem, zagląda przez okna, patrzy przez kraty."
+     "c": "1",
+     "v": 25,
+     "t": "I zabili cielca, i przyprowadzili dziecko do Heliego."
     },
     {
-     "c": "2",
-     "v": 10,
-     "t": "Mój umiłowany odezwał się i powiedział mi: Wstań, moja umiłowana, moja piękna, i chodź!"
+     "c": "1",
+     "v": 26,
+     "t": "A ona powiedziała: Proszę, mój panie! Jak żyje twoja dusza, mój panie, to ja [jestem] tą kobietą, która stała tu przy tobie, modląc się do PANA."
     },
     {
-     "c": "2",
-     "v": 11,
-     "t": "Oto bowiem minęła zima, deszcz ustał i przeszedł."
+     "c": "1",
+     "v": 27,
+     "t": "Prosiłam o to dziecko i PAN spełnił moją prośbę, którą zaniosłam do niego."
     },
     {
-     "c": "2",
-     "v": 12,
-     "t": "Kwiatki pokazały się na ziemi, nadszedł czas śpiewania i głos synogarlicy słychać w naszej ziemi."
-    },
-    {
-     "c": "2",
-     "v": 13,
-     "t": "Drzewo figowe już wypuściło swoje niedojrzałe figi, a kwitnąca winorośl wydaje swoją woń. Wstań, moja umiłowana, moja piękna, i chodź!"
-    },
-    {
-     "c": "2",
-     "v": 14,
-     "t": "Moja gołębico, [mieszkająca] w skalnych szczelinach, w stromych kryjówkach, ukaż mi swoją twarz, daj mi usłyszeć swój głos, gdyż twój głos jest słodki i twoja twarz piękna."
+     "c": "1",
+     "v": 28,
+     "t": "Dlatego też oddaję je PANU. Na wszystkie dni jego życia zostaje oddane PANU. I oddał tam pokłon PANU."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps 33",
-   "verses": [
-    {
-     "c": "33",
-     "v": 1,
-     "t": "Weselcie się w PANU, sprawiedliwi, [bo] prawym przystoi chwała."
-    },
-    {
-     "c": "33",
-     "v": 2,
-     "t": "Wysławiajcie PANA na harfie, śpiewajcie mu przy cytrze [i] z instrumentem o dziesięciu strunach."
-    },
-    {
-     "c": "33",
-     "v": 3,
-     "t": "Śpiewajcie mu nową pieśń, pięknie i głośno mu grajcie."
-    },
-    {
-     "c": "33",
-     "v": 4,
-     "t": "Słowo PANA bowiem [jest] prawe i wszystkie jego dzieła [są dokonane w] wierności."
-    },
-    {
-     "c": "33",
-     "v": 5,
-     "t": "On miłuje sprawiedliwość i sąd, pełna jest ziemia miłosierdzia PANA."
-    },
-    {
-     "c": "33",
-     "v": 6,
-     "t": "Słowem PANA zostały uczynione niebiosa i tchnieniem jego ust wszystkie ich zastępy."
-    },
-    {
-     "c": "33",
-     "v": 7,
-     "t": "On gromadzi wody morskie jak na stos i w skarbcach zbiera głębiny."
-    },
-    {
-     "c": "33",
-     "v": 8,
-     "t": "Niech cała ziemia boi się PANA, niech się go lękają wszyscy mieszkańcy świata."
-    },
-    {
-     "c": "33",
-     "v": 9,
-     "t": "On bowiem przemówił i stało się; on rozkazał i powstało."
-    },
-    {
-     "c": "33",
-     "v": 10,
-     "t": "PAN udaremnia zamiary narodów, niweczy zamysły ludów."
-    },
-    {
-     "c": "33",
-     "v": 11,
-     "t": "Zamiar PANA trwa na wieki, myśli jego serca z pokolenia na pokolenie."
-    },
-    {
-     "c": "33",
-     "v": 12,
-     "t": "Błogosławiony naród, którego Bogiem jest PAN; lud, który on wybrał sobie na dziedzictwo."
-    },
-    {
-     "c": "33",
-     "v": 13,
-     "t": "PAN patrzy z nieba, widzi wszystkich synów ludzkich."
-    },
-    {
-     "c": "33",
-     "v": 14,
-     "t": "Z miejsca, w którym przebywa, spogląda na wszystkich mieszkańców ziemi."
-    },
-    {
-     "c": "33",
-     "v": 15,
-     "t": "Ukształtował serce każdego z nich, przygląda się wszystkim ich czynom."
-    },
-    {
-     "c": "33",
-     "v": 16,
-     "t": "Nie wybawi króla liczne wojsko [ani] nie ocali wojownika wielka siła."
-    },
-    {
-     "c": "33",
-     "v": 17,
-     "t": "Koń jest zwodniczy w wybawieniu, nie ocali swą wielką siłą."
-    },
-    {
-     "c": "33",
-     "v": 18,
-     "t": "Oto oko PANA nad tymi, którzy się go boją, nad tymi, którzy ufają jego miłosierdziu;"
-    },
-    {
-     "c": "33",
-     "v": 19,
-     "t": "Aby ocalić od śmierci ich duszę i żywić ich w czasie głodu."
-    },
-    {
-     "c": "33",
-     "v": 20,
-     "t": "Nasza dusza oczekuje PANA, on [jest] naszą pomocą i tarczą."
-    },
-    {
-     "c": "33",
-     "v": 21,
-     "t": "W nim bowiem rozraduje się nasze serce, bo ufamy jego świętemu imieniu."
-    },
-    {
-     "c": "33",
-     "v": 22,
-     "t": "Niech będzie nad nami twoje miłosierdzie, PANIE, według pokładanej w tobie nadziei."
-    }
-   ],
-   "tr": "UBG"
+   "ref": "Ps: 1 Sm 2",
+   "verses": null,
+   "tr": null
   },
   {
    "label": "Ewangelia",
-   "ref": "Łk 1,39-45",
+   "ref": "Łk 1,46-56",
    "verses": [
     {
      "c": "1",
-     "v": 39,
-     "t": "W tych dniach Maria wstała i poszła z pośpiechem w góry do miasta w Judei."
+     "v": 46,
+     "t": "Wtedy Maria powiedziała: Wielbi moja dusza Pana;"
     },
     {
      "c": "1",
-     "v": 40,
-     "t": "Weszła do domu Zachariasza i pozdrowiła Elżbietę."
+     "v": 47,
+     "t": "I rozradował się mój duch w Bogu, moim Zbawicielu;"
     },
     {
      "c": "1",
-     "v": 41,
-     "t": "A gdy Elżbieta usłyszała pozdrowienie Marii, poruszyło się dziecko w jej łonie i Elżbieta została napełniona Duchem Świętym."
+     "v": 48,
+     "t": "Bo wejrzał na uniżenie swojej służebnicy. Oto bowiem wszystkie pokolenia będą mnie odtąd nazywać błogosławioną."
     },
     {
      "c": "1",
-     "v": 42,
-     "t": "I zawołała donośnym głosem: Błogosławiona jesteś między kobietami i błogosławiony jest owoc twego łona."
+     "v": 49,
+     "t": "Bo uczynił mi wielkie rzeczy ten, który jest mocny, i święte jest jego imię."
     },
     {
      "c": "1",
-     "v": 43,
-     "t": "A skądże mi to, że matka mego Pana przyszła do mnie?"
+     "v": 50,
+     "t": "A jego miłosierdzie z pokolenia na pokolenie nad tymi, którzy się go boją."
     },
     {
      "c": "1",
-     "v": 44,
-     "t": "Gdy bowiem głos twego pozdrowienia zabrzmiał w moich uszach, poruszyło się z radości dziecko w moim łonie."
+     "v": 51,
+     "t": "Okazał moc swoim ramieniem i rozproszył pysznych w myślach ich serc."
     },
     {
      "c": "1",
-     "v": 45,
-     "t": "A błogosławiona, która uwierzyła. Spełni się bowiem to, co zostało jej powiedziane przez Pana."
+     "v": 52,
+     "t": "Strącił mocarzy z tronów, a wywyższył pokornych."
+    },
+    {
+     "c": "1",
+     "v": 53,
+     "t": "Głodnych napełnił dobrami, a bogaczy odprawił z niczym."
+    },
+    {
+     "c": "1",
+     "v": 54,
+     "t": "Ujął się za Izraelem, swym sługą, pomny na [swoje] miłosierdzie;"
+    },
+    {
+     "c": "1",
+     "v": 55,
+     "t": "Jak mówił do naszych ojców, [do] Abrahama i jego potomstwa na wieki."
+    },
+    {
+     "c": "1",
+     "v": 56,
+     "t": "I została z nią Maria około trzech miesięcy, a potem wróciła do swego domu."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Zamiary Pana trwają na wieki, zamysły Jego serca przez pokolenia (Ps 33,11)",
+ "quote": "Pan daje śmierć i życie, wtrąca do otchłani i z niej wyprowadza (1Sm 2,6)",
  "saint_info": [
   {
-   "title": "Piotr Kanizjusz",
-   "text": "Piotr Kanizjusz, Piotr Kanizy, Peter Kanijs, właściwie Pieter de Hondt – święty Kościoła katolickiego, jezuicki teolog i kaznodzieja, doktor Kościoła.",
+   "title": "Franciszka Ksawera Cabrini",
+   "text": "Franciszka Ksawera Cabrini MSC, wł. Francesca Saverio Cabrini, Matka Cabrini – tercjarka franciszkańska, dziewica, zakonnica, pierwsza obywatelka amerykańska kanonizowana przez Kościół katolicki, święta.",
    "source": "Wikipedia, licencja CC BY-SA 4.0"
   }
  ]
