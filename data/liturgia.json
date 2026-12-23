@@ -1,119 +1,220 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "source": "https://liturgia.wiara.pl/",
  "day": "4. tydzień Adwentu",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętej Franciszki Cabrini (zał)"
+  "Świętej Wiktorii (dz m)"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "1 Sm 1,24-28",
+   "ref": "Ml 3,1-4.23-24",
    "verses": [
     {
-     "c": "1",
-     "v": 24,
-     "t": "A gdy go odstawiła, wzięła go ze sobą wraz z trzema cielcami, z jedną efą mąki i bukłakiem wina i przyprowadziła go do domu PANA w Szilo; a dziecko [było] małe."
+     "c": "3",
+     "v": 1,
+     "t": "Oto posyłam mego posłańca, który przygotuje drogę przed moim obliczem. I nagle przybędzie do swojej świątyni Pan, którego wy szukacie, Posłaniec przymierza, którego wy pragniecie. Oto przyjdzie, mówi PAN zastępów."
     },
     {
-     "c": "1",
-     "v": 25,
-     "t": "I zabili cielca, i przyprowadzili dziecko do Heliego."
+     "c": "3",
+     "v": 2,
+     "t": "Lecz któż będzie mógł znieść dzień jego przyjścia? I kto się ostanie, gdy on się ukaże? [Jest] bowiem jak ogień złotnika i jak mydło foluszników."
     },
     {
-     "c": "1",
-     "v": 26,
-     "t": "A ona powiedziała: Proszę, mój panie! Jak żyje twoja dusza, mój panie, to ja [jestem] tą kobietą, która stała tu przy tobie, modląc się do PANA."
+     "c": "3",
+     "v": 3,
+     "t": "I zasiądzie jako ten, kto roztapia i oczyszcza srebro: oczyści synów Lewiego, oczyści ich jak złoto i srebro i będą składać PANU ofiarę w sprawiedliwości."
     },
     {
-     "c": "1",
-     "v": 27,
-     "t": "Prosiłam o to dziecko i PAN spełnił moją prośbę, którą zaniosłam do niego."
-    },
-    {
-     "c": "1",
-     "v": 28,
-     "t": "Dlatego też oddaję je PANU. Na wszystkie dni jego życia zostaje oddane PANU. I oddał tam pokłon PANU."
+     "c": "3",
+     "v": 4,
+     "t": "Wtedy ofiara Judy i Jerozolimy będzie miła PANU, jak za dawnych dni i jak za lat minionych."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps: 1 Sm 2",
-   "verses": null,
-   "tr": null
+   "ref": "Ps 25",
+   "verses": [
+    {
+     "c": "25",
+     "v": 1,
+     "t": "Psalm Dawida. Do ciebie, PANIE, wznoszę moją duszę."
+    },
+    {
+     "c": "25",
+     "v": 2,
+     "t": "Mój Boże, tobie ufam, niech nie doznam wstydu; niech moi wrogowie nie tryumfują nade mną."
+    },
+    {
+     "c": "25",
+     "v": 3,
+     "t": "Zaprawdę nikt, kto ciebie oczekuje, nie dozna wstydu; zawstydzą się ci, którzy bez powodu popełniają nieprawość."
+    },
+    {
+     "c": "25",
+     "v": 4,
+     "t": "PANIE, daj mi poznać twe drogi, naucz mnie twoich ścieżek."
+    },
+    {
+     "c": "25",
+     "v": 5,
+     "t": "Prowadź mnie w twojej prawdzie i pouczaj mnie, bo ty jesteś Bogiem mego zbawienia; ciebie co dzień oczekuję."
+    },
+    {
+     "c": "25",
+     "v": 6,
+     "t": "Pamiętaj o swoim miłosierdziu, PANIE, i o twoich łaskach, które trwają od wieków."
+    },
+    {
+     "c": "25",
+     "v": 7,
+     "t": "I nie wspominaj grzechów mojej młodości i moich występków; pamiętaj o mnie według twego miłosierdzia, ze względu na twą dobroć, PANIE."
+    },
+    {
+     "c": "25",
+     "v": 8,
+     "t": "PAN [jest] dobry i prawy, dlatego grzeszników naucza drogi."
+    },
+    {
+     "c": "25",
+     "v": 9,
+     "t": "Poprowadzi pokornych w sprawiedliwości, pokornych nauczy swojej drogi."
+    },
+    {
+     "c": "25",
+     "v": 10,
+     "t": "Wszystkie ścieżki PANA [to] miłosierdzie i prawda dla tych, którzy strzegą jego przymierza i świadectwa."
+    },
+    {
+     "c": "25",
+     "v": 11,
+     "t": "PANIE, przez wzgląd na twoje imię przebacz moją nieprawość, bo jest wielka."
+    },
+    {
+     "c": "25",
+     "v": 12,
+     "t": "Który to człowiek, co się boi PANA? Nauczy go drogi, którą ma wybrać."
+    },
+    {
+     "c": "25",
+     "v": 13,
+     "t": "Jego dusza będzie trwać w szczęściu i jego potomstwo odziedziczy ziemię."
+    },
+    {
+     "c": "25",
+     "v": 14,
+     "t": "Tajemnica PANA jest objawiona tym, którzy się go boją, oznajmi im swoje przymierze."
+    },
+    {
+     "c": "25",
+     "v": 15,
+     "t": "Moje oczy nieustannie [patrzą] na PANA, bo on wyrwie z sidła moje nogi."
+    },
+    {
+     "c": "25",
+     "v": 16,
+     "t": "Zwróć się ku mnie i zmiłuj się nade mną, bo jestem nędzny i opuszczony."
+    },
+    {
+     "c": "25",
+     "v": 17,
+     "t": "Utrapienia mego serca rozmnożyły się, wyzwól mnie z moich udręczeń."
+    },
+    {
+     "c": "25",
+     "v": 18,
+     "t": "Spójrz na moje utrapienie i trud i przebacz wszystkie moje grzechy."
+    },
+    {
+     "c": "25",
+     "v": 19,
+     "t": "Popatrz, jak wielu jest moich wrogów i jak strasznie mnie nienawidzą."
+    },
+    {
+     "c": "25",
+     "v": 20,
+     "t": "Strzeż mojej duszy i ocal mnie, abym nie doznał wstydu; w tobie bowiem pokładam nadzieję."
+    },
+    {
+     "c": "25",
+     "v": 21,
+     "t": "Niech mnie strzegą uczciwość i prawość, bo ciebie oczekuję."
+    },
+    {
+     "c": "25",
+     "v": 22,
+     "t": "Boże, wybaw Izraela ze wszystkich jego udręczeń."
+    }
+   ],
+   "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Łk 1,46-56",
+   "ref": "Łk 1,57-66",
    "verses": [
     {
      "c": "1",
-     "v": 46,
-     "t": "Wtedy Maria powiedziała: Wielbi moja dusza Pana;"
+     "v": 57,
+     "t": "Dla Elżbiety zaś nadszedł czas porodu i urodziła syna."
     },
     {
      "c": "1",
-     "v": 47,
-     "t": "I rozradował się mój duch w Bogu, moim Zbawicielu;"
+     "v": 58,
+     "t": "A gdy jej sąsiedzi i krewni usłyszeli, że Pan okazał jej swoje wielkie miłosierdzie, cieszyli się razem z nią."
     },
     {
      "c": "1",
-     "v": 48,
-     "t": "Bo wejrzał na uniżenie swojej służebnicy. Oto bowiem wszystkie pokolenia będą mnie odtąd nazywać błogosławioną."
+     "v": 59,
+     "t": "A ósmego dnia przyszli, aby obrzezać dziecko, i [chcieli] nadać mu imię jego ojca, Zachariasza."
     },
     {
      "c": "1",
-     "v": 49,
-     "t": "Bo uczynił mi wielkie rzeczy ten, który jest mocny, i święte jest jego imię."
+     "v": 60,
+     "t": "Ale jego matka powiedziała: Nie tak, lecz będzie się nazywał Jan."
     },
     {
      "c": "1",
-     "v": 50,
-     "t": "A jego miłosierdzie z pokolenia na pokolenie nad tymi, którzy się go boją."
+     "v": 61,
+     "t": "I powiedzieli do niej: Nie ma nikogo w twoim rodzie, kogo by nazwano tym imieniem."
     },
     {
      "c": "1",
-     "v": 51,
-     "t": "Okazał moc swoim ramieniem i rozproszył pysznych w myślach ich serc."
+     "v": 62,
+     "t": "Pytali więc znakami jego ojca, jak chce go nazwać."
     },
     {
      "c": "1",
-     "v": 52,
-     "t": "Strącił mocarzy z tronów, a wywyższył pokornych."
+     "v": 63,
+     "t": "A on poprosił o tabliczkę i napisał: Jan jest jego imię. I dziwili się wszyscy."
     },
     {
      "c": "1",
-     "v": 53,
-     "t": "Głodnych napełnił dobrami, a bogaczy odprawił z niczym."
+     "v": 64,
+     "t": "Natychmiast otworzyły się jego usta i [rozwiązał się] jego język, i mówił, wielbiąc Boga."
     },
     {
      "c": "1",
-     "v": 54,
-     "t": "Ujął się za Izraelem, swym sługą, pomny na [swoje] miłosierdzie;"
+     "v": 65,
+     "t": "I padł strach na wszystkich ich sąsiadów, i po całej górskiej krainie judzkiej rozgłoszone zostały wszystkie te słowa."
     },
     {
      "c": "1",
-     "v": 55,
-     "t": "Jak mówił do naszych ojców, [do] Abrahama i jego potomstwa na wieki."
-    },
-    {
-     "c": "1",
-     "v": 56,
-     "t": "I została z nią Maria około trzech miesięcy, a potem wróciła do swego domu."
+     "v": 66,
+     "t": "Wszyscy zaś, którzy o tym słyszeli, brali to sobie do serca i mówili: Cóż to będzie za dziecko? I była z nim ręka Pańska."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Pan daje śmierć i życie, wtrąca do otchłani i z niej wyprowadza (1Sm 2,6)",
+ "quote": "Dobry jest Pan i łaskawy, dlatego wskazuje drogę grzesznikom (Ps 25,8)",
  "saint_info": [
   {
-   "title": "Franciszka Ksawera Cabrini",
-   "text": "Franciszka Ksawera Cabrini MSC, wł. Francesca Saverio Cabrini, Matka Cabrini – tercjarka franciszkańska, dziewica, zakonnica, pierwsza obywatelka amerykańska kanonizowana przez Kościół katolicki, święta.",
+   "title": "Wiktoria Gajosz",
+   "text": "Wiktoria Gajosz – polska lekkoatletka, sprinterka.\nUczęszczała do IV Liceum Ogólnokształcącego w Chełmie. Należała do klubu sportowego Tomasovia Tomaszów Lubelski.",
    "source": "Wikipedia, licencja CC BY-SA 4.0"
   }
  ]
