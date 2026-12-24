@@ -1,220 +1,425 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "source": "https://liturgia.wiara.pl/",
  "day": "4. tydzień Adwentu",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętej Wiktorii (dz m)"
+  "Świętych Adama i Ewy"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Ml 3,1-4.23-24",
+   "ref": "2 Sm 7,1-5.8b-12.14a.16",
    "verses": [
     {
-     "c": "3",
+     "c": "7",
      "v": 1,
-     "t": "Oto posyłam mego posłańca, który przygotuje drogę przed moim obliczem. I nagle przybędzie do swojej świątyni Pan, którego wy szukacie, Posłaniec przymierza, którego wy pragniecie. Oto przyjdzie, mówi PAN zastępów."
+     "t": "Gdy król zamieszkał w swoim domu, a PAN dał mu odpoczynek od wszystkich jego wrogów wokoło;"
     },
     {
-     "c": "3",
+     "c": "7",
      "v": 2,
-     "t": "Lecz któż będzie mógł znieść dzień jego przyjścia? I kto się ostanie, gdy on się ukaże? [Jest] bowiem jak ogień złotnika i jak mydło foluszników."
+     "t": "Król powiedział do proroka Natana: Zobacz, proszę, ja mieszkam w domu cedrowym, a arka Boga mieszka za zasłoną."
     },
     {
-     "c": "3",
+     "c": "7",
      "v": 3,
-     "t": "I zasiądzie jako ten, kto roztapia i oczyszcza srebro: oczyści synów Lewiego, oczyści ich jak złoto i srebro i będą składać PANU ofiarę w sprawiedliwości."
+     "t": "Wtedy Natan odpowiedział królowi: Idź i uczyń wszystko, co jest w twoim sercu, gdyż PAN jest z tobą."
     },
     {
-     "c": "3",
+     "c": "7",
      "v": 4,
-     "t": "Wtedy ofiara Judy i Jerozolimy będzie miła PANU, jak za dawnych dni i jak za lat minionych."
+     "t": "Lecz tej samej nocy doszło do Natana słowo PANA:"
+    },
+    {
+     "c": "7",
+     "v": 5,
+     "t": "Idź i powiedz mojemu słudze Dawidowi: Tak mówi PAN: Czy ty zbudujesz mi dom, abym w nim mieszkał?"
+    },
+    {
+     "c": "7",
+     "v": 8,
+     "t": "Teraz więc tak powiesz mojemu słudze Dawidowi: Tak mówi PAN zastępów: Wziąłem ciebie z owczarni, gdzie chodziłeś za owcami, abyś był wodzem nad moim ludem, nad Izraelem."
+    },
+    {
+     "c": "7",
+     "v": 9,
+     "t": "I byłem z tobą wszędzie, dokądkolwiek chodziłeś, wytraciłem przed tobą wszystkich twoich wrogów i uczyniłem twoje imię wielkim jak imię wielkich ludzi, którzy są na ziemi."
+    },
+    {
+     "c": "7",
+     "v": 10,
+     "t": "Ustanowię miejsce dla mojego ludu Izraela i zasadzę go [tam], by mógł mieszkać na swoim miejscu, i nie poruszy się więcej ani już nie będą go uciskać synowie nieprawości jak dawniej;"
+    },
+    {
+     "c": "7",
+     "v": 11,
+     "t": "Od czasu, kiedy ustanowiłem sędziów nad moim ludem Izraelem i dałem ci odpoczynek od wszystkich twoich wrogów. Tobie też PAN oznajmia, że zbuduje ci dom."
+    },
+    {
+     "c": "7",
+     "v": 12,
+     "t": "Gdy się dopełnią twoje dni i zaśniesz ze swoimi ojcami, wzbudzę po tobie twojego potomka, który wyjdzie z twego wnętrza, i umocnię jego królestwo."
+    },
+    {
+     "c": "7",
+     "v": 14,
+     "t": "Ja będę mu ojcem, a on będzie mi synem. Jeśli zgrzeszy, skarcę go rózgą ludzką i razami synów ludzkich."
+    },
+    {
+     "c": "7",
+     "v": 16,
+     "t": "I twój dom, i twoje królestwo będą utwierdzone na wieki przed tobą, a twój tron będzie trwał na wieki."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps 25",
+   "ref": "Ps 89",
    "verses": [
     {
-     "c": "25",
+     "c": "89",
      "v": 1,
-     "t": "Psalm Dawida. Do ciebie, PANIE, wznoszę moją duszę."
+     "t": "Pieśń pouczający Etana Ezrachity. Będę śpiewać o miłosierdziu PANA na wieki, swymi ustami będę głosił twoją wierność przez wszystkie pokolenia."
     },
     {
-     "c": "25",
+     "c": "89",
      "v": 2,
-     "t": "Mój Boże, tobie ufam, niech nie doznam wstydu; niech moi wrogowie nie tryumfują nade mną."
+     "t": "Powiedziałem bowiem: Miłosierdzie będzie budowane na wieki, na niebiosach utwierdziłeś swoją wierność."
     },
     {
-     "c": "25",
+     "c": "89",
      "v": 3,
-     "t": "Zaprawdę nikt, kto ciebie oczekuje, nie dozna wstydu; zawstydzą się ci, którzy bez powodu popełniają nieprawość."
+     "t": "Zawarłem przymierze z moim wybrańcem; przysiągłem Dawidowi, swemu słudze;"
     },
     {
-     "c": "25",
+     "c": "89",
      "v": 4,
-     "t": "PANIE, daj mi poznać twe drogi, naucz mnie twoich ścieżek."
+     "t": "Na wieki utwierdzę twoje potomstwo i zbuduję twój tron na wszystkie pokolenia. Sela."
     },
     {
-     "c": "25",
+     "c": "89",
      "v": 5,
-     "t": "Prowadź mnie w twojej prawdzie i pouczaj mnie, bo ty jesteś Bogiem mego zbawienia; ciebie co dzień oczekuję."
+     "t": "PANIE, niebiosa wysławiają twoje cuda i twoją wierność w zgromadzeniu świętych."
     },
     {
-     "c": "25",
+     "c": "89",
      "v": 6,
-     "t": "Pamiętaj o swoim miłosierdziu, PANIE, i o twoich łaskach, które trwają od wieków."
+     "t": "Któż bowiem na niebie może się równać z PANEM? [Kto] pośród synów mocarzy jest podobny do PANA?"
     },
     {
-     "c": "25",
+     "c": "89",
      "v": 7,
-     "t": "I nie wspominaj grzechów mojej młodości i moich występków; pamiętaj o mnie według twego miłosierdzia, ze względu na twą dobroć, PANIE."
+     "t": "Bóg jest straszliwy w zgromadzeniu świętych i budzi grozę wśród wszystkich, [którzy są] wokół niego."
     },
     {
-     "c": "25",
+     "c": "89",
      "v": 8,
-     "t": "PAN [jest] dobry i prawy, dlatego grzeszników naucza drogi."
+     "t": "PANIE, Boże zastępów, któż [jest] jak ty, PAN mocny? Twoja wierność bowiem cię otacza."
     },
     {
-     "c": "25",
+     "c": "89",
      "v": 9,
-     "t": "Poprowadzi pokornych w sprawiedliwości, pokornych nauczy swojej drogi."
+     "t": "Ty panujesz nad wzburzonym morzem; gdy się podnoszą jego fale, ty je poskramiasz."
     },
     {
-     "c": "25",
+     "c": "89",
      "v": 10,
-     "t": "Wszystkie ścieżki PANA [to] miłosierdzie i prawda dla tych, którzy strzegą jego przymierza i świadectwa."
+     "t": "Ty zmiażdżyłeś Rahaba jak rannego, mocą twego ramienia rozproszyłeś swoich wrogów."
     },
     {
-     "c": "25",
+     "c": "89",
      "v": 11,
-     "t": "PANIE, przez wzgląd na twoje imię przebacz moją nieprawość, bo jest wielka."
+     "t": "Twoje [są] niebiosa, twoja też ziemia; ty ugruntowałeś świat i wszystko, co go napełnia."
     },
     {
-     "c": "25",
+     "c": "89",
      "v": 12,
-     "t": "Który to człowiek, co się boi PANA? Nauczy go drogi, którą ma wybrać."
+     "t": "Ty stworzyłeś północ i południe; Tabor i Hermon śpiewają o twoim imieniu."
     },
     {
-     "c": "25",
+     "c": "89",
      "v": 13,
-     "t": "Jego dusza będzie trwać w szczęściu i jego potomstwo odziedziczy ziemię."
+     "t": "Twoje ramię jest mocne, twoja ręka potężna, a twoja prawica wzniesiona."
     },
     {
-     "c": "25",
+     "c": "89",
      "v": 14,
-     "t": "Tajemnica PANA jest objawiona tym, którzy się go boją, oznajmi im swoje przymierze."
+     "t": "Sprawiedliwość i sąd są podstawą twego tronu, miłosierdzie i prawda idą przed twoim obliczem."
     },
     {
-     "c": "25",
+     "c": "89",
      "v": 15,
-     "t": "Moje oczy nieustannie [patrzą] na PANA, bo on wyrwie z sidła moje nogi."
+     "t": "Błogosławiony lud, który zna okrzyk radości; będzie chodzić w świetle twego oblicza, PANIE."
     },
     {
-     "c": "25",
+     "c": "89",
      "v": 16,
-     "t": "Zwróć się ku mnie i zmiłuj się nade mną, bo jestem nędzny i opuszczony."
+     "t": "W twoim imieniu będą się weselić każdego dnia, a w twojej sprawiedliwości będą wywyższeni."
     },
     {
-     "c": "25",
+     "c": "89",
      "v": 17,
-     "t": "Utrapienia mego serca rozmnożyły się, wyzwól mnie z moich udręczeń."
+     "t": "Ty bowiem jesteś chwałą ich mocy i z twojej woli nasz róg będzie wzniesiony."
     },
     {
-     "c": "25",
+     "c": "89",
      "v": 18,
-     "t": "Spójrz na moje utrapienie i trud i przebacz wszystkie moje grzechy."
+     "t": "Bo PAN jest naszą tarczą, a Święty Izraela naszym królem."
     },
     {
-     "c": "25",
+     "c": "89",
      "v": 19,
-     "t": "Popatrz, jak wielu jest moich wrogów i jak strasznie mnie nienawidzą."
+     "t": "Powiedziałeś wtedy w widzeniu do twego świętego: Udzieliłem pomocy mocarzowi, wywyższyłem wybranego z ludu."
     },
     {
-     "c": "25",
+     "c": "89",
      "v": 20,
-     "t": "Strzeż mojej duszy i ocal mnie, abym nie doznał wstydu; w tobie bowiem pokładam nadzieję."
+     "t": "Znalazłem Dawida, mego sługę, namaściłem go swoim świętym olejem."
     },
     {
-     "c": "25",
+     "c": "89",
      "v": 21,
-     "t": "Niech mnie strzegą uczciwość i prawość, bo ciebie oczekuję."
+     "t": "Moja ręka będzie przy nim i wzmocni go moje ramię."
     },
     {
-     "c": "25",
+     "c": "89",
      "v": 22,
-     "t": "Boże, wybaw Izraela ze wszystkich jego udręczeń."
+     "t": "Nie będzie uciskany przez wroga, a syn nieprawości go nie pognębi."
+    },
+    {
+     "c": "89",
+     "v": 23,
+     "t": "Zetrę na jego oczach jego przeciwników, a tych, którzy go nienawidzą, powalę."
+    },
+    {
+     "c": "89",
+     "v": 24,
+     "t": "Ponadto moja prawda i miłosierdzie będą z nim, a w moim imieniu jego róg będzie wzniesiony."
+    },
+    {
+     "c": "89",
+     "v": 25,
+     "t": "I położę na morzu jego rękę i na rzekach jego prawicę."
+    },
+    {
+     "c": "89",
+     "v": 26,
+     "t": "On zawoła: Ty jesteś moim ojcem, moim Bogiem i skałą mego zbawienia."
+    },
+    {
+     "c": "89",
+     "v": 27,
+     "t": "Ja też uczynię go pierworodnym [i] najwyższym wśród królów ziemi."
+    },
+    {
+     "c": "89",
+     "v": 28,
+     "t": "Na wieki zachowam dla niego swoje miłosierdzie, a moje przymierze z nim będzie trwałe."
+    },
+    {
+     "c": "89",
+     "v": 29,
+     "t": "Jego potomstwo utrwalę na wieki, a jego tron – jak dni niebios."
+    },
+    {
+     "c": "89",
+     "v": 30,
+     "t": "Ale jeśli jego synowie porzucą moje prawo i nie będą postępowali według moich nakazów;"
+    },
+    {
+     "c": "89",
+     "v": 31,
+     "t": "Jeśli moje ustawy znieważą, a moich przykazań nie będą przestrzegać;"
+    },
+    {
+     "c": "89",
+     "v": 32,
+     "t": "Wtedy ukarzę rózgą ich przestępstwo, a ich nieprawość biczami."
+    },
+    {
+     "c": "89",
+     "v": 33,
+     "t": "Ale nie odbiorę mu mojego miłosierdzia ani nie zawiodę w mojej wierności."
+    },
+    {
+     "c": "89",
+     "v": 34,
+     "t": "Nie złamię mego przymierza ani nie zmienię tego, co wyszło z moich ust."
+    },
+    {
+     "c": "89",
+     "v": 35,
+     "t": "Raz przysiągłem na moją świętość, że nie skłamię Dawidowi."
+    },
+    {
+     "c": "89",
+     "v": 36,
+     "t": "Jego potomstwo będzie trwać na wieki, a jego tron jak słońce przede mną;"
+    },
+    {
+     "c": "89",
+     "v": 37,
+     "t": "Jak księżyc będzie utwierdzone na wieki i [jak] wierny świadek na niebie. Sela."
+    },
+    {
+     "c": "89",
+     "v": 38,
+     "t": "A jednak odrzuciłeś [go] i wzgardziłeś nim, rozgniewałeś się na twego pomazańca."
+    },
+    {
+     "c": "89",
+     "v": 39,
+     "t": "Zerwałeś przymierze z twoim sługą, strąciłeś na ziemię jego koronę."
+    },
+    {
+     "c": "89",
+     "v": 40,
+     "t": "Zburzyłeś wszystkie jego płoty i rozwaliłeś jego baszty."
+    },
+    {
+     "c": "89",
+     "v": 41,
+     "t": "Grabią go wszyscy, którzy przechodzą drogą; stał się pośmiewiskiem dla swoich sąsiadów."
+    },
+    {
+     "c": "89",
+     "v": 42,
+     "t": "Podniosłeś prawicę jego przeciwników, sprawiłeś radość wszystkim jego wrogom."
+    },
+    {
+     "c": "89",
+     "v": 43,
+     "t": "Stępiłeś też ostrze jego miecza i nie wsparłeś go w walce."
+    },
+    {
+     "c": "89",
+     "v": 44,
+     "t": "Położyłeś koniec jego chwale, a jego tron obaliłeś na ziemię."
+    },
+    {
+     "c": "89",
+     "v": 45,
+     "t": "Skróciłeś dni jego młodości, okryłeś go hańbą. Sela."
+    },
+    {
+     "c": "89",
+     "v": 46,
+     "t": "Jak długo, PANIE? Czy wiecznie będziesz się ukrywał? Czy twoja zapalczywość będzie płonąć jak ogień?"
+    },
+    {
+     "c": "89",
+     "v": 47,
+     "t": "Pamiętaj, jak krótkie jest moje życie; czy na próżno stworzyłeś wszystkich synów ludzkich?"
+    },
+    {
+     "c": "89",
+     "v": 48,
+     "t": "Któż z ludzi może żyć i nie ujrzeć śmierci? [Któż] wyrwie swą duszę z mocy grobu? Sela."
+    },
+    {
+     "c": "89",
+     "v": 49,
+     "t": "Gdzie są, o Panie, twoje dawne łaski, [które] przysiągłeś Dawidowi w swej prawdzie?"
+    },
+    {
+     "c": "89",
+     "v": 50,
+     "t": "Pamiętaj, Panie, o zniewadze twoich sług; [o tym], że noszę w swym zanadrzu [wzgardę] wszystkich możnych narodów;"
+    },
+    {
+     "c": "89",
+     "v": 51,
+     "t": "Którą twoi wrogowie znieważają, PANIE, którą znieważają ścieżki twego pomazańca."
+    },
+    {
+     "c": "89",
+     "v": 52,
+     "t": "Błogosławiony [niech będzie] PAN na wieki. Amen, amen."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Łk 1,57-66",
+   "ref": "Łk 1,67-79",
    "verses": [
     {
      "c": "1",
-     "v": 57,
-     "t": "Dla Elżbiety zaś nadszedł czas porodu i urodziła syna."
+     "v": 67,
+     "t": "A Zachariasz, jego ojciec, będąc napełniony Duchem Świętym, prorokował:"
     },
     {
      "c": "1",
-     "v": 58,
-     "t": "A gdy jej sąsiedzi i krewni usłyszeli, że Pan okazał jej swoje wielkie miłosierdzie, cieszyli się razem z nią."
+     "v": 68,
+     "t": "Błogosławiony niech będzie Pan, Bóg Izraela, bo nawiedził i odkupił swój lud;"
     },
     {
      "c": "1",
-     "v": 59,
-     "t": "A ósmego dnia przyszli, aby obrzezać dziecko, i [chcieli] nadać mu imię jego ojca, Zachariasza."
+     "v": 69,
+     "t": "I wzbudził nam róg zbawienia w domu Dawida, swego sługi;"
     },
     {
      "c": "1",
-     "v": 60,
-     "t": "Ale jego matka powiedziała: Nie tak, lecz będzie się nazywał Jan."
+     "v": 70,
+     "t": "Jak mówił przez usta swoich świętych proroków, którzy byli od wieków;"
     },
     {
      "c": "1",
-     "v": 61,
-     "t": "I powiedzieli do niej: Nie ma nikogo w twoim rodzie, kogo by nazwano tym imieniem."
+     "v": 71,
+     "t": "[Że nas] wybawi od naszych nieprzyjaciół i z ręki wszystkich, którzy nas nienawidzą;"
     },
     {
      "c": "1",
-     "v": 62,
-     "t": "Pytali więc znakami jego ojca, jak chce go nazwać."
+     "v": 72,
+     "t": "Aby okazać miłosierdzie naszym ojcom i przypomnieć swoje święte przymierze;"
     },
     {
      "c": "1",
-     "v": 63,
-     "t": "A on poprosił o tabliczkę i napisał: Jan jest jego imię. I dziwili się wszyscy."
+     "v": 73,
+     "t": "I przysięgę, którą złożył Abrahamowi, naszemu ojcu;"
     },
     {
      "c": "1",
-     "v": 64,
-     "t": "Natychmiast otworzyły się jego usta i [rozwiązał się] jego język, i mówił, wielbiąc Boga."
+     "v": 74,
+     "t": "Że nam da, [abyśmy] mu służyli bez lęku, wybawieni z ręki naszych nieprzyjaciół;"
     },
     {
      "c": "1",
-     "v": 65,
-     "t": "I padł strach na wszystkich ich sąsiadów, i po całej górskiej krainie judzkiej rozgłoszone zostały wszystkie te słowa."
+     "v": 75,
+     "t": "W świętości i sprawiedliwości przed nim po wszystkie dni naszego życia."
     },
     {
      "c": "1",
-     "v": 66,
-     "t": "Wszyscy zaś, którzy o tym słyszeli, brali to sobie do serca i mówili: Cóż to będzie za dziecko? I była z nim ręka Pańska."
+     "v": 76,
+     "t": "A ty, dziecko, będziesz nazwane prorokiem Najwyższego, bo pójdziesz przed obliczem Pana, aby przygotować jego drogi;"
+    },
+    {
+     "c": "1",
+     "v": 77,
+     "t": "I żeby jego ludowi dać poznać zbawienie przez przebaczenie mu grzechów;"
+    },
+    {
+     "c": "1",
+     "v": 78,
+     "t": "Dzięki serdecznemu miłosierdziu naszego Boga, przez które nawiedził nas wschód [słońca] z wysoka;"
+    },
+    {
+     "c": "1",
+     "v": 79,
+     "t": "Aby oświecić siedzących w ciemności i w cieniu śmierci, aby skierować nasze kroki na drogę pokoju."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Dobry jest Pan i łaskawy, dlatego wskazuje drogę grzesznikom (Ps 25,8)",
+ "quote": "Dzięki serdecznej litości naszego Boga,z jaką nas nawiedzi z wysoka Wschodzące Słońce (Łk 1,78)",
  "saint_info": [
   {
-   "title": "Wiktoria (królowa Wielkiej Brytanii)",
-   "text": "Wiktoria, właśc. Aleksandryna Wiktoria, ang. Alexandrina Victoria – królowa Zjednoczonego Królestwa Wielkiej Brytanii i Irlandii przez 63 lata (od 20 czerwca 1837).",
+   "title": "Stworzenie Adama",
+   "text": "Stworzenie Adama (także Stworzenie człowieka) – fresk autorstwa Michała Anioła znajdujący się na sklepieniu Kaplicy Sykstyńskiej w Watykanie. Znajduje się w środkowym pasie kompozycji, ukazujących sceny z Księgi Rodzaju. Wraz ze Stworzeniem Ewy i Wygnaniem z Raju tworzy trylogię, ukazującą historię pierwszego mężczyzny i pierwszej kobiety. Choć Stworzenie Adama jest czwartym freskiem w kolejności chronologicznej, same sceny z Księgi Rodzaju nie zostały namalowane w takiej kolejności. Stworzenie Adama stanowi zamknięcie triady ukazującej historię Adama i Ewy.",
    "source": "Wikipedia, licencja CC BY-SA 4.0"
   }
  ]
