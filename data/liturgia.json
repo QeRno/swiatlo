@@ -1,233 +1,240 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "source": "https://liturgia.wiara.pl/",
- "day": "Narodzenie Pańskie",
+ "day": "Oktawa Narodzenia Pańskiego",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "(uroczystość)",
-  "Świętego Piotra Czcigodnego (o)"
+  "Świętego Szczepana, pierwszego męczennika (święto)"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Iz 52,7-10",
+   "ref": "Dz 6,8-10;7,54-60",
    "verses": [
     {
-     "c": "52",
-     "v": 7,
-     "t": "O jak piękne są na górach nogi tego, kto zwiastuje dobre wieści i ogłasza pokój; tego, kto zwiastuje dobro i ogłasza zbawienie, kto mówi do Syjonu: Twój Bóg króluje!"
-    },
-    {
-     "c": "52",
+     "c": "6",
      "v": 8,
-     "t": "Twoi stróże podnoszą głos, tym głosem wspólnie wznoszą okrzyki, bo oko w oko ujrzą, jak PAN przywróci Syjon."
+     "t": "A Szczepan, pełen wiary i mocy, czynił cuda i wielkie znaki wśród ludzi."
     },
     {
-     "c": "52",
+     "c": "6",
      "v": 9,
-     "t": "Wykrzykujcie i śpiewajcie razem, ruiny Jerozolimy! PAN bowiem pocieszył swój lud, odkupił Jerozolimę."
+     "t": "Wtedy niektórzy z synagogi zwanej [synagogą] Libertynów i Cyrenejczyków, i Aleksandryjczyków oraz tych, którzy pochodzili z Cylicji i Azji, wystąpili do rozprawy ze Szczepanem."
     },
     {
-     "c": "52",
+     "c": "6",
      "v": 10,
-     "t": "PAN obnażył swoje święte ramię na oczach wszystkich narodów i wszystkie krańce ziemi zobaczą zbawienie naszego Boga."
+     "t": "Lecz nie mogli sprostać mądrości i duchowi, z którym mówił."
+    },
+    {
+     "c": "7",
+     "v": 54,
+     "t": "Gdy to usłyszeli, wpadli w gniew i zgrzytali na niego zębami."
+    },
+    {
+     "c": "7",
+     "v": 55,
+     "t": "A on, pełen Ducha Świętego, patrzył uważnie w niebo i ujrzał chwałę Boga i Jezusa stojącego po prawicy Boga."
+    },
+    {
+     "c": "7",
+     "v": 56,
+     "t": "I powiedział: Oto widzę niebiosa otwarte i Syna Człowieczego stojącego po prawicy Boga."
+    },
+    {
+     "c": "7",
+     "v": 57,
+     "t": "A [oni] podnieśli wielki krzyk, zatkali sobie uszy i jednomyślnie się na niego rzucili."
+    },
+    {
+     "c": "7",
+     "v": 58,
+     "t": "Wyrzucili go poza miasto i kamienowali, a świadkowie złożyli swoje szaty u stóp młodzieńca zwanego Saulem."
+    },
+    {
+     "c": "7",
+     "v": 59,
+     "t": "Tak kamienowali Szczepana, modlącego się tymi słowy: Panie Jezu, przyjmij mojego ducha."
+    },
+    {
+     "c": "7",
+     "v": 60,
+     "t": "A upadłszy na kolana, zawołał donośnym głosem: Panie, nie poczytaj im tego za grzech. A gdy to powiedział, zasnął."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps 98",
+   "ref": "Ps 31",
    "verses": [
     {
-     "c": "98",
+     "c": "31",
      "v": 1,
-     "t": "Psalm. Śpiewajcie PANU nową pieśń, bo cudownych rzeczy dokonał, jego prawica i święte ramię przyniosły mu zwycięstwo."
+     "t": "Przewodnikowi chóru. Psalm Dawida. W tobie, PANIE, pokładam nadzieję, niech nigdy nie doznam wstydu, wyzwól mnie w swojej sprawiedliwości."
     },
     {
-     "c": "98",
+     "c": "31",
      "v": 2,
-     "t": "PAN objawił swoje zbawienie, okazał swoją sprawiedliwość na oczach pogan."
+     "t": "Nakłoń ku mnie swego ucha, czym prędzej mnie ocal; bądź mi mocną skałą, domem obronnym, abyś mnie wybawił."
     },
     {
-     "c": "98",
+     "c": "31",
      "v": 3,
-     "t": "Pamiętał o swoim miłosierdziu i swojej prawdzie wobec domu Izraela; wszystkie krańce ziemi ujrzały zbawienie naszego Boga."
+     "t": "Ty bowiem jesteś moją skałą i twierdzą; dlatego przez wzgląd na twoje imię kieruj mnie i prowadź."
     },
     {
-     "c": "98",
+     "c": "31",
      "v": 4,
-     "t": "[Radośnie] wykrzykuj PANU, cała ziemio; wykrzykujcie, weselcie się i śpiewajcie."
+     "t": "Wyciągnij mnie z sieci, którą zastawili na mnie, bo ty jesteś moją siłą."
     },
     {
-     "c": "98",
+     "c": "31",
      "v": 5,
-     "t": "Grajcie PANU na harfie, na harfie, przy słowach pieśni."
+     "t": "W twoje ręce powierzam mego ducha; odkupiłeś mnie, PANIE, Boże wierny."
     },
     {
-     "c": "98",
+     "c": "31",
      "v": 6,
-     "t": "Przy trąbach i dźwięku kornetów wykrzykujcie [radośnie] przed PANEM, Królem."
+     "t": "Nienawidzę tych, którzy zważają na próżne marności, bo ja w PANU pokładam nadzieję."
     },
     {
-     "c": "98",
+     "c": "31",
      "v": 7,
-     "t": "Niech zaszumi morze i to, co w nim jest, świat i jego mieszkańcy."
+     "t": "Będę się radował i weselił w twoim miłosierdziu, bo wejrzałeś na moje utrapienie [i] poznałeś udręki mojej duszy;"
     },
     {
-     "c": "98",
+     "c": "31",
      "v": 8,
-     "t": "Niech rzeki klaszczą w dłonie, niech góry radują się wspólnie;"
+     "t": "I nie wydałeś mnie w ręce wroga, postawiłeś moje nogi na miejscu przestronnym."
     },
     {
-     "c": "98",
+     "c": "31",
      "v": 9,
-     "t": "Przed PANEM, bo przychodzi, by sądzić ziemię. Będzie sądził świat sprawiedliwie i narody według słuszności."
-    }
-   ],
-   "tr": "UBG"
-  },
-  {
-   "label": "Drugie czytanie",
-   "ref": "Hbr 1,1-6",
-   "verses": [
-    {
-     "c": "1",
-     "v": 1,
-     "t": "Bóg, który wielokrotnie i na różne sposoby przemawiał niegdyś do ojców przez proroków;"
+     "t": "Zmiłuj się nade mną, PANIE, bo jestem uciśniony, od żałości osłabły moje oczy, [a także] moja dusza i moje wnętrzności."
     },
     {
-     "c": "1",
-     "v": 2,
-     "t": "W tych ostatecznych dniach przemówił do nas przez [swego] Syna, którego ustanowił dziedzicem wszystkiego, przez którego też stworzył światy;"
+     "c": "31",
+     "v": 10,
+     "t": "W bólu bowiem upływa moje życie, a moje lata na wzdychaniu; moja siła osłabła z powodu mej nieprawości, a moje kości wyschły."
     },
     {
-     "c": "1",
-     "v": 3,
-     "t": "Który, będąc blaskiem [jego] chwały i wyrazem jego istoty i podtrzymując wszystko słowem swojej mocy, dokonawszy oczyszczenia z naszych grzechów przez samego siebie, zasiadł po prawicy Majestatu na wysokościach;"
+     "c": "31",
+     "v": 11,
+     "t": "Stałem się pośmiewiskiem dla wszystkich moich wrogów, zwłaszcza dla moich sąsiadów, i postrachem dla znajomych; ci, którzy mnie widzą na dworze, uciekają przede mną."
     },
     {
-     "c": "1",
-     "v": 4,
-     "t": "I stał się o tyle wyższy od aniołów, o ile znamienitsze od nich odziedziczył imię."
+     "c": "31",
+     "v": 12,
+     "t": "Zapomniano o mnie jak o umarłym, stałem się jak rozbite naczynie."
     },
     {
-     "c": "1",
-     "v": 5,
-     "t": "Do którego bowiem z aniołów powiedział kiedykolwiek: Ty jesteś moim Synem, ja ciebie dziś zrodziłem? I znowu: Ja będę mu Ojcem, a on będzie mi Synem?"
+     "c": "31",
+     "v": 13,
+     "t": "Słyszę bowiem oszczerstwa wielu; strach [czai się] zewsząd; gdy wspólnie naradzają się przeciwko mnie, spiskują, jak odebrać mi życie."
     },
     {
-     "c": "1",
-     "v": 6,
-     "t": "I znowu, gdy wprowadza pierworodnego na świat, mówi: Niech mu oddają pokłon wszyscy aniołowie Boga."
+     "c": "31",
+     "v": 14,
+     "t": "Ale ja zaufałem tobie, PANIE; powiedziałem: Ty jesteś moim Bogiem."
+    },
+    {
+     "c": "31",
+     "v": 15,
+     "t": "Mój czas [jest] w twoich rękach, ocal mnie z ręki moich nieprzyjaciół i od tych, którzy mnie prześladują."
+    },
+    {
+     "c": "31",
+     "v": 16,
+     "t": "Rozjaśnij swe oblicze nad twoim sługą, wybaw mnie w twoim miłosierdziu."
+    },
+    {
+     "c": "31",
+     "v": 17,
+     "t": "PANIE, niech nie doznam wstydu, skoro cię wzywam; niech niegodziwi się wstydzą i zamilkną w grobie."
+    },
+    {
+     "c": "31",
+     "v": 18,
+     "t": "Niech zaniemówią wargi kłamliwe, które w pysze i pogardzie mówią krzywdzące [słowa] przeciwko sprawiedliwemu."
+    },
+    {
+     "c": "31",
+     "v": 19,
+     "t": "Jakże wielka [jest] twoja dobroć, którą zachowujesz dla bojących się ciebie i okazujesz tym, co ufają tobie wobec synów ludzkich!"
+    },
+    {
+     "c": "31",
+     "v": 20,
+     "t": "Ukryjesz ich pod osłoną twojej obecności przed pychą człowieka, ochronisz ich w namiocie przed kłótliwymi językami."
+    },
+    {
+     "c": "31",
+     "v": 21,
+     "t": "Błogosławiony [niech będzie] PAN, bo okazał mi swą cudowną łaskę w mieście warownym."
+    },
+    {
+     "c": "31",
+     "v": 22,
+     "t": "Powiedziałem w pośpiechu: Odrzuciłeś mnie sprzed twych oczu; lecz ty wysłuchałeś głosu mego błagania, gdy wołałem do ciebie."
+    },
+    {
+     "c": "31",
+     "v": 23,
+     "t": "Miłujcie PANA, wszyscy jego święci, [bo] PAN strzeże wiernych, a postępującym wyniośle odpłaca z nawiązką."
+    },
+    {
+     "c": "31",
+     "v": 24,
+     "t": "Bądźcie dzielni, wszyscy, którzy pokładacie nadzieję w PANU, a [on] umocni wasze serca."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "J 1,1-18",
+   "ref": "Mt 10,17-22",
    "verses": [
     {
-     "c": "1",
-     "v": 1,
-     "t": "Na początku było Słowo, a Słowo było u Boga i Bogiem było Słowo."
-    },
-    {
-     "c": "1",
-     "v": 2,
-     "t": "Ono było na początku u Boga."
-    },
-    {
-     "c": "1",
-     "v": 3,
-     "t": "Wszystko przez nie się stało, a bez niego nic się nie stało, co się stało."
-    },
-    {
-     "c": "1",
-     "v": 4,
-     "t": "W nim było życie, a życie było światłością ludzi."
-    },
-    {
-     "c": "1",
-     "v": 5,
-     "t": "A ta światłość świeci w ciemności, ale ciemność jej nie ogarnęła."
-    },
-    {
-     "c": "1",
-     "v": 6,
-     "t": "Był człowiek posłany od Boga, któremu na imię było Jan."
-    },
-    {
-     "c": "1",
-     "v": 7,
-     "t": "Przyszedł on na świadectwo, aby świadczyć o tej światłości, by wszyscy przez niego uwierzyli."
-    },
-    {
-     "c": "1",
-     "v": 8,
-     "t": "Nie był on tą światłością, ale [przyszedł], aby świadczyć o tej światłości."
-    },
-    {
-     "c": "1",
-     "v": 9,
-     "t": "[Ten] był tą prawdziwą światłością, która oświeca każdego człowieka przychodzącego na świat."
-    },
-    {
-     "c": "1",
-     "v": 10,
-     "t": "Był na świecie, a świat został przez niego stworzony, ale świat go nie poznał."
-    },
-    {
-     "c": "1",
-     "v": 11,
-     "t": "Do swej własności przyszedł, ale swoi go nie przyjęli."
-    },
-    {
-     "c": "1",
-     "v": 12,
-     "t": "Lecz wszystkim tym, którzy go przyjęli, dał moc, aby się stali synami Bożymi, [to jest] tym, którzy wierzą w jego imię;"
-    },
-    {
-     "c": "1",
-     "v": 13,
-     "t": "Którzy są narodzeni nie z krwi ani z woli ciała, ani z woli mężczyzny, ale z Boga."
-    },
-    {
-     "c": "1",
-     "v": 14,
-     "t": "A to Słowo stało się ciałem i mieszkało wśród nas (i widzieliśmy jego chwałę, chwałę jako jednorodzonego od Ojca), pełne łaski i prawdy."
-    },
-    {
-     "c": "1",
-     "v": 15,
-     "t": "Jan świadczył o nim i wołał: To był ten, o którym mówiłem: Ten, który po mnie przychodzi, uprzedził mnie, bo wcześniej był niż ja."
-    },
-    {
-     "c": "1",
-     "v": 16,
-     "t": "A z jego pełni my wszyscy otrzymaliśmy i łaskę za łaskę."
-    },
-    {
-     "c": "1",
+     "c": "10",
      "v": 17,
-     "t": "Prawo bowiem zostało dane przez Mojżesza, [a] łaska i prawda przyszły przez Jezusa Chrystusa."
+     "t": "I strzeżcie się ludzi. Będą was bowiem wydawać radom i będą was biczować w swoich synagogach."
     },
     {
-     "c": "1",
+     "c": "10",
      "v": 18,
-     "t": "Boga nikt nigdy nie widział. Jednorodzony Syn, który jest w łonie Ojca, on [nam o nim] opowiedział."
+     "t": "Także przed namiestników i przed królów będą was prowadzić z mego powodu, na świadectwo [przeciwko] nim i poganom."
+    },
+    {
+     "c": "10",
+     "v": 19,
+     "t": "Ale gdy was wydadzą, nie martwcie się, jak i co macie mówić. Będzie wam bowiem dane w tej godzinie, co macie mówić."
+    },
+    {
+     "c": "10",
+     "v": 20,
+     "t": "Bo nie wy mówicie, ale Duch waszego Ojca mówi w was."
+    },
+    {
+     "c": "10",
+     "v": 21,
+     "t": "I wyda na śmierć brat brata, a ojciec syna. Dzieci powstaną przeciwko rodzicom i spowodują ich śmierć."
+    },
+    {
+     "c": "10",
+     "v": 22,
+     "t": "I będziecie znienawidzeni przez wszystkich z powodu mego imienia. Lecz kto wytrwa do końca, będzie zbawiony."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Chwała Bogu na wysokościach, a na ziemi pokój ludziom, w których sobie upodobał (Łk 2,14)",
+ "quote": "Będziecie w nienawiści u wszystkich z powodu mego imienia. Lecz kto wytrwa do końca, ten będzie zbawiony (Mt 10,22)",
  "saint_info": [
   {
-   "title": "Piotr (imię)",
-   "text": "Piotr – imię męskie pochodzenia grecko-łacińskiego. Wywodzi się od przydomku apostoła Szymona, nadanego mu przez Jezusa Chrystusa: gr. Πέτρος (petros) – „kamień, głaz”, przejęte jako łac. Petrus i do polskiego bezpośrednio z łaciny. W Nowym Testamencie wymieniane w wersetach Mt 16,18 i J 1,42.",
+   "title": "Święty Szczepan",
+   "text": "Święty Szczepan, Stefan (gr. Στέφανος, stephanos – korona, wieniec, cs. Стефан Первомученик) – święty katolicki oraz apostoł Kościoła prawosławnego, zwany pierwszym męczennikiem (gr. Πρωτομάρτυρας). Święty ten wymieniany jest w Modlitwie Eucharystycznej (Communicantes) Kanonu rzymskiego.",
    "source": "Wikipedia, licencja CC BY-SA 4.0"
   }
  ]
