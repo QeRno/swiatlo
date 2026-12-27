@@ -1,241 +1,392 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "source": "https://liturgia.wiara.pl/",
  "day": "Oktawa Narodzenia Pańskiego",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętego Szczepana, pierwszego męczennika (święto)"
+  "Niedziela Świętej Rodziny (święto)",
+  "Świętego Jana Apostoła"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Dz 6,8-10;7,54-60",
+   "ref": "Rdz 15, 1-6.21,1-3",
+   "verses": null,
+   "tr": null
+  },
+  {
+   "label": "Psalm",
+   "ref": "Ps 105",
    "verses": [
     {
-     "c": "6",
+     "c": "105",
+     "v": 1,
+     "t": "Wysławiajcie PANA, wzywajcie jego imienia, opowiadajcie jego dzieła wśród narodów."
+    },
+    {
+     "c": "105",
+     "v": 2,
+     "t": "Śpiewajcie mu, śpiewajcie mu psalmy, rozmawiajcie o wszystkich jego cudach."
+    },
+    {
+     "c": "105",
+     "v": 3,
+     "t": "Chlubcie się jego świętym imieniem, niech się weseli serce szukających PANA."
+    },
+    {
+     "c": "105",
+     "v": 4,
+     "t": "Szukajcie PANA i jego mocy, szukajcie zawsze jego oblicza."
+    },
+    {
+     "c": "105",
+     "v": 5,
+     "t": "Przypominajcie sobie dzieła, które czynił; jego cuda i wyroki jego ust."
+    },
+    {
+     "c": "105",
+     "v": 6,
+     "t": "[Wy], potomkowie Abrahama, jego słudzy; [wy], synowie Jakuba, jego wybrańcy!"
+    },
+    {
+     "c": "105",
+     "v": 7,
+     "t": "On jest PANEM, naszym Bogiem, jego sądy po całej ziemi."
+    },
+    {
+     "c": "105",
      "v": 8,
-     "t": "A Szczepan, pełen wiary i mocy, czynił cuda i wielkie znaki wśród ludzi."
+     "t": "Pamięta wiecznie o swoim przymierzu; o słowie, które nakazał po tysiąc pokoleń;"
     },
     {
-     "c": "6",
+     "c": "105",
      "v": 9,
-     "t": "Wtedy niektórzy z synagogi zwanej [synagogą] Libertynów i Cyrenejczyków, i Aleksandryjczyków oraz tych, którzy pochodzili z Cylicji i Azji, wystąpili do rozprawy ze Szczepanem."
+     "t": "[O przymierzu], które zawarł z Abrahamem, i o przysiędze złożonej Izaakowi."
     },
     {
-     "c": "6",
+     "c": "105",
      "v": 10,
-     "t": "Lecz nie mogli sprostać mądrości i duchowi, z którym mówił."
+     "t": "Ustanowił je jako prawo dla Jakuba, dla Izraela jako wieczne przymierze;"
     },
     {
-     "c": "7",
-     "v": 54,
-     "t": "Gdy to usłyszeli, wpadli w gniew i zgrzytali na niego zębami."
+     "c": "105",
+     "v": 11,
+     "t": "Mówiąc: Tobie dam ziemię Kanaan jako dział waszego dziedzictwa;"
     },
     {
-     "c": "7",
-     "v": 55,
-     "t": "A on, pełen Ducha Świętego, patrzył uważnie w niebo i ujrzał chwałę Boga i Jezusa stojącego po prawicy Boga."
+     "c": "105",
+     "v": 12,
+     "t": "Kiedy ich było niewielu, nieliczni i obcy w niej."
     },
     {
-     "c": "7",
-     "v": 56,
-     "t": "I powiedział: Oto widzę niebiosa otwarte i Syna Człowieczego stojącego po prawicy Boga."
+     "c": "105",
+     "v": 13,
+     "t": "I wędrowali od narodu do narodu, z [jednego] królestwa do innego ludu;"
     },
     {
-     "c": "7",
-     "v": 57,
-     "t": "A [oni] podnieśli wielki krzyk, zatkali sobie uszy i jednomyślnie się na niego rzucili."
+     "c": "105",
+     "v": 14,
+     "t": "Nikomu nie pozwolił ich krzywdzić, nawet karcił królów z ich powodu, [mówiąc]:"
     },
     {
-     "c": "7",
-     "v": 58,
-     "t": "Wyrzucili go poza miasto i kamienowali, a świadkowie złożyli swoje szaty u stóp młodzieńca zwanego Saulem."
+     "c": "105",
+     "v": 15,
+     "t": "Nie dotykajcie moich pomazańców, a moim prorokom nie czyńcie [nic] złego."
     },
     {
-     "c": "7",
-     "v": 59,
-     "t": "Tak kamienowali Szczepana, modlącego się tymi słowy: Panie Jezu, przyjmij mojego ducha."
+     "c": "105",
+     "v": 16,
+     "t": "Potem przywołał głód na ziemię i zniszczył cały zapas chleba."
     },
     {
-     "c": "7",
-     "v": 60,
-     "t": "A upadłszy na kolana, zawołał donośnym głosem: Panie, nie poczytaj im tego za grzech. A gdy to powiedział, zasnął."
+     "c": "105",
+     "v": 17,
+     "t": "Posłał przed nimi męża, Józefa, który został sprzedany jako niewolnik;"
+    },
+    {
+     "c": "105",
+     "v": 18,
+     "t": "Którego nogi ranili pętami, a w żelazo zakuto jego ciało;"
+    },
+    {
+     "c": "105",
+     "v": 19,
+     "t": "Aż do [tego] czasu, gdy jego słowo się spełniło, słowo PANA doświadczało go."
+    },
+    {
+     "c": "105",
+     "v": 20,
+     "t": "Posłał król i kazał go uwolnić, władca narodu wypuścił go na wolność."
+    },
+    {
+     "c": "105",
+     "v": 21,
+     "t": "Ustanowił go panem swego domu i władcą wszystkich swoich posiadłości;"
+    },
+    {
+     "c": "105",
+     "v": 22,
+     "t": "Aby rządził jego dostojnikami według swego uznania i jego starszych nauczał mądrości."
+    },
+    {
+     "c": "105",
+     "v": 23,
+     "t": "Potem Izrael wszedł do Egiptu, a Jakub był gościem w ziemi Chama;"
+    },
+    {
+     "c": "105",
+     "v": 24,
+     "t": "Gdzie [Bóg] bardzo rozmnożył swój lud i uczynił go potężniejszym od jego wrogów."
+    },
+    {
+     "c": "105",
+     "v": 25,
+     "t": "Odmienił ich serca, żeby znienawidzili jego lud i postępowali przebiegle wobec jego sług."
+    },
+    {
+     "c": "105",
+     "v": 26,
+     "t": "Posłał Mojżesza, swego sługę, i Aarona, którego wybrał;"
+    },
+    {
+     "c": "105",
+     "v": 27,
+     "t": "Pokazali im jego znaki i cuda w ziemi Chama."
+    },
+    {
+     "c": "105",
+     "v": 28,
+     "t": "Zesłał ciemności i nastał mrok, i nie buntowali się przeciw jego słowu."
+    },
+    {
+     "c": "105",
+     "v": 29,
+     "t": "Zamienił ich wody w krew i pozabijał ich ryby."
+    },
+    {
+     "c": "105",
+     "v": 30,
+     "t": "Ich ziemia wydała mnóstwo żab, [były] nawet w komnatach królewskich."
+    },
+    {
+     "c": "105",
+     "v": 31,
+     "t": "Rozkazał i zjawiły się rozmaite muchy i wszy w całym ich kraju."
+    },
+    {
+     "c": "105",
+     "v": 32,
+     "t": "Zesłał grad zamiast deszczu, ogień płonący na ich ziemię."
+    },
+    {
+     "c": "105",
+     "v": 33,
+     "t": "Zniszczył ich winnice i figowce i połamał drzewa w ich kraju."
+    },
+    {
+     "c": "105",
+     "v": 34,
+     "t": "Rozkazał i zjawiła się szarańcza, niezliczone mnóstwo larw;"
+    },
+    {
+     "c": "105",
+     "v": 35,
+     "t": "I pożarły całą zieleń w ich kraju, i zjadły płody ich ziemi."
+    },
+    {
+     "c": "105",
+     "v": 36,
+     "t": "Zabił też wszystko, co pierworodne w ich ziemi, pierwociny wszelkiej ich siły."
+    },
+    {
+     "c": "105",
+     "v": 37,
+     "t": "Wyprowadził ich ze srebrem i złotem i nie było słabego wśród ich plemion."
+    },
+    {
+     "c": "105",
+     "v": 38,
+     "t": "Egipt się radował, gdy wychodzili, bo ogarnął go strach przed nimi."
+    },
+    {
+     "c": "105",
+     "v": 39,
+     "t": "Rozpostarł obłok jak osłonę, a ogień, by świecił w nocy."
+    },
+    {
+     "c": "105",
+     "v": 40,
+     "t": "Na [ich] żądanie zesłał przepiórki i nasycił ich chlebem z nieba."
+    },
+    {
+     "c": "105",
+     "v": 41,
+     "t": "Otworzył skałę i trysnęły wody, popłynęły po suchych miejscach [jak] rzeka;"
+    },
+    {
+     "c": "105",
+     "v": 42,
+     "t": "Pamiętał bowiem o swoim świętym słowie i o Abrahamie, swym słudze."
+    },
+    {
+     "c": "105",
+     "v": 43,
+     "t": "Wyprowadził swój lud wśród wesela, swoich wybranych wśród radości."
+    },
+    {
+     "c": "105",
+     "v": 44,
+     "t": "I dał im ziemię pogan, i zawładnęli dorobkiem narodów;"
+    },
+    {
+     "c": "105",
+     "v": 45,
+     "t": "Aby zachowywali jego nakazy i przestrzegali jego praw. Alleluja."
     }
    ],
    "tr": "UBG"
   },
   {
-   "label": "Psalm",
-   "ref": "Ps 31",
+   "label": "Drugie czytanie",
+   "ref": "Hbr 11, 8. 11-12. 17-19",
    "verses": [
     {
-     "c": "31",
-     "v": 1,
-     "t": "Przewodnikowi chóru. Psalm Dawida. W tobie, PANIE, pokładam nadzieję, niech nigdy nie doznam wstydu, wyzwól mnie w swojej sprawiedliwości."
-    },
-    {
-     "c": "31",
-     "v": 2,
-     "t": "Nakłoń ku mnie swego ucha, czym prędzej mnie ocal; bądź mi mocną skałą, domem obronnym, abyś mnie wybawił."
-    },
-    {
-     "c": "31",
-     "v": 3,
-     "t": "Ty bowiem jesteś moją skałą i twierdzą; dlatego przez wzgląd na twoje imię kieruj mnie i prowadź."
-    },
-    {
-     "c": "31",
-     "v": 4,
-     "t": "Wyciągnij mnie z sieci, którą zastawili na mnie, bo ty jesteś moją siłą."
-    },
-    {
-     "c": "31",
-     "v": 5,
-     "t": "W twoje ręce powierzam mego ducha; odkupiłeś mnie, PANIE, Boże wierny."
-    },
-    {
-     "c": "31",
-     "v": 6,
-     "t": "Nienawidzę tych, którzy zważają na próżne marności, bo ja w PANU pokładam nadzieję."
-    },
-    {
-     "c": "31",
-     "v": 7,
-     "t": "Będę się radował i weselił w twoim miłosierdziu, bo wejrzałeś na moje utrapienie [i] poznałeś udręki mojej duszy;"
-    },
-    {
-     "c": "31",
+     "c": "11",
      "v": 8,
-     "t": "I nie wydałeś mnie w ręce wroga, postawiłeś moje nogi na miejscu przestronnym."
+     "t": "Przez wiarę Abraham, gdy został wezwany, aby pójść na miejsce, które miał wziąć w dziedzictwo, usłuchał i wyszedł, nie wiedząc, dokąd idzie."
     },
     {
-     "c": "31",
-     "v": 9,
-     "t": "Zmiłuj się nade mną, PANIE, bo jestem uciśniony, od żałości osłabły moje oczy, [a także] moja dusza i moje wnętrzności."
-    },
-    {
-     "c": "31",
-     "v": 10,
-     "t": "W bólu bowiem upływa moje życie, a moje lata na wzdychaniu; moja siła osłabła z powodu mej nieprawości, a moje kości wyschły."
-    },
-    {
-     "c": "31",
+     "c": "11",
      "v": 11,
-     "t": "Stałem się pośmiewiskiem dla wszystkich moich wrogów, zwłaszcza dla moich sąsiadów, i postrachem dla znajomych; ci, którzy mnie widzą na dworze, uciekają przede mną."
+     "t": "Przez wiarę także [sama] Sara, mimo podeszłego wieku, otrzymała moc poczęcia potomstwa i urodziła, gdyż za wiernego uznała tego, który obiecał."
     },
     {
-     "c": "31",
+     "c": "11",
      "v": 12,
-     "t": "Zapomniano o mnie jak o umarłym, stałem się jak rozbite naczynie."
+     "t": "Dlatego z jednego [człowieka], i to obumarłego, zrodziło się [potomstwo] tak liczne, jak gwiazdy niebieskie i jak niezliczony piasek na brzegu morza."
     },
     {
-     "c": "31",
-     "v": 13,
-     "t": "Słyszę bowiem oszczerstwa wielu; strach [czai się] zewsząd; gdy wspólnie naradzają się przeciwko mnie, spiskują, jak odebrać mi życie."
-    },
-    {
-     "c": "31",
-     "v": 14,
-     "t": "Ale ja zaufałem tobie, PANIE; powiedziałem: Ty jesteś moim Bogiem."
-    },
-    {
-     "c": "31",
-     "v": 15,
-     "t": "Mój czas [jest] w twoich rękach, ocal mnie z ręki moich nieprzyjaciół i od tych, którzy mnie prześladują."
-    },
-    {
-     "c": "31",
-     "v": 16,
-     "t": "Rozjaśnij swe oblicze nad twoim sługą, wybaw mnie w twoim miłosierdziu."
-    },
-    {
-     "c": "31",
+     "c": "11",
      "v": 17,
-     "t": "PANIE, niech nie doznam wstydu, skoro cię wzywam; niech niegodziwi się wstydzą i zamilkną w grobie."
+     "t": "Przez wiarę Abraham, wystawiony na próbę, ofiarował Izaaka. On, który otrzymał obietnicę, złożył w ofierze jednorodzonego [syna];"
     },
     {
-     "c": "31",
+     "c": "11",
      "v": 18,
-     "t": "Niech zaniemówią wargi kłamliwe, które w pysze i pogardzie mówią krzywdzące [słowa] przeciwko sprawiedliwemu."
+     "t": "On, któremu powiedziano: W Izaaku będzie nazwane twoje potomstwo;"
     },
     {
-     "c": "31",
+     "c": "11",
      "v": 19,
-     "t": "Jakże wielka [jest] twoja dobroć, którą zachowujesz dla bojących się ciebie i okazujesz tym, co ufają tobie wobec synów ludzkich!"
-    },
-    {
-     "c": "31",
-     "v": 20,
-     "t": "Ukryjesz ich pod osłoną twojej obecności przed pychą człowieka, ochronisz ich w namiocie przed kłótliwymi językami."
-    },
-    {
-     "c": "31",
-     "v": 21,
-     "t": "Błogosławiony [niech będzie] PAN, bo okazał mi swą cudowną łaskę w mieście warownym."
-    },
-    {
-     "c": "31",
-     "v": 22,
-     "t": "Powiedziałem w pośpiechu: Odrzuciłeś mnie sprzed twych oczu; lecz ty wysłuchałeś głosu mego błagania, gdy wołałem do ciebie."
-    },
-    {
-     "c": "31",
-     "v": 23,
-     "t": "Miłujcie PANA, wszyscy jego święci, [bo] PAN strzeże wiernych, a postępującym wyniośle odpłaca z nawiązką."
-    },
-    {
-     "c": "31",
-     "v": 24,
-     "t": "Bądźcie dzielni, wszyscy, którzy pokładacie nadzieję w PANU, a [on] umocni wasze serca."
+     "t": "Uważał, że Bóg może nawet wskrzesić z martwych, skąd go też otrzymał na podobieństwo [zmartwychwstania]."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Mt 10,17-22",
+   "ref": "Łk 2,22-40",
    "verses": [
     {
-     "c": "10",
-     "v": 17,
-     "t": "I strzeżcie się ludzi. Będą was bowiem wydawać radom i będą was biczować w swoich synagogach."
-    },
-    {
-     "c": "10",
-     "v": 18,
-     "t": "Także przed namiestników i przed królów będą was prowadzić z mego powodu, na świadectwo [przeciwko] nim i poganom."
-    },
-    {
-     "c": "10",
-     "v": 19,
-     "t": "Ale gdy was wydadzą, nie martwcie się, jak i co macie mówić. Będzie wam bowiem dane w tej godzinie, co macie mówić."
-    },
-    {
-     "c": "10",
-     "v": 20,
-     "t": "Bo nie wy mówicie, ale Duch waszego Ojca mówi w was."
-    },
-    {
-     "c": "10",
-     "v": 21,
-     "t": "I wyda na śmierć brat brata, a ojciec syna. Dzieci powstaną przeciwko rodzicom i spowodują ich śmierć."
-    },
-    {
-     "c": "10",
+     "c": "2",
      "v": 22,
-     "t": "I będziecie znienawidzeni przez wszystkich z powodu mego imienia. Lecz kto wytrwa do końca, będzie zbawiony."
+     "t": "Gdy też według Prawa Mojżesza minęły dni jej oczyszczenia, przynieśli go do Jerozolimy, aby stawić go przed Panem;"
+    },
+    {
+     "c": "2",
+     "v": 23,
+     "t": "(Tak jak jest napisane w Prawie Pana: Każdy mężczyzna otwierający łono będzie nazywany świętym Panu);"
+    },
+    {
+     "c": "2",
+     "v": 24,
+     "t": "I żeby złożyć ofiarę według [tego], co zostało powiedziane w Prawie Pana, parę synogarlic albo dwa gołąbki."
+    },
+    {
+     "c": "2",
+     "v": 25,
+     "t": "A był w Jerozolimie człowiek imieniem Symeon. Ten człowiek był sprawiedliwy i bogobojny, oczekujący pociechy Izraela, a Duch Święty był nad nim."
+    },
+    {
+     "c": "2",
+     "v": 26,
+     "t": "I objawił mu Bóg przez Ducha Świętego, że nie ujrzy śmierci, dopóki nie zobaczy Chrystusa Pańskiego."
+    },
+    {
+     "c": "2",
+     "v": 27,
+     "t": "Przyszedł on [prowadzony] przez Ducha [Świętego] do świątyni. A gdy rodzice wnosili dziecko – Jezusa, aby postąpić z nim według zwyczaju prawa;"
+    },
+    {
+     "c": "2",
+     "v": 28,
+     "t": "Wtedy on, wziąwszy go na ręce, chwalił Boga i mówił:"
+    },
+    {
+     "c": "2",
+     "v": 29,
+     "t": "Teraz pozwalasz odejść twemu słudze, Panie, w pokoju, według twego słowa;"
+    },
+    {
+     "c": "2",
+     "v": 30,
+     "t": "Gdyż moje oczy ujrzały twoje zbawienie;"
+    },
+    {
+     "c": "2",
+     "v": 31,
+     "t": "Które przygotowałeś wobec wszystkich ludzi;"
+    },
+    {
+     "c": "2",
+     "v": 32,
+     "t": "Światłość na oświecenie pogan i chwałę twego ludu, Izraela."
+    },
+    {
+     "c": "2",
+     "v": 33,
+     "t": "A Józef i jego matka dziwili się temu, co o nim mówiono."
+    },
+    {
+     "c": "2",
+     "v": 34,
+     "t": "I błogosławił im Symeon, i powiedział do Marii, jego matki: Oto ten położony jest na upadek i na powstanie wielu w Izraelu, i na znak, przeciwko któremu będą mówić;"
+    },
+    {
+     "c": "2",
+     "v": 35,
+     "t": "(I twoją duszę miecz przeniknie), aby myśli wielu serc zostały objawione."
+    },
+    {
+     "c": "2",
+     "v": 36,
+     "t": "A była [tam] prorokini Anna, córka Fanuela, z pokolenia Asera, która była w bardzo podeszłym wieku, a żyła siedem lat z mężem od swego dziewictwa."
+    },
+    {
+     "c": "2",
+     "v": 37,
+     "t": "A [była] wdową [mającą] około osiemdziesięciu czterech lat, która nie opuszczała świątyni, służąc [Bogu] w postach i modlitwach dniem i nocą."
+    },
+    {
+     "c": "2",
+     "v": 38,
+     "t": "Ona też, przyszedłszy w tej właśnie chwili, dziękowała Panu i mówiła o nim wszystkim, którzy oczekiwali odkupienia w Jerozolimie."
+    },
+    {
+     "c": "2",
+     "v": 39,
+     "t": "A gdy wykonali wszystko według prawa Pana, wrócili do Galilei, do swego miasta, Nazaretu."
+    },
+    {
+     "c": "2",
+     "v": 40,
+     "t": "Dziecko zaś rosło i umacniało się w duchu, będąc pełne mądrości, a łaska Boga była nad nim."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Będziecie w nienawiści u wszystkich z powodu mego imienia. Lecz kto wytrwa do końca, ten będzie zbawiony (Mt 10,22)",
- "saint_info": [
-  {
-   "title": "Święty Szczepan",
-   "text": "Święty Szczepan, Stefan (gr. Στέφανος, stephanos – korona, wieniec, cs. Стефан Первомученик) – święty katolicki oraz apostoł Kościoła prawosławnego, zwany pierwszym męczennikiem (gr. Πρωτομάρτυρας). Święty ten wymieniany jest w Modlitwie Eucharystycznej (Communicantes) Kanonu rzymskiego.",
-   "source": "Wikipedia, licencja CC BY-SA 4.0"
-  }
- ]
+ "quote": "Oto Ten przeznaczony jest na upadek i na powstanie wielu w Izraelu, i na znak, któremu sprzeciwiać się będą (Łk 2,34)",
+ "saint_info": []
 }
