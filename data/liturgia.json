@@ -1,397 +1,150 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "source": "https://liturgia.wiara.pl/",
  "day": "Oktawa Narodzenia Pańskiego",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Niedziela Świętej Rodziny (święto)",
-  "Świętego Jana Apostoła"
+  "Świętych Młodzianków, męczenników (święto)"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Rdz 15, 1-6.21,1-3",
-   "verses": null,
-   "tr": null
-  },
-  {
-   "label": "Psalm",
-   "ref": "Ps 105",
+   "ref": "1 J 1,5-2,2",
    "verses": [
     {
-     "c": "105",
-     "v": 1,
-     "t": "Wysławiajcie PANA, wzywajcie jego imienia, opowiadajcie jego dzieła wśród narodów."
-    },
-    {
-     "c": "105",
-     "v": 2,
-     "t": "Śpiewajcie mu, śpiewajcie mu psalmy, rozmawiajcie o wszystkich jego cudach."
-    },
-    {
-     "c": "105",
-     "v": 3,
-     "t": "Chlubcie się jego świętym imieniem, niech się weseli serce szukających PANA."
-    },
-    {
-     "c": "105",
-     "v": 4,
-     "t": "Szukajcie PANA i jego mocy, szukajcie zawsze jego oblicza."
-    },
-    {
-     "c": "105",
+     "c": "1",
      "v": 5,
-     "t": "Przypominajcie sobie dzieła, które czynił; jego cuda i wyroki jego ust."
+     "t": "Przesłanie zaś, które słyszeliśmy od niego i wam zwiastujemy, jest takie: Bóg jest światłością i nie ma w nim żadnej ciemności."
     },
     {
-     "c": "105",
+     "c": "1",
      "v": 6,
-     "t": "[Wy], potomkowie Abrahama, jego słudzy; [wy], synowie Jakuba, jego wybrańcy!"
+     "t": "Jeśli mówimy, że mamy z nim społeczność, a chodzimy w ciemności, kłamiemy i nie czynimy prawdy."
     },
     {
-     "c": "105",
+     "c": "1",
      "v": 7,
-     "t": "On jest PANEM, naszym Bogiem, jego sądy po całej ziemi."
+     "t": "A jeśli chodzimy w światłości, tak jak on jest w światłości, mamy społeczność między sobą, a krew Jezusa Chrystusa, jego Syna, oczyszcza nas z wszelkiego grzechu."
     },
     {
-     "c": "105",
+     "c": "1",
      "v": 8,
-     "t": "Pamięta wiecznie o swoim przymierzu; o słowie, które nakazał po tysiąc pokoleń;"
+     "t": "Jeśli mówimy, że nie mamy grzechu, sami siebie zwodzimy i nie ma w nas prawdy."
     },
     {
-     "c": "105",
+     "c": "1",
      "v": 9,
-     "t": "[O przymierzu], które zawarł z Abrahamem, i o przysiędze złożonej Izaakowi."
+     "t": "Jeśli wyznajemy nasze grzechy, Bóg jest wierny i sprawiedliwy, aby nam przebaczyć grzechy i oczyścić nas z wszelkiej nieprawości."
     },
     {
-     "c": "105",
+     "c": "1",
      "v": 10,
-     "t": "Ustanowił je jako prawo dla Jakuba, dla Izraela jako wieczne przymierze;"
+     "t": "Jeśli mówimy, że nie zgrzeszyliśmy, robimy z niego kłamcę i nie ma w nas jego słowa."
     },
     {
-     "c": "105",
-     "v": 11,
-     "t": "Mówiąc: Tobie dam ziemię Kanaan jako dział waszego dziedzictwa;"
+     "c": "2",
+     "v": 1,
+     "t": "Moje dzieci, piszę wam to, abyście nie grzeszyli. Jeśli jednak ktoś zgrzeszy, mamy orędownika u Ojca, Jezusa Chrystusa sprawiedliwego."
     },
     {
-     "c": "105",
-     "v": 12,
-     "t": "Kiedy ich było niewielu, nieliczni i obcy w niej."
-    },
-    {
-     "c": "105",
-     "v": 13,
-     "t": "I wędrowali od narodu do narodu, z [jednego] królestwa do innego ludu;"
-    },
-    {
-     "c": "105",
-     "v": 14,
-     "t": "Nikomu nie pozwolił ich krzywdzić, nawet karcił królów z ich powodu, [mówiąc]:"
-    },
-    {
-     "c": "105",
-     "v": 15,
-     "t": "Nie dotykajcie moich pomazańców, a moim prorokom nie czyńcie [nic] złego."
-    },
-    {
-     "c": "105",
-     "v": 16,
-     "t": "Potem przywołał głód na ziemię i zniszczył cały zapas chleba."
-    },
-    {
-     "c": "105",
-     "v": 17,
-     "t": "Posłał przed nimi męża, Józefa, który został sprzedany jako niewolnik;"
-    },
-    {
-     "c": "105",
-     "v": 18,
-     "t": "Którego nogi ranili pętami, a w żelazo zakuto jego ciało;"
-    },
-    {
-     "c": "105",
-     "v": 19,
-     "t": "Aż do [tego] czasu, gdy jego słowo się spełniło, słowo PANA doświadczało go."
-    },
-    {
-     "c": "105",
-     "v": 20,
-     "t": "Posłał król i kazał go uwolnić, władca narodu wypuścił go na wolność."
-    },
-    {
-     "c": "105",
-     "v": 21,
-     "t": "Ustanowił go panem swego domu i władcą wszystkich swoich posiadłości;"
-    },
-    {
-     "c": "105",
-     "v": 22,
-     "t": "Aby rządził jego dostojnikami według swego uznania i jego starszych nauczał mądrości."
-    },
-    {
-     "c": "105",
-     "v": 23,
-     "t": "Potem Izrael wszedł do Egiptu, a Jakub był gościem w ziemi Chama;"
-    },
-    {
-     "c": "105",
-     "v": 24,
-     "t": "Gdzie [Bóg] bardzo rozmnożył swój lud i uczynił go potężniejszym od jego wrogów."
-    },
-    {
-     "c": "105",
-     "v": 25,
-     "t": "Odmienił ich serca, żeby znienawidzili jego lud i postępowali przebiegle wobec jego sług."
-    },
-    {
-     "c": "105",
-     "v": 26,
-     "t": "Posłał Mojżesza, swego sługę, i Aarona, którego wybrał;"
-    },
-    {
-     "c": "105",
-     "v": 27,
-     "t": "Pokazali im jego znaki i cuda w ziemi Chama."
-    },
-    {
-     "c": "105",
-     "v": 28,
-     "t": "Zesłał ciemności i nastał mrok, i nie buntowali się przeciw jego słowu."
-    },
-    {
-     "c": "105",
-     "v": 29,
-     "t": "Zamienił ich wody w krew i pozabijał ich ryby."
-    },
-    {
-     "c": "105",
-     "v": 30,
-     "t": "Ich ziemia wydała mnóstwo żab, [były] nawet w komnatach królewskich."
-    },
-    {
-     "c": "105",
-     "v": 31,
-     "t": "Rozkazał i zjawiły się rozmaite muchy i wszy w całym ich kraju."
-    },
-    {
-     "c": "105",
-     "v": 32,
-     "t": "Zesłał grad zamiast deszczu, ogień płonący na ich ziemię."
-    },
-    {
-     "c": "105",
-     "v": 33,
-     "t": "Zniszczył ich winnice i figowce i połamał drzewa w ich kraju."
-    },
-    {
-     "c": "105",
-     "v": 34,
-     "t": "Rozkazał i zjawiła się szarańcza, niezliczone mnóstwo larw;"
-    },
-    {
-     "c": "105",
-     "v": 35,
-     "t": "I pożarły całą zieleń w ich kraju, i zjadły płody ich ziemi."
-    },
-    {
-     "c": "105",
-     "v": 36,
-     "t": "Zabił też wszystko, co pierworodne w ich ziemi, pierwociny wszelkiej ich siły."
-    },
-    {
-     "c": "105",
-     "v": 37,
-     "t": "Wyprowadził ich ze srebrem i złotem i nie było słabego wśród ich plemion."
-    },
-    {
-     "c": "105",
-     "v": 38,
-     "t": "Egipt się radował, gdy wychodzili, bo ogarnął go strach przed nimi."
-    },
-    {
-     "c": "105",
-     "v": 39,
-     "t": "Rozpostarł obłok jak osłonę, a ogień, by świecił w nocy."
-    },
-    {
-     "c": "105",
-     "v": 40,
-     "t": "Na [ich] żądanie zesłał przepiórki i nasycił ich chlebem z nieba."
-    },
-    {
-     "c": "105",
-     "v": 41,
-     "t": "Otworzył skałę i trysnęły wody, popłynęły po suchych miejscach [jak] rzeka;"
-    },
-    {
-     "c": "105",
-     "v": 42,
-     "t": "Pamiętał bowiem o swoim świętym słowie i o Abrahamie, swym słudze."
-    },
-    {
-     "c": "105",
-     "v": 43,
-     "t": "Wyprowadził swój lud wśród wesela, swoich wybranych wśród radości."
-    },
-    {
-     "c": "105",
-     "v": 44,
-     "t": "I dał im ziemię pogan, i zawładnęli dorobkiem narodów;"
-    },
-    {
-     "c": "105",
-     "v": 45,
-     "t": "Aby zachowywali jego nakazy i przestrzegali jego praw. Alleluja."
+     "c": "2",
+     "v": 2,
+     "t": "I on jest przebłaganiem za nasze grzechy, a nie tylko za nasze, lecz także [za grzechy] całego świata."
     }
    ],
    "tr": "UBG"
   },
   {
-   "label": "Drugie czytanie",
-   "ref": "Hbr 11, 8. 11-12. 17-19",
+   "label": "Psalm",
+   "ref": "Ps 124",
    "verses": [
     {
-     "c": "11",
+     "c": "124",
+     "v": 1,
+     "t": "Pieśń stopni Dawida. Gdyby PAN nie był z nami, niech powie teraz Izrael;"
+    },
+    {
+     "c": "124",
+     "v": 2,
+     "t": "Gdyby PAN nie był z nami, gdy ludzie powstawali przeciwko nam;"
+    },
+    {
+     "c": "124",
+     "v": 3,
+     "t": "Wtedy połknęliby nas żywcem, gdy płonęli gniewem przeciwko nam;"
+    },
+    {
+     "c": "124",
+     "v": 4,
+     "t": "Wtedy wody zalałyby nas, [a] potok porwałby nasze dusze;"
+    },
+    {
+     "c": "124",
+     "v": 5,
+     "t": "Wtedy gwałtowne wody porwałyby nasze dusze."
+    },
+    {
+     "c": "124",
+     "v": 6,
+     "t": "Błogosławiony PAN, który nas nie wydał na pastwę ich zębom."
+    },
+    {
+     "c": "124",
+     "v": 7,
+     "t": "Nasza dusza umknęła jak ptak z sideł ptaszników; sidła się podarły, a my uciekliśmy."
+    },
+    {
+     "c": "124",
      "v": 8,
-     "t": "Przez wiarę Abraham, gdy został wezwany, aby pójść na miejsce, które miał wziąć w dziedzictwo, usłuchał i wyszedł, nie wiedząc, dokąd idzie."
-    },
-    {
-     "c": "11",
-     "v": 11,
-     "t": "Przez wiarę także [sama] Sara, mimo podeszłego wieku, otrzymała moc poczęcia potomstwa i urodziła, gdyż za wiernego uznała tego, który obiecał."
-    },
-    {
-     "c": "11",
-     "v": 12,
-     "t": "Dlatego z jednego [człowieka], i to obumarłego, zrodziło się [potomstwo] tak liczne, jak gwiazdy niebieskie i jak niezliczony piasek na brzegu morza."
-    },
-    {
-     "c": "11",
-     "v": 17,
-     "t": "Przez wiarę Abraham, wystawiony na próbę, ofiarował Izaaka. On, który otrzymał obietnicę, złożył w ofierze jednorodzonego [syna];"
-    },
-    {
-     "c": "11",
-     "v": 18,
-     "t": "On, któremu powiedziano: W Izaaku będzie nazwane twoje potomstwo;"
-    },
-    {
-     "c": "11",
-     "v": 19,
-     "t": "Uważał, że Bóg może nawet wskrzesić z martwych, skąd go też otrzymał na podobieństwo [zmartwychwstania]."
+     "t": "Nasza pomoc jest w imieniu PANA, który stworzył niebo i ziemię."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Łk 2,22-40",
+   "ref": "Mt 2,13-18",
    "verses": [
     {
      "c": "2",
-     "v": 22,
-     "t": "Gdy też według Prawa Mojżesza minęły dni jej oczyszczenia, przynieśli go do Jerozolimy, aby stawić go przed Panem;"
+     "v": 13,
+     "t": "A gdy oni odeszli, oto anioł Pana ukazał się we śnie Józefowi i powiedział: Wstań, weź dziecko oraz jego matkę i uciekaj do Egiptu, i zostań tam, aż ci powiem. Herod bowiem będzie szukał dziecka, aby je zabić."
     },
     {
      "c": "2",
-     "v": 23,
-     "t": "(Tak jak jest napisane w Prawie Pana: Każdy mężczyzna otwierający łono będzie nazywany świętym Panu);"
+     "v": 14,
+     "t": "Wstał więc, wziął w nocy dziecko oraz jego matkę i uciekł do Egiptu."
     },
     {
      "c": "2",
-     "v": 24,
-     "t": "I żeby złożyć ofiarę według [tego], co zostało powiedziane w Prawie Pana, parę synogarlic albo dwa gołąbki."
+     "v": 15,
+     "t": "I przebywał tam aż do śmierci Heroda, aby się wypełniło, co powiedział Pan przez proroka: Z Egiptu wezwałem mego syna."
     },
     {
      "c": "2",
-     "v": 25,
-     "t": "A był w Jerozolimie człowiek imieniem Symeon. Ten człowiek był sprawiedliwy i bogobojny, oczekujący pociechy Izraela, a Duch Święty był nad nim."
+     "v": 16,
+     "t": "Wówczas Herod, widząc, że został oszukany przez mędrców, bardzo się rozgniewał i kazał zabić wszystkie dzieci, które były w Betlejem i całej okolicy, w wieku do dwóch lat, stosownie do czasu, o którym się dokładnie dowiedział od mędrców."
     },
     {
      "c": "2",
-     "v": 26,
-     "t": "I objawił mu Bóg przez Ducha Świętego, że nie ujrzy śmierci, dopóki nie zobaczy Chrystusa Pańskiego."
+     "v": 17,
+     "t": "Wtedy wypełniło się to, co zostało powiedziane przez proroka Jeremiasza:"
     },
     {
      "c": "2",
-     "v": 27,
-     "t": "Przyszedł on [prowadzony] przez Ducha [Świętego] do świątyni. A gdy rodzice wnosili dziecko – Jezusa, aby postąpić z nim według zwyczaju prawa;"
-    },
-    {
-     "c": "2",
-     "v": 28,
-     "t": "Wtedy on, wziąwszy go na ręce, chwalił Boga i mówił:"
-    },
-    {
-     "c": "2",
-     "v": 29,
-     "t": "Teraz pozwalasz odejść twemu słudze, Panie, w pokoju, według twego słowa;"
-    },
-    {
-     "c": "2",
-     "v": 30,
-     "t": "Gdyż moje oczy ujrzały twoje zbawienie;"
-    },
-    {
-     "c": "2",
-     "v": 31,
-     "t": "Które przygotowałeś wobec wszystkich ludzi;"
-    },
-    {
-     "c": "2",
-     "v": 32,
-     "t": "Światłość na oświecenie pogan i chwałę twego ludu, Izraela."
-    },
-    {
-     "c": "2",
-     "v": 33,
-     "t": "A Józef i jego matka dziwili się temu, co o nim mówiono."
-    },
-    {
-     "c": "2",
-     "v": 34,
-     "t": "I błogosławił im Symeon, i powiedział do Marii, jego matki: Oto ten położony jest na upadek i na powstanie wielu w Izraelu, i na znak, przeciwko któremu będą mówić;"
-    },
-    {
-     "c": "2",
-     "v": 35,
-     "t": "(I twoją duszę miecz przeniknie), aby myśli wielu serc zostały objawione."
-    },
-    {
-     "c": "2",
-     "v": 36,
-     "t": "A była [tam] prorokini Anna, córka Fanuela, z pokolenia Asera, która była w bardzo podeszłym wieku, a żyła siedem lat z mężem od swego dziewictwa."
-    },
-    {
-     "c": "2",
-     "v": 37,
-     "t": "A [była] wdową [mającą] około osiemdziesięciu czterech lat, która nie opuszczała świątyni, służąc [Bogu] w postach i modlitwach dniem i nocą."
-    },
-    {
-     "c": "2",
-     "v": 38,
-     "t": "Ona też, przyszedłszy w tej właśnie chwili, dziękowała Panu i mówiła o nim wszystkim, którzy oczekiwali odkupienia w Jerozolimie."
-    },
-    {
-     "c": "2",
-     "v": 39,
-     "t": "A gdy wykonali wszystko według prawa Pana, wrócili do Galilei, do swego miasta, Nazaretu."
-    },
-    {
-     "c": "2",
-     "v": 40,
-     "t": "Dziecko zaś rosło i umacniało się w duchu, będąc pełne mądrości, a łaska Boga była nad nim."
+     "v": 18,
+     "t": "Słychać głos w Rama, lament, płacz i wielkie zawodzenie. Rachel opłakuje swoje dzieci i nie daje się pocieszyć, bo [już] ich nie ma."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Oto Ten przeznaczony jest na upadek i na powstanie wielu w Izraelu, i na znak, któremu sprzeciwiać się będą (Łk 2,34)",
+ "quote": "Nowina, którą usłyszeliśmy od Jezusa Chrystusa i którą wam głosimy, jest taka: Bóg jest światłością, a nie ma w Nim żadnej ciemności (1J 1,5)",
  "saint_info": [
   {
-   "title": "Apokalipsa św. Jana",
-   "text": "Apokalipsa Świętego Jana [Ap], Księga Objawienia, Objawienie Jana [Obj] (gr. Ἀποκάλυψις Ιωάννου, „Objawienie Jana”) – utwór z gatunku literatury apokaliptycznej, jedyna prorocza księga Nowego Testamentu, opisująca wizje dotyczące końca istnienia obecnego świata, dzieje wierzących w Jezusa Chrystusa i całej ludzkości oraz Sąd Ostateczny. Apokalipsa zawiera bardzo liczne odwołania do Starego Testamentu.\nTradycyjnie za autora jest uważany Jan Ewangelista (nie jest to całkowicie pewne, eschatologia księgi pod pewnymi względami różni się od eschatologii Ewangelii Jana). Powstanie datuje się na ostatnie lata I wieku lub okres prześladowań chrześcijan w Azji Mniejszej (po roku 68).",
+   "title": "Święto Świętych Młodzianków, Męczenników",
+   "text": "Święto Świętych Młodzianków, Męczenników (także Dzień Niewinnych Dzieci Betlejemskich) – święto liturgiczne obchodzone w Kościele katolickim 28 grudnia.\nŚwięto to obchodzone jest dla upamiętnienia Rzezi Niewiniątek dokonanej na rozkaz namiestnika Galilei Heroda w Betlejem (Mat 2, 16 BT). Młodziankowie – dzieci – oddając za Boga życie, otrzymali chrzest krwi i zasłużyli u Boga na podwójną aureolę: dziewictwa i męczeństwa. Kolekta mówi, że Młodziankowie obwieścili chwałę Bożą nie słowem, lecz śmiercią.\nŚwięci Młodziankowie są uważani za patronów chórów kościelnych.",
    "source": "Wikipedia, licencja CC BY-SA 4.0"
   }
  ]
