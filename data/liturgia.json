@@ -1,150 +1,220 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "source": "https://liturgia.wiara.pl/",
  "day": "Oktawa Narodzenia Pańskiego",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętych Młodzianków, męczenników (święto)"
+  "Świętego Tomasza Becketa (bp m)"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "1 J 1,5-2,2",
+   "ref": "1 J 2,3-11",
    "verses": [
     {
-     "c": "1",
+     "c": "2",
+     "v": 3,
+     "t": "A po tym poznajemy, że go znamy, jeśli zachowujemy jego przykazania."
+    },
+    {
+     "c": "2",
+     "v": 4,
+     "t": "Kto mówi: Znam go, a nie zachowuje jego przykazań, jest kłamcą i nie ma w nim prawdy."
+    },
+    {
+     "c": "2",
      "v": 5,
-     "t": "Przesłanie zaś, które słyszeliśmy od niego i wam zwiastujemy, jest takie: Bóg jest światłością i nie ma w nim żadnej ciemności."
+     "t": "Lecz kto zachowuje jego słowo, w nim prawdziwie wypełniła się miłość Boga. Po tym poznajemy, że w nim jesteśmy."
     },
     {
-     "c": "1",
+     "c": "2",
      "v": 6,
-     "t": "Jeśli mówimy, że mamy z nim społeczność, a chodzimy w ciemności, kłamiemy i nie czynimy prawdy."
+     "t": "Kto mówi, że w nim trwa, powinien sam postępować tak, jak on postępował."
     },
     {
-     "c": "1",
+     "c": "2",
      "v": 7,
-     "t": "A jeśli chodzimy w światłości, tak jak on jest w światłości, mamy społeczność między sobą, a krew Jezusa Chrystusa, jego Syna, oczyszcza nas z wszelkiego grzechu."
+     "t": "Bracia, nie piszę wam nowego przykazania, ale przykazanie stare, które mieliście od początku. Tym starym przykazaniem jest słowo, które słyszeliście od początku."
     },
     {
-     "c": "1",
+     "c": "2",
      "v": 8,
-     "t": "Jeśli mówimy, że nie mamy grzechu, sami siebie zwodzimy i nie ma w nas prawdy."
+     "t": "Zarazem piszę wam nowe przykazanie, które jest prawdziwe w nim i w was, ponieważ ciemność przemija, a prawdziwa światłość już świeci."
     },
     {
-     "c": "1",
+     "c": "2",
      "v": 9,
-     "t": "Jeśli wyznajemy nasze grzechy, Bóg jest wierny i sprawiedliwy, aby nam przebaczyć grzechy i oczyścić nas z wszelkiej nieprawości."
+     "t": "Kto mówi, że jest w światłości, a nienawidzi swego brata, dotąd jeszcze jest w ciemności."
     },
     {
-     "c": "1",
+     "c": "2",
      "v": 10,
-     "t": "Jeśli mówimy, że nie zgrzeszyliśmy, robimy z niego kłamcę i nie ma w nas jego słowa."
+     "t": "Kto miłuje swego brata, trwa w światłości i nie ma w nim powodu do upadku."
     },
     {
      "c": "2",
-     "v": 1,
-     "t": "Moje dzieci, piszę wam to, abyście nie grzeszyli. Jeśli jednak ktoś zgrzeszy, mamy orędownika u Ojca, Jezusa Chrystusa sprawiedliwego."
-    },
-    {
-     "c": "2",
-     "v": 2,
-     "t": "I on jest przebłaganiem za nasze grzechy, a nie tylko za nasze, lecz także [za grzechy] całego świata."
+     "v": 11,
+     "t": "Lecz kto nienawidzi swego brata, jest w ciemności i chodzi w ciemności, i nie wie, dokąd idzie, bo ciemność zaślepiła jego oczy."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps 124",
+   "ref": "Ps 96",
    "verses": [
     {
-     "c": "124",
+     "c": "96",
      "v": 1,
-     "t": "Pieśń stopni Dawida. Gdyby PAN nie był z nami, niech powie teraz Izrael;"
+     "t": "Śpiewajcie PANU nową pieśń, śpiewaj PANU, cała ziemio!"
     },
     {
-     "c": "124",
+     "c": "96",
      "v": 2,
-     "t": "Gdyby PAN nie był z nami, gdy ludzie powstawali przeciwko nam;"
+     "t": "Śpiewajcie PANU, błogosławcie jego imię, opowiadajcie o jego zbawieniu dzień po dniu."
     },
     {
-     "c": "124",
+     "c": "96",
      "v": 3,
-     "t": "Wtedy połknęliby nas żywcem, gdy płonęli gniewem przeciwko nam;"
+     "t": "Głoście wśród narodów jego chwałę, wśród wszystkich ludów jego cuda."
     },
     {
-     "c": "124",
+     "c": "96",
      "v": 4,
-     "t": "Wtedy wody zalałyby nas, [a] potok porwałby nasze dusze;"
+     "t": "Wielki bowiem jest PAN i godny wszelkiej chwały, straszliwszy nad wszystkich bogów."
     },
     {
-     "c": "124",
+     "c": "96",
      "v": 5,
-     "t": "Wtedy gwałtowne wody porwałyby nasze dusze."
+     "t": "Gdyż wszyscy bogowie narodów [są] bożkami, a PAN uczynił niebiosa."
     },
     {
-     "c": "124",
+     "c": "96",
      "v": 6,
-     "t": "Błogosławiony PAN, który nas nie wydał na pastwę ich zębom."
+     "t": "Cześć i majestat przed jego obliczem, moc i piękno w jego świątyni."
     },
     {
-     "c": "124",
+     "c": "96",
      "v": 7,
-     "t": "Nasza dusza umknęła jak ptak z sideł ptaszników; sidła się podarły, a my uciekliśmy."
+     "t": "Oddajcie PANU, rodziny narodów, oddajcie PANU chwałę i moc."
     },
     {
-     "c": "124",
+     "c": "96",
      "v": 8,
-     "t": "Nasza pomoc jest w imieniu PANA, który stworzył niebo i ziemię."
+     "t": "Oddajcie PANU chwałę jego imienia, przynieście dary i wejdźcie do jego przedsionków."
+    },
+    {
+     "c": "96",
+     "v": 9,
+     "t": "Oddajcie PANU pokłon w ozdobie świętości, niech cała ziemia drży przed nim."
+    },
+    {
+     "c": "96",
+     "v": 10,
+     "t": "Mówcie wśród pogan: PAN króluje; świat będzie utwierdzony, aby się nie poruszył, i [on] będzie sądził ludzi sprawiedliwie."
+    },
+    {
+     "c": "96",
+     "v": 11,
+     "t": "Niech się weselą niebiosa i niech raduje się ziemia; niech zaszumi morze i to, co w nim jest."
+    },
+    {
+     "c": "96",
+     "v": 12,
+     "t": "Niech radują się pola i wszystko, co jest na nich, wtedy [radośnie] wykrzykną wszystkie drzewa leśne;"
+    },
+    {
+     "c": "96",
+     "v": 13,
+     "t": "Przed obliczem PANA, bo idzie, zaprawdę idzie, aby sądzić ziemię. Będzie sądził świat w sprawiedliwości, a narody w swojej prawdzie."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Mt 2,13-18",
+   "ref": "Łk 2,22-35",
    "verses": [
     {
      "c": "2",
-     "v": 13,
-     "t": "A gdy oni odeszli, oto anioł Pana ukazał się we śnie Józefowi i powiedział: Wstań, weź dziecko oraz jego matkę i uciekaj do Egiptu, i zostań tam, aż ci powiem. Herod bowiem będzie szukał dziecka, aby je zabić."
+     "v": 22,
+     "t": "Gdy też według Prawa Mojżesza minęły dni jej oczyszczenia, przynieśli go do Jerozolimy, aby stawić go przed Panem;"
     },
     {
      "c": "2",
-     "v": 14,
-     "t": "Wstał więc, wziął w nocy dziecko oraz jego matkę i uciekł do Egiptu."
+     "v": 23,
+     "t": "(Tak jak jest napisane w Prawie Pana: Każdy mężczyzna otwierający łono będzie nazywany świętym Panu);"
     },
     {
      "c": "2",
-     "v": 15,
-     "t": "I przebywał tam aż do śmierci Heroda, aby się wypełniło, co powiedział Pan przez proroka: Z Egiptu wezwałem mego syna."
+     "v": 24,
+     "t": "I żeby złożyć ofiarę według [tego], co zostało powiedziane w Prawie Pana, parę synogarlic albo dwa gołąbki."
     },
     {
      "c": "2",
-     "v": 16,
-     "t": "Wówczas Herod, widząc, że został oszukany przez mędrców, bardzo się rozgniewał i kazał zabić wszystkie dzieci, które były w Betlejem i całej okolicy, w wieku do dwóch lat, stosownie do czasu, o którym się dokładnie dowiedział od mędrców."
+     "v": 25,
+     "t": "A był w Jerozolimie człowiek imieniem Symeon. Ten człowiek był sprawiedliwy i bogobojny, oczekujący pociechy Izraela, a Duch Święty był nad nim."
     },
     {
      "c": "2",
-     "v": 17,
-     "t": "Wtedy wypełniło się to, co zostało powiedziane przez proroka Jeremiasza:"
+     "v": 26,
+     "t": "I objawił mu Bóg przez Ducha Świętego, że nie ujrzy śmierci, dopóki nie zobaczy Chrystusa Pańskiego."
     },
     {
      "c": "2",
-     "v": 18,
-     "t": "Słychać głos w Rama, lament, płacz i wielkie zawodzenie. Rachel opłakuje swoje dzieci i nie daje się pocieszyć, bo [już] ich nie ma."
+     "v": 27,
+     "t": "Przyszedł on [prowadzony] przez Ducha [Świętego] do świątyni. A gdy rodzice wnosili dziecko – Jezusa, aby postąpić z nim według zwyczaju prawa;"
+    },
+    {
+     "c": "2",
+     "v": 28,
+     "t": "Wtedy on, wziąwszy go na ręce, chwalił Boga i mówił:"
+    },
+    {
+     "c": "2",
+     "v": 29,
+     "t": "Teraz pozwalasz odejść twemu słudze, Panie, w pokoju, według twego słowa;"
+    },
+    {
+     "c": "2",
+     "v": 30,
+     "t": "Gdyż moje oczy ujrzały twoje zbawienie;"
+    },
+    {
+     "c": "2",
+     "v": 31,
+     "t": "Które przygotowałeś wobec wszystkich ludzi;"
+    },
+    {
+     "c": "2",
+     "v": 32,
+     "t": "Światłość na oświecenie pogan i chwałę twego ludu, Izraela."
+    },
+    {
+     "c": "2",
+     "v": 33,
+     "t": "A Józef i jego matka dziwili się temu, co o nim mówiono."
+    },
+    {
+     "c": "2",
+     "v": 34,
+     "t": "I błogosławił im Symeon, i powiedział do Marii, jego matki: Oto ten położony jest na upadek i na powstanie wielu w Izraelu, i na znak, przeciwko któremu będą mówić;"
+    },
+    {
+     "c": "2",
+     "v": 35,
+     "t": "(I twoją duszę miecz przeniknie), aby myśli wielu serc zostały objawione."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Nowina, którą usłyszeliśmy od Jezusa Chrystusa i którą wam głosimy, jest taka: Bóg jest światłością, a nie ma w Nim żadnej ciemności (1J 1,5)",
+ "quote": "Po tym poznajemy, że znamy Jezusa, jeżeli zachowujemy Jego przykazania (1 J 2,3)",
  "saint_info": [
   {
-   "title": "Święto Świętych Młodzianków, Męczenników",
-   "text": "Święto Świętych Młodzianków, Męczenników (także Dzień Niewinnych Dzieci Betlejemskich) – święto liturgiczne obchodzone w Kościele katolickim 28 grudnia.\nŚwięto to obchodzone jest dla upamiętnienia Rzezi Niewiniątek dokonanej na rozkaz namiestnika Galilei Heroda w Betlejem (Mat 2, 16 BT). Młodziankowie – dzieci – oddając za Boga życie, otrzymali chrzest krwi i zasłużyli u Boga na podwójną aureolę: dziewictwa i męczeństwa. Kolekta mówi, że Młodziankowie obwieścili chwałę Bożą nie słowem, lecz śmiercią.\nŚwięci Młodziankowie są uważani za patronów chórów kościelnych.",
+   "title": "Kaplica zamkowa pw. św. Tomasza Kantuaryjskiego w Raciborzu",
+   "text": "Kaplica zamkowa pw. św. Tomasza Kantuaryjskiego  (inaczej Tomasza Becketa, tzw. perła gotyku śląskiego lub śląska Sainte-Chapelle) – wybudowana pod koniec XIII w., mieści się we wschodnim skrzydle zamku w Raciborzu-Ostrogu. Budowla pierwotnie wybudowana w stylu gotyckim, posiada jednak elementy barokowe i neogotyckie.",
    "source": "Wikipedia, licencja CC BY-SA 4.0"
   }
  ]
