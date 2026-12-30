@@ -1,61 +1,46 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "source": "https://liturgia.wiara.pl/",
  "day": "Oktawa Narodzenia Pańskiego",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętego Tomasza Becketa (bp m)"
+  "Świętego Eugeniusza (bp)"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "1 J 2,3-11",
+   "ref": "1 J 2,12-17",
    "verses": [
     {
      "c": "2",
-     "v": 3,
-     "t": "A po tym poznajemy, że go znamy, jeśli zachowujemy jego przykazania."
+     "v": 12,
+     "t": "Piszę do was, dzieci, bo zostały wam przebaczone grzechy ze względu na jego imię."
     },
     {
      "c": "2",
-     "v": 4,
-     "t": "Kto mówi: Znam go, a nie zachowuje jego przykazań, jest kłamcą i nie ma w nim prawdy."
+     "v": 13,
+     "t": "Piszę do was, ojcowie, bo poznaliście tego, który jest od początku. Piszę do was, młodzieńcy, bo zwyciężyliście złego. Piszę do was, dzieci, bo poznałyście Ojca."
     },
     {
      "c": "2",
-     "v": 5,
-     "t": "Lecz kto zachowuje jego słowo, w nim prawdziwie wypełniła się miłość Boga. Po tym poznajemy, że w nim jesteśmy."
+     "v": 14,
+     "t": "Napisałem do was, ojcowie, bo poznaliście tego, który jest od początku. Napisałem do was, młodzieńcy, bo jesteście mocni i słowo Boże w was mieszka, i zwyciężyliście złego."
     },
     {
      "c": "2",
-     "v": 6,
-     "t": "Kto mówi, że w nim trwa, powinien sam postępować tak, jak on postępował."
+     "v": 15,
+     "t": "Nie miłujcie świata ani tego, co jest na świecie. Jeśli ktoś miłuje świat, nie ma w nim miłości Ojca."
     },
     {
      "c": "2",
-     "v": 7,
-     "t": "Bracia, nie piszę wam nowego przykazania, ale przykazanie stare, które mieliście od początku. Tym starym przykazaniem jest słowo, które słyszeliście od początku."
+     "v": 16,
+     "t": "Wszystko bowiem, co jest na świecie – pożądliwość ciała, pożądliwość oczu i pycha życia – nie pochodzi od Ojca, ale od świata."
     },
     {
      "c": "2",
-     "v": 8,
-     "t": "Zarazem piszę wam nowe przykazanie, które jest prawdziwe w nim i w was, ponieważ ciemność przemija, a prawdziwa światłość już świeci."
-    },
-    {
-     "c": "2",
-     "v": 9,
-     "t": "Kto mówi, że jest w światłości, a nienawidzi swego brata, dotąd jeszcze jest w ciemności."
-    },
-    {
-     "c": "2",
-     "v": 10,
-     "t": "Kto miłuje swego brata, trwa w światłości i nie ma w nim powodu do upadku."
-    },
-    {
-     "c": "2",
-     "v": 11,
-     "t": "Lecz kto nienawidzi swego brata, jest w ciemności i chodzi w ciemności, i nie wie, dokąd idzie, bo ciemność zaślepiła jego oczy."
+     "v": 17,
+     "t": "A świat przemija wraz ze swoją pożądliwością, ale kto wypełnia wolę Boga, trwa na wieki."
     }
    ],
    "tr": "UBG"
@@ -134,87 +119,42 @@
   },
   {
    "label": "Ewangelia",
-   "ref": "Łk 2,22-35",
+   "ref": "Łk 2,36-40",
    "verses": [
     {
      "c": "2",
-     "v": 22,
-     "t": "Gdy też według Prawa Mojżesza minęły dni jej oczyszczenia, przynieśli go do Jerozolimy, aby stawić go przed Panem;"
+     "v": 36,
+     "t": "A była [tam] prorokini Anna, córka Fanuela, z pokolenia Asera, która była w bardzo podeszłym wieku, a żyła siedem lat z mężem od swego dziewictwa."
     },
     {
      "c": "2",
-     "v": 23,
-     "t": "(Tak jak jest napisane w Prawie Pana: Każdy mężczyzna otwierający łono będzie nazywany świętym Panu);"
+     "v": 37,
+     "t": "A [była] wdową [mającą] około osiemdziesięciu czterech lat, która nie opuszczała świątyni, służąc [Bogu] w postach i modlitwach dniem i nocą."
     },
     {
      "c": "2",
-     "v": 24,
-     "t": "I żeby złożyć ofiarę według [tego], co zostało powiedziane w Prawie Pana, parę synogarlic albo dwa gołąbki."
+     "v": 38,
+     "t": "Ona też, przyszedłszy w tej właśnie chwili, dziękowała Panu i mówiła o nim wszystkim, którzy oczekiwali odkupienia w Jerozolimie."
     },
     {
      "c": "2",
-     "v": 25,
-     "t": "A był w Jerozolimie człowiek imieniem Symeon. Ten człowiek był sprawiedliwy i bogobojny, oczekujący pociechy Izraela, a Duch Święty był nad nim."
+     "v": 39,
+     "t": "A gdy wykonali wszystko według prawa Pana, wrócili do Galilei, do swego miasta, Nazaretu."
     },
     {
      "c": "2",
-     "v": 26,
-     "t": "I objawił mu Bóg przez Ducha Świętego, że nie ujrzy śmierci, dopóki nie zobaczy Chrystusa Pańskiego."
-    },
-    {
-     "c": "2",
-     "v": 27,
-     "t": "Przyszedł on [prowadzony] przez Ducha [Świętego] do świątyni. A gdy rodzice wnosili dziecko – Jezusa, aby postąpić z nim według zwyczaju prawa;"
-    },
-    {
-     "c": "2",
-     "v": 28,
-     "t": "Wtedy on, wziąwszy go na ręce, chwalił Boga i mówił:"
-    },
-    {
-     "c": "2",
-     "v": 29,
-     "t": "Teraz pozwalasz odejść twemu słudze, Panie, w pokoju, według twego słowa;"
-    },
-    {
-     "c": "2",
-     "v": 30,
-     "t": "Gdyż moje oczy ujrzały twoje zbawienie;"
-    },
-    {
-     "c": "2",
-     "v": 31,
-     "t": "Które przygotowałeś wobec wszystkich ludzi;"
-    },
-    {
-     "c": "2",
-     "v": 32,
-     "t": "Światłość na oświecenie pogan i chwałę twego ludu, Izraela."
-    },
-    {
-     "c": "2",
-     "v": 33,
-     "t": "A Józef i jego matka dziwili się temu, co o nim mówiono."
-    },
-    {
-     "c": "2",
-     "v": 34,
-     "t": "I błogosławił im Symeon, i powiedział do Marii, jego matki: Oto ten położony jest na upadek i na powstanie wielu w Izraelu, i na znak, przeciwko któremu będą mówić;"
-    },
-    {
-     "c": "2",
-     "v": 35,
-     "t": "(I twoją duszę miecz przeniknie), aby myśli wielu serc zostały objawione."
+     "v": 40,
+     "t": "Dziecko zaś rosło i umacniało się w duchu, będąc pełne mądrości, a łaska Boga była nad nim."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Po tym poznajemy, że znamy Jezusa, jeżeli zachowujemy Jego przykazania (1 J 2,3)",
+ "quote": "Nie miłujcie świata ani tego, co jest na świecie. Jeśli ktoś miłuje świat, nie ma w nim miłości Ojca (1 J 2,15)",
  "saint_info": [
   {
-   "title": "Kaplica zamkowa pw. św. Tomasza Kantuaryjskiego w Raciborzu",
-   "text": "Kaplica zamkowa pw. św. Tomasza Kantuaryjskiego  (inaczej Tomasza Becketa, tzw. perła gotyku śląskiego lub śląska Sainte-Chapelle) – wybudowana pod koniec XIII w., mieści się we wschodnim skrzydle zamku w Raciborzu-Ostrogu. Budowla pierwotnie wybudowana w stylu gotyckim, posiada jednak elementy barokowe i neogotyckie.",
+   "title": "Eugeniusz de Mazenod",
+   "text": "Eugeniusz de Mazenod – kapłan, założyciel i generał zgromadzenia zakonnego Misjonarzy Oblatów Maryi Niepokalanej (OMI), biskup Marsylii, święty Kościoła katolickiego.",
    "source": "Wikipedia, licencja CC BY-SA 4.0"
   }
  ]
