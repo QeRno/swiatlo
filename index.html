@@ -830,7 +830,11 @@ stopAll();
 window.addEventListener('pagehide',()=>{stopAll();ambOff();lockOff()});
 window.addEventListener('pageshow',e=>{if(e.persisted){stopAll();playing=false;$('#player').classList.remove('open');document.body.style.overflow=''}});
 renderHome();renderSets();renderLib();syncSettings();show();
-try{if('serviceWorker' in navigator&&location.protocol==='https:'&&window.self===window.top)navigator.serviceWorker.register('sw.js')}catch(e){}
+try{if('serviceWorker' in navigator&&location.protocol==='https:'&&window.self===window.top){
+ const had=!!navigator.serviceWorker.controller;let reloaded=false;
+ navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(reg=>{reg.update();document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')reg.update()})});
+ navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!had||reloaded)return;reloaded=true;if(!playing)location.reload();else toast('Jest nowa wersja — pojawi się po zamknięciu modlitwy')});
+}}catch(e){}
 }
 </script>
 </body>
