@@ -204,6 +204,8 @@ nav a.on{color:var(--blue)}
 .vol input::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;border-radius:50%;background:#fffaf0;margin-top:-6px}
 .vol input::-moz-range-thumb{width:16px;height:16px;border:0;border-radius:50%;background:#fffaf0}
 .vol.off{opacity:.55}
+#pChant::before{content:"♪ ";opacity:.7}
+.chl{display:grid;gap:8px;margin-top:8px}
 #pDone{display:none;position:absolute;inset:0;z-index:5;place-items:center;text-align:center;padding:30px;background:radial-gradient(circle at 50% 40%,rgba(7,9,15,.55),rgba(7,9,15,.92))}
 #pDone.on{display:grid}
 #pDone h2{font-size:52px;color:#fff;margin-bottom:10px}
@@ -305,6 +307,7 @@ nav a.on{color:var(--blue)}
       </div>
       <div class="set-row" style="margin-top:10px"><label>Cichy śpiew mnichów w tle</label><button class="tog" id="sMusic" role="switch" aria-label="Muzyka w tle"></button></div>
       <div style="padding:6px 0 10px"><label for="sVol">Głośność śpiewu: <b id="volV"></b></label><input type="range" id="sVol" min="0" max="100" step="1"></div>
+      <label>Który śpiew</label><div class="chl" id="sChant"></div>
       <div class="set-row"><label>Obrazy w modlitwie</label><button class="tog" id="sArt" role="switch" aria-label="Obrazy w modlitwie"></button></div>
       <details style="margin-top:8px"><summary class="small mute">Głos zapasowy (dla tekstów bez nagrania)</summary>
         <select class="inp" id="sVoice" style="margin-top:8px"></select>
@@ -355,6 +358,7 @@ nav a.on{color:var(--blue)}
       <button class="pill" id="pMusic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>Śpiew</button>
       <button class="pill" id="pVoice"></button>
       <label class="pill vol" id="pVolBox" aria-label="Głośność śpiewu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg><input type="range" id="pVol" min="0" max="100" step="1"></label>
+      <button class="pill" id="pChant" aria-label="Następny śpiew" hidden></button>
     </div>
   </div>
   <div id="pDone"><div><h2>Bóg zapłać</h2><p id="pDoneT"></p><button class="btn" id="pDoneB" style="background:#f4f1e9;color:#0b1226">Zakończ</button></div></div>
@@ -596,14 +600,33 @@ async function playOnce(key,text,btn){
 }
 
 /* ---------- MUZYKA W TLE ---------- */
-let AC=null,amb=null,chantBuf=null,chantLoading=null;
-function loadChant(){if(chantBuf)return Promise.resolve(chantBuf);if(chantLoading)return chantLoading;
- chantLoading=fetch('audio/spiew.mp3').then(r=>r.arrayBuffer()).then(b=>new Promise((ok,no)=>AC.decodeAudioData(b,ok,no))).then(x=>chantBuf=x).catch(()=>{chantLoading=null;return null});return chantLoading}
+const CH=[
+ ['salve','Salve Regina','Witaj, Królowo','Salve, Regina, Mater misericordiae, vita, dulcedo, et spes nostra, salve. Ad te clamamus, exsules filii Hevae. Ad te suspiramus, gementes et flentes in hac lacrimarum valle. Eia ergo, advocata nostra, illos tuos misericordes oculos ad nos converte. Et Iesum, benedictum fructum ventris tui, nobis post hoc exsilium ostende. O clemens, O pia, O dulcis Virgo Maria.','Witaj, Królowo, Matko miłosierdzia, życie, słodyczy i nadziejo nasza, witaj! Do Ciebie wołamy wygnańcy, synowie Ewy, do Ciebie wzdychamy, jęcząc i płacząc na tym łez padole. Przeto, Orędowniczko nasza, one miłosierne oczy Twoje na nas zwróć, a Jezusa, błogosławiony owoc żywota Twojego, po tym wygnaniu nam okaż. O łaskawa, o litościwa, o słodka Panno Maryjo!'],
+ ['ave','Ave Maria','Zdrowaś Maryjo','Ave Maria, gratia plena, Dominus tecum. Benedicta tu in mulieribus, et benedictus fructus ventris tui, Iesus. Sancta Maria, Mater Dei, ora pro nobis peccatoribus, nunc et in hora mortis nostrae. Amen.',ZM_A+' '+ZM_B],
+ ['pater','Pater noster','Ojcze nasz','Pater noster, qui es in caelis, sanctificetur nomen tuum. Adveniat regnum tuum. Fiat voluntas tua, sicut in caelo et in terra. Panem nostrum quotidianum da nobis hodie, et dimitte nobis debita nostra, sicut et nos dimittimus debitoribus nostris. Et ne nos inducas in tentationem, sed libera nos a malo. Amen.','Ojcze nasz, któryś jest w niebie, święć się imię Twoje, przyjdź królestwo Twoje, bądź wola Twoja jako w niebie, tak i na ziemi. Chleba naszego powszedniego daj nam dzisiaj i odpuść nam nasze winy, jako i my odpuszczamy naszym winowajcom. I nie wódź nas na pokuszenie, ale nas zbaw ode złego. Amen.'],
+ ['maris','Ave maris stella','Witaj, Gwiazdo morza','Ave maris stella, Dei Mater alma, atque semper Virgo, felix caeli porta. Sumens illud Ave Gabrielis ore, funda nos in pace, mutans Evae nomen. Sit laus Deo Patri, summo Christo decus, Spiritui Sancto, tribus honor unus. Amen.','Witaj, Gwiazdo morza, dobra Matko Boża, zawsze Dziewico, szczęśliwa bramo nieba. Ty, która przyjęłaś „Ave” z ust Gabriela, umocnij nas w pokoju, odmieniając imię Ewy. Chwała Bogu Ojcu, cześć Chrystusowi Najwyższemu i Duchowi Świętemu — Trzem jedna chwała. Amen.'],
+ ['agnus','Kyrie · Agnus Dei','Panie, zmiłuj się · Baranku Boży','Kyrie eleison. Christe eleison. Kyrie eleison. Agnus Dei, qui tollis peccata mundi, miserere nobis. Agnus Dei, qui tollis peccata mundi, miserere nobis. Agnus Dei, qui tollis peccata mundi, dona nobis pacem.','Panie, zmiłuj się nad nami. Chryste, zmiłuj się nad nami. Panie, zmiłuj się nad nami. Baranku Boży, który gładzisz grzechy świata, zmiłuj się nad nami. Baranku Boży, który gładzisz grzechy świata, zmiłuj się nad nami. Baranku Boży, który gładzisz grzechy świata, obdarz nas pokojem.'],
+ ['spiew','Chorał bez słów','sam śpiew, bez tekstu','','']
+];
+if(!S.chant)S.chant='all';
+let AC=null,amb=null;const BUF={};
+const chantUrl=k=>k==='spiew'?'audio/spiew.mp3':'audio/chant/'+k+'.mp3';
+function loadBuf(k){if(BUF[k])return BUF[k];BUF[k]=fetch(chantUrl(k)).then(r=>r.arrayBuffer()).then(b=>new Promise((ok,no)=>AC.decodeAudioData(b,ok,no))).catch(()=>{delete BUF[k];return null});return BUF[k]}
+let chantPos=doy%5;
+function chantLabel(i){const el=$('#pChant');if(el)el.textContent=i==null?'':CH[i][1]}
+function playChant(me,first){
+ if(amb!==me)return;const single=S.chant!=='all';
+ const i=single?Math.max(0,CH.findIndex(c=>c[0]===S.chant)):(chantPos++%CH.length);
+ loadBuf(CH[i][0]).then(buf=>{if(!buf||amb!==me)return;
+  const src=AC.createBufferSource();src.buffer=buf;src.loop=single;src.connect(me.g);
+  src.onended=()=>{if(amb===me&&me.src===src)setTimeout(()=>playChant(me,false),600)};
+  src.start();me.src=src;me.i=i;chantLabel(i);
+  if(first){me.g.gain.setValueAtTime(0,AC.currentTime);me.g.gain.linearRampToValueAtTime(chantGain(),AC.currentTime+4)}})}
+function chantSkip(){if(!amb||!amb.src)return;const old=amb.src;amb.src=null;try{old.stop()}catch(e){}if(S.chant!=='all'){const k=CH.findIndex(c=>c[0]===S.chant);S.chant=CH[(k+1)%CH.length][0];save();syncSettings()}playChant(amb,false)}
 function ambOn(){try{try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
  AC=AC||new(window.AudioContext||window.webkitAudioContext)();AC.resume();if(amb)return;
- const g=AC.createGain();g.gain.value=0;g.connect(AC.destination);amb={g,src:null};const me=amb;
- loadChant().then(buf=>{if(!buf||amb!==me)return;const src=AC.createBufferSource();src.buffer=buf;src.loop=true;src.connect(g);src.start();me.src=src;
-  g.gain.setValueAtTime(0,AC.currentTime);g.gain.linearRampToValueAtTime(chantGain(),AC.currentTime+4)})}catch(e){}}
+ const g=AC.createGain();g.gain.value=0;g.connect(AC.destination);amb={g,src:null};playChant(amb,true)}catch(e){}}
+function ambOff(){if(!amb)return;const{g,src}=amb;amb=null;chantLabel(null);try{const t=AC.currentTime;g.gain.cancelScheduledValues(t);g.gain.setValueAtTime(g.gain.value,t);g.gain.linearRampToValueAtTime(0,t+1.5);setTimeout(()=>{try{src&&src.stop()}catch(e){}},1700)}catch(e){}}
 const chantGain=()=>Math.pow(S.chantVol/100,1.6)*0.9;
 function applyVol(){try{if(amb&&AC){const t=AC.currentTime;amb.g.gain.cancelScheduledValues(t);amb.g.gain.setTargetAtTime(chantGain(),t,.12)}}catch(e){}}
 function ambOff(){if(!amb)return;const{g,src}=amb;amb=null;try{const t=AC.currentTime;g.gain.cancelScheduledValues(t);g.gain.setValueAtTime(g.gain.value,t);g.gain.linearRampToValueAtTime(0,t+1.5);setTimeout(()=>{try{src&&src.stop()}catch(e){}},1700)}catch(e){}}
@@ -736,6 +759,8 @@ $('#pPlay').onclick=e=>{if(!e.isTrusted)return;if(playing)pause();else run()};
 $('#pPrev').onclick=()=>go(idx-1);$('#pNext').onclick=()=>go(idx+1);
 $('#pVoice').onclick=()=>{const k=Object.keys(VOICES);const was=playing,i=idx;pause();S.lektor=k[(k.indexOf(S.lektor)+1)%k.length];save();timeline();pills();syncSettings();toast('Lektor: '+VOICES[S.lektor][0]+' — '+VOICES[S.lektor][1]);go(i);if(was)setTimeout(()=>run(),150)};
 $('#pVol').addEventListener('input',e=>{S.chantVol=+e.target.value;e.target.style.setProperty('--p',S.chantVol+'%');if(!S.music&&S.chantVol>0){S.music=true;if(playing)ambOn()}if(S.chantVol===0&&S.music){S.music=false;ambOff()}applyVol();save();$('#pMusic').classList.toggle('on',S.music);$('#pVolBox').classList.toggle('off',!S.music);syncSettings()});
+$('#pChant').onclick=()=>chantSkip();
+new MutationObserver(()=>{$('#pChant').hidden=!$('#pChant').textContent}).observe($('#pChant'),{childList:true,characterData:true,subtree:true});
 $('#pClose').onclick=closePlayer;$('#pDoneB').onclick=closePlayer;
 $('#pGap').onclick=()=>{if(S.art&&curArt)toast(cred(curArt))};
 $('#pMode').onclick=()=>{const k=Object.keys(MODES);S.mode=k[(k.indexOf(S.mode)+1)%k.length];save();pills();syncSettings();toast(MODES[S.mode])};
@@ -747,7 +772,7 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 function syncSettings(){
  $('#sName').value=S.name;$('#sRate').value=S.rate;$('#rateV').textContent=S.rate.toFixed(2)+'×';
  document.querySelectorAll('#sMode button').forEach(b=>b.classList.toggle('on',b.dataset.m===S.mode));
- $('#sMusic').classList.toggle('on',S.music);$('#sVol').value=S.chantVol;$('#volV').textContent=S.chantVol+'%';$('#sArt').classList.toggle('on',S.art);
+ $('#sMusic').classList.toggle('on',S.music);$('#sVol').value=S.chantVol;$('#sChant').innerHTML=[['all','Wszystkie po kolei','zmieniają się same']].concat(CH.map(c=>[c[0],c[1],c[2]])).map(([k,t,d])=>`<button class="vc ${k===S.chant?'on':''}" data-ch="${k}"><i></i><div><b>${esc(t)}</b><small>${esc(d)}</small></div>${k!=='all'&&k!=='spiew'?`<span class="small mute" data-txt="${k}">tekst</span>`:''}</button>`).join('');$('#volV').textContent=S.chantVol+'%';$('#sArt').classList.toggle('on',S.art);
  $('#sRem').value=S.rem;pushUI();
  $('#audInfo').textContent='Dotknij głosu, żeby go wybrać i posłuchać. Intencje czyta głos systemowy telefonu.';
  $('#sVoices').innerHTML=Object.entries(VOICES).map(([k,v])=>`<button class="vc ${k===S.lektor?'on':''}" data-vc="${k}"><i></i><div><b>${v[0]}</b><small>${v[1]}</small></div><span class="small mute">▶ próbka</span></button>`).join('');
@@ -757,6 +782,8 @@ $('#sVoice').addEventListener('change',e=>{S.voice=e.target.value;save()});
 $('#sRate').addEventListener('input',e=>{S.rate=+e.target.value;save();$('#rateV').textContent=S.rate.toFixed(2)+'×';pills()});
 $('#sMode').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S.mode=b.dataset.m;save();syncSettings();pills()});
 $('#sMusic').onclick=()=>{S.music=!S.music;save();syncSettings();pills()};
+$('#sChant').addEventListener('click',e=>{const t=e.target.closest('[data-txt]');if(t){e.stopPropagation();const c=CH.find(x=>x[0]===t.dataset.txt);openCustom(c[1],`<h3 class="rh">Po łacinie</h3><p class="rt" style="font-style:italic">${esc(c[3])}</p><h3 class="rh">Po polsku</h3><p class="rt">${esc(c[4])}</p>`,'d1');return}
+ const b=e.target.closest('[data-ch]');if(!b)return;S.chant=b.dataset.ch;save();syncSettings();if(amb){const me=amb;try{me.src&&me.src.stop()}catch(x){}me.src=null;playChant(me,false)}});
 $('#sVol').addEventListener('input',e=>{S.chantVol=+e.target.value;save();$('#volV').textContent=S.chantVol+'%';applyVol();pills()});
 $('#sArt').onclick=()=>{S.art=!S.art;save();syncSettings();pills()};
 $('#sVoices').addEventListener('click',e=>{const b=e.target.closest('[data-vc]');if(!b)return;S.lektor=b.dataset.vc;save();syncSettings();pills();stopAll();const tok=++runId;clip('zdrowas_a',ZM_A,tok)});
