@@ -1,46 +1,36 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "source": "https://liturgia.wiara.pl/",
  "day": "Oktawa Narodzenia Pańskiego",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętego Eugeniusza (bp)"
+  "Świętego Sylwestra I (p)"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "1 J 2,12-17",
+   "ref": "1 J 2,18-21",
    "verses": [
     {
      "c": "2",
-     "v": 12,
-     "t": "Piszę do was, dzieci, bo zostały wam przebaczone grzechy ze względu na jego imię."
+     "v": 18,
+     "t": "Dzieci, to [już] ostatnia godzina i jak słyszeliście, że antychryst ma przyjść, tak teraz pojawiło się wielu antychrystów. Stąd wiemy, że jest [już] ostatnia godzina."
     },
     {
      "c": "2",
-     "v": 13,
-     "t": "Piszę do was, ojcowie, bo poznaliście tego, który jest od początku. Piszę do was, młodzieńcy, bo zwyciężyliście złego. Piszę do was, dzieci, bo poznałyście Ojca."
+     "v": 19,
+     "t": "Wyszli spośród nas, ale nie byli z nas. Gdyby bowiem byli z nas, zostaliby z nami. Lecz [wyszli spośród nas], aby się okazało, że nie wszyscy są z nas."
     },
     {
      "c": "2",
-     "v": 14,
-     "t": "Napisałem do was, ojcowie, bo poznaliście tego, który jest od początku. Napisałem do was, młodzieńcy, bo jesteście mocni i słowo Boże w was mieszka, i zwyciężyliście złego."
+     "v": 20,
+     "t": "Ale wy macie namaszczenie od Świętego i wiecie wszystko."
     },
     {
      "c": "2",
-     "v": 15,
-     "t": "Nie miłujcie świata ani tego, co jest na świecie. Jeśli ktoś miłuje świat, nie ma w nim miłości Ojca."
-    },
-    {
-     "c": "2",
-     "v": 16,
-     "t": "Wszystko bowiem, co jest na świecie – pożądliwość ciała, pożądliwość oczu i pycha życia – nie pochodzi od Ojca, ale od świata."
-    },
-    {
-     "c": "2",
-     "v": 17,
-     "t": "A świat przemija wraz ze swoją pożądliwością, ale kto wypełnia wolę Boga, trwa na wieki."
+     "v": 21,
+     "t": "Napisałem do was nie [dlatego], że nie znaliście prawdy, ale dlatego, że ją znacie i że żadne kłamstwo nie wywodzi się z prawdy."
     }
    ],
    "tr": "UBG"
@@ -119,42 +109,107 @@
   },
   {
    "label": "Ewangelia",
-   "ref": "Łk 2,36-40",
+   "ref": "J 1,1-18",
    "verses": [
     {
-     "c": "2",
-     "v": 36,
-     "t": "A była [tam] prorokini Anna, córka Fanuela, z pokolenia Asera, która była w bardzo podeszłym wieku, a żyła siedem lat z mężem od swego dziewictwa."
+     "c": "1",
+     "v": 1,
+     "t": "Na początku było Słowo, a Słowo było u Boga i Bogiem było Słowo."
     },
     {
-     "c": "2",
-     "v": 37,
-     "t": "A [była] wdową [mającą] około osiemdziesięciu czterech lat, która nie opuszczała świątyni, służąc [Bogu] w postach i modlitwach dniem i nocą."
+     "c": "1",
+     "v": 2,
+     "t": "Ono było na początku u Boga."
     },
     {
-     "c": "2",
-     "v": 38,
-     "t": "Ona też, przyszedłszy w tej właśnie chwili, dziękowała Panu i mówiła o nim wszystkim, którzy oczekiwali odkupienia w Jerozolimie."
+     "c": "1",
+     "v": 3,
+     "t": "Wszystko przez nie się stało, a bez niego nic się nie stało, co się stało."
     },
     {
-     "c": "2",
-     "v": 39,
-     "t": "A gdy wykonali wszystko według prawa Pana, wrócili do Galilei, do swego miasta, Nazaretu."
+     "c": "1",
+     "v": 4,
+     "t": "W nim było życie, a życie było światłością ludzi."
     },
     {
-     "c": "2",
-     "v": 40,
-     "t": "Dziecko zaś rosło i umacniało się w duchu, będąc pełne mądrości, a łaska Boga była nad nim."
+     "c": "1",
+     "v": 5,
+     "t": "A ta światłość świeci w ciemności, ale ciemność jej nie ogarnęła."
+    },
+    {
+     "c": "1",
+     "v": 6,
+     "t": "Był człowiek posłany od Boga, któremu na imię było Jan."
+    },
+    {
+     "c": "1",
+     "v": 7,
+     "t": "Przyszedł on na świadectwo, aby świadczyć o tej światłości, by wszyscy przez niego uwierzyli."
+    },
+    {
+     "c": "1",
+     "v": 8,
+     "t": "Nie był on tą światłością, ale [przyszedł], aby świadczyć o tej światłości."
+    },
+    {
+     "c": "1",
+     "v": 9,
+     "t": "[Ten] był tą prawdziwą światłością, która oświeca każdego człowieka przychodzącego na świat."
+    },
+    {
+     "c": "1",
+     "v": 10,
+     "t": "Był na świecie, a świat został przez niego stworzony, ale świat go nie poznał."
+    },
+    {
+     "c": "1",
+     "v": 11,
+     "t": "Do swej własności przyszedł, ale swoi go nie przyjęli."
+    },
+    {
+     "c": "1",
+     "v": 12,
+     "t": "Lecz wszystkim tym, którzy go przyjęli, dał moc, aby się stali synami Bożymi, [to jest] tym, którzy wierzą w jego imię;"
+    },
+    {
+     "c": "1",
+     "v": 13,
+     "t": "Którzy są narodzeni nie z krwi ani z woli ciała, ani z woli mężczyzny, ale z Boga."
+    },
+    {
+     "c": "1",
+     "v": 14,
+     "t": "A to Słowo stało się ciałem i mieszkało wśród nas (i widzieliśmy jego chwałę, chwałę jako jednorodzonego od Ojca), pełne łaski i prawdy."
+    },
+    {
+     "c": "1",
+     "v": 15,
+     "t": "Jan świadczył o nim i wołał: To był ten, o którym mówiłem: Ten, który po mnie przychodzi, uprzedził mnie, bo wcześniej był niż ja."
+    },
+    {
+     "c": "1",
+     "v": 16,
+     "t": "A z jego pełni my wszyscy otrzymaliśmy i łaskę za łaskę."
+    },
+    {
+     "c": "1",
+     "v": 17,
+     "t": "Prawo bowiem zostało dane przez Mojżesza, [a] łaska i prawda przyszły przez Jezusa Chrystusa."
+    },
+    {
+     "c": "1",
+     "v": 18,
+     "t": "Boga nikt nigdy nie widział. Jednorodzony Syn, który jest w łonie Ojca, on [nam o nim] opowiedział."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "Nie miłujcie świata ani tego, co jest na świecie. Jeśli ktoś miłuje świat, nie ma w nim miłości Ojca (1 J 2,15)",
+ "quote": "A Słowo stało się ciałem i zamieszkało wśród nas. I oglądaliśmy Jego chwałę, chwałę, jaką Jednorodzony otrzymuje od ojca, pełen łaski i prawdy (J 1,14)",
  "saint_info": [
   {
-   "title": "Eugeniusz de Mazenod",
-   "text": "Eugeniusz de Mazenod – kapłan, założyciel i generał zgromadzenia zakonnego Misjonarzy Oblatów Maryi Niepokalanej (OMI), biskup Marsylii, święty Kościoła katolickiego.",
+   "title": "Sylwester",
+   "text": "Sylwester – imię męskie pochodzenia łacińskiego. Wywodzi się od łac. silvestris oznaczającego „żyjący w lesie”, „dziki”. Poświadczone w Polsce od 1220 roku. Dawniej uważano, że imię Lasota powstało jako odpowiednik znaczeniowy Sylwestra, jednak Lasota jest poświadczony na ziemiach polskich w dokumentach wcześniej i był szerzej nadawany.",
    "source": "Wikipedia, licencja CC BY-SA 4.0"
   }
  ]
