@@ -1,215 +1,168 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "source": "https://liturgia.wiara.pl/",
  "day": "Oktawa Narodzenia Pańskiego",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętego Sylwestra I (p)"
+  "Świętej Bożej Rodzicielki Maryi (uroczystość)",
+  "I Piątek Miesiąca"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "1 J 2,18-21",
+   "ref": "Lb 6,22-27",
    "verses": [
     {
-     "c": "2",
-     "v": 18,
-     "t": "Dzieci, to [już] ostatnia godzina i jak słyszeliście, że antychryst ma przyjść, tak teraz pojawiło się wielu antychrystów. Stąd wiemy, że jest [już] ostatnia godzina."
+     "c": "6",
+     "v": 22,
+     "t": "Potem PAN powiedział do Mojżesza:"
     },
     {
-     "c": "2",
-     "v": 19,
-     "t": "Wyszli spośród nas, ale nie byli z nas. Gdyby bowiem byli z nas, zostaliby z nami. Lecz [wyszli spośród nas], aby się okazało, że nie wszyscy są z nas."
+     "c": "6",
+     "v": 23,
+     "t": "Powiedz Aaronowi i jego synom: Tak będziecie błogosławić synów Izraela, mówiąc do nich:"
     },
     {
-     "c": "2",
-     "v": 20,
-     "t": "Ale wy macie namaszczenie od Świętego i wiecie wszystko."
+     "c": "6",
+     "v": 24,
+     "t": "Niech ci błogosławi PAN i niech cię strzeże;"
     },
     {
-     "c": "2",
-     "v": 21,
-     "t": "Napisałem do was nie [dlatego], że nie znaliście prawdy, ale dlatego, że ją znacie i że żadne kłamstwo nie wywodzi się z prawdy."
+     "c": "6",
+     "v": 25,
+     "t": "Niech PAN rozjaśni nad tobą swoje oblicze i niech ci będzie łaskawy;"
+    },
+    {
+     "c": "6",
+     "v": 26,
+     "t": "Niech PAN zwróci ku tobie swoje oblicze i niech da ci pokój."
+    },
+    {
+     "c": "6",
+     "v": 27,
+     "t": "I będą wzywać mojego imienia nad synami Izraela, a ja im będę błogosławił."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps 96",
+   "ref": "Ps 67",
    "verses": [
     {
-     "c": "96",
+     "c": "67",
      "v": 1,
-     "t": "Śpiewajcie PANU nową pieśń, śpiewaj PANU, cała ziemio!"
+     "t": "Przewodnikowi chóru, na Neginot. Psalm i pieśń. Niech Bóg się zmiłuje nad nami i błogosławi nam, niech rozjaśni nad nami swoje oblicze. Sela."
     },
     {
-     "c": "96",
+     "c": "67",
      "v": 2,
-     "t": "Śpiewajcie PANU, błogosławcie jego imię, opowiadajcie o jego zbawieniu dzień po dniu."
+     "t": "Aby poznano na ziemi twoją drogę, wśród wszystkich narodów twoje zbawienie."
     },
     {
-     "c": "96",
+     "c": "67",
      "v": 3,
-     "t": "Głoście wśród narodów jego chwałę, wśród wszystkich ludów jego cuda."
+     "t": "Niech cię wysławiają ludy, o Boże, niech cię wysławiają wszystkie ludy."
     },
     {
-     "c": "96",
+     "c": "67",
      "v": 4,
-     "t": "Wielki bowiem jest PAN i godny wszelkiej chwały, straszliwszy nad wszystkich bogów."
+     "t": "Niech narody się radują i wykrzykują, bo ty będziesz sądził ludy sprawiedliwie i rządzić będziesz narodami na ziemi. Sela."
     },
     {
-     "c": "96",
+     "c": "67",
      "v": 5,
-     "t": "Gdyż wszyscy bogowie narodów [są] bożkami, a PAN uczynił niebiosa."
+     "t": "Niech cię wysławiają ludy, o Boże, niech cię wysławiają wszystkie ludy."
     },
     {
-     "c": "96",
+     "c": "67",
      "v": 6,
-     "t": "Cześć i majestat przed jego obliczem, moc i piękno w jego świątyni."
+     "t": "[Wtedy] ziemia wyda swój plon i Bóg, nasz Bóg, będzie nam błogosławić."
     },
     {
-     "c": "96",
+     "c": "67",
      "v": 7,
-     "t": "Oddajcie PANU, rodziny narodów, oddajcie PANU chwałę i moc."
+     "t": "Niech nam Bóg błogosławi i niech się go boją wszystkie krańce ziemi."
+    }
+   ],
+   "tr": "UBG"
+  },
+  {
+   "label": "Drugie czytanie",
+   "ref": "Ga 4,4-7",
+   "verses": [
+    {
+     "c": "4",
+     "v": 4,
+     "t": "Lecz gdy nadeszła pełnia czasu, Bóg posłał swego Syna, zrodzonego z kobiety, zrodzonego pod prawem;"
     },
     {
-     "c": "96",
-     "v": 8,
-     "t": "Oddajcie PANU chwałę jego imienia, przynieście dary i wejdźcie do jego przedsionków."
+     "c": "4",
+     "v": 5,
+     "t": "Aby wykupił tych, którzy [byli] pod prawem, abyśmy dostąpili usynowienia."
     },
     {
-     "c": "96",
-     "v": 9,
-     "t": "Oddajcie PANU pokłon w ozdobie świętości, niech cała ziemia drży przed nim."
+     "c": "4",
+     "v": 6,
+     "t": "A ponieważ jesteście synami, Bóg posłał do waszych serc Ducha swego Syna, wołającego: Abba, Ojcze!"
     },
     {
-     "c": "96",
-     "v": 10,
-     "t": "Mówcie wśród pogan: PAN króluje; świat będzie utwierdzony, aby się nie poruszył, i [on] będzie sądził ludzi sprawiedliwie."
-    },
-    {
-     "c": "96",
-     "v": 11,
-     "t": "Niech się weselą niebiosa i niech raduje się ziemia; niech zaszumi morze i to, co w nim jest."
-    },
-    {
-     "c": "96",
-     "v": 12,
-     "t": "Niech radują się pola i wszystko, co jest na nich, wtedy [radośnie] wykrzykną wszystkie drzewa leśne;"
-    },
-    {
-     "c": "96",
-     "v": 13,
-     "t": "Przed obliczem PANA, bo idzie, zaprawdę idzie, aby sądzić ziemię. Będzie sądził świat w sprawiedliwości, a narody w swojej prawdzie."
+     "c": "4",
+     "v": 7,
+     "t": "Tak więc już nie jesteś sługą, ale synem, a jeśli synem, [to] i dziedzicem Bożym przez Chrystusa."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "J 1,1-18",
+   "ref": "Łk 2,16-21",
    "verses": [
     {
-     "c": "1",
-     "v": 1,
-     "t": "Na początku było Słowo, a Słowo było u Boga i Bogiem było Słowo."
-    },
-    {
-     "c": "1",
-     "v": 2,
-     "t": "Ono było na początku u Boga."
-    },
-    {
-     "c": "1",
-     "v": 3,
-     "t": "Wszystko przez nie się stało, a bez niego nic się nie stało, co się stało."
-    },
-    {
-     "c": "1",
-     "v": 4,
-     "t": "W nim było życie, a życie było światłością ludzi."
-    },
-    {
-     "c": "1",
-     "v": 5,
-     "t": "A ta światłość świeci w ciemności, ale ciemność jej nie ogarnęła."
-    },
-    {
-     "c": "1",
-     "v": 6,
-     "t": "Był człowiek posłany od Boga, któremu na imię było Jan."
-    },
-    {
-     "c": "1",
-     "v": 7,
-     "t": "Przyszedł on na świadectwo, aby świadczyć o tej światłości, by wszyscy przez niego uwierzyli."
-    },
-    {
-     "c": "1",
-     "v": 8,
-     "t": "Nie był on tą światłością, ale [przyszedł], aby świadczyć o tej światłości."
-    },
-    {
-     "c": "1",
-     "v": 9,
-     "t": "[Ten] był tą prawdziwą światłością, która oświeca każdego człowieka przychodzącego na świat."
-    },
-    {
-     "c": "1",
-     "v": 10,
-     "t": "Był na świecie, a świat został przez niego stworzony, ale świat go nie poznał."
-    },
-    {
-     "c": "1",
-     "v": 11,
-     "t": "Do swej własności przyszedł, ale swoi go nie przyjęli."
-    },
-    {
-     "c": "1",
-     "v": 12,
-     "t": "Lecz wszystkim tym, którzy go przyjęli, dał moc, aby się stali synami Bożymi, [to jest] tym, którzy wierzą w jego imię;"
-    },
-    {
-     "c": "1",
-     "v": 13,
-     "t": "Którzy są narodzeni nie z krwi ani z woli ciała, ani z woli mężczyzny, ale z Boga."
-    },
-    {
-     "c": "1",
-     "v": 14,
-     "t": "A to Słowo stało się ciałem i mieszkało wśród nas (i widzieliśmy jego chwałę, chwałę jako jednorodzonego od Ojca), pełne łaski i prawdy."
-    },
-    {
-     "c": "1",
-     "v": 15,
-     "t": "Jan świadczył o nim i wołał: To był ten, o którym mówiłem: Ten, który po mnie przychodzi, uprzedził mnie, bo wcześniej był niż ja."
-    },
-    {
-     "c": "1",
+     "c": "2",
      "v": 16,
-     "t": "A z jego pełni my wszyscy otrzymaliśmy i łaskę za łaskę."
+     "t": "Spiesząc się więc, przyszli i znaleźli Marię, Józefa i niemowlę leżące w żłobie."
     },
     {
-     "c": "1",
+     "c": "2",
      "v": 17,
-     "t": "Prawo bowiem zostało dane przez Mojżesza, [a] łaska i prawda przyszły przez Jezusa Chrystusa."
+     "t": "A ujrzawszy, rozgłosili to, co zostało im powiedziane o tym dziecku."
     },
     {
-     "c": "1",
+     "c": "2",
      "v": 18,
-     "t": "Boga nikt nigdy nie widział. Jednorodzony Syn, który jest w łonie Ojca, on [nam o nim] opowiedział."
+     "t": "A wszyscy, którzy słyszeli, dziwili się temu, co pasterze im mówili."
+    },
+    {
+     "c": "2",
+     "v": 19,
+     "t": "Lecz Maria zachowywała wszystkie te słowa, rozważając je w swoim sercu."
+    },
+    {
+     "c": "2",
+     "v": 20,
+     "t": "I wrócili pasterze, wielbiąc i chwaląc Boga za wszystko, co słyszeli i widzieli, tak jak im zostało powiedziane."
+    },
+    {
+     "c": "2",
+     "v": 21,
+     "t": "A gdy minęło osiem dni i [należało] obrzezać dziecko, nadano mu imię Jezus, którym nazwał je anioł, zanim się poczęło w łonie."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "A Słowo stało się ciałem i zamieszkało wśród nas. I oglądaliśmy Jego chwałę, chwałę, jaką Jednorodzony otrzymuje od ojca, pełen łaski i prawdy (J 1,14)",
+ "quote": "A zatem nie jesteś już niewolnikiem, lecz synem. Jeżeli zaś synem, to i dziedzicem z woli Bożej (Ga 4,7)",
  "saint_info": [
   {
-   "title": "Sylwester",
-   "text": "Sylwester – imię męskie pochodzenia łacińskiego. Wywodzi się od łac. silvestris oznaczającego „żyjący w lesie”, „dziki”. Poświadczone w Polsce od 1220 roku. Dawniej uważano, że imię Lasota powstało jako odpowiednik znaczeniowy Sylwestra, jednak Lasota jest poświadczony na ziemiach polskich w dokumentach wcześniej i był szerzej nadawany.",
+   "title": "Obraz Matki Bożej Pocieszenia (Kawnice)",
+   "text": "Obraz Matki Bożej Pocieszenia w Kawnicach – obraz Matki Bożej w Kawnicach, we wsi położonej niedaleko Konina.",
+   "source": "Wikipedia, licencja CC BY-SA 4.0"
+  },
+  {
+   "title": "Ukrzyżowanie Jezusa Chrystusa",
+   "text": "Ukrzyżowanie Jezusa Chrystusa – najważniejsze, obok zmartwychwstania Jezusa Chrystusa, wydarzenie opisane w Nowym Testamencie, dotyczące ukrzyżowania Jezusa Chrystusa. W chrześcijaństwie jest uważane za wydarzenie o charakterze zbawczym i stanowi (obok zmartwychwstania) główny temat nauki o odkupieniu.",
    "source": "Wikipedia, licencja CC BY-SA 4.0"
   }
  ]
