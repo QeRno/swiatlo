@@ -1,168 +1,176 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "source": "https://liturgia.wiara.pl/",
- "day": "Oktawa Narodzenia Pańskiego",
+ "day": "1. tydzień po Narodzeniu Pańskim",
  "psalter": "",
  "lectionary": "",
  "saints": [
-  "Świętej Bożej Rodzicielki Maryi (uroczystość)",
-  "I Piątek Miesiąca"
+  "Świętych Bazylego Wielkiego i Grzegorza z Nazjanzu, biskupów i doktorów Kościoła (wspomnienie)",
+  "I Sobota Miesiąca"
  ],
  "readings": [
   {
    "label": "Pierwsze czytanie",
-   "ref": "Lb 6,22-27",
+   "ref": "1 J 2,22-28",
    "verses": [
     {
-     "c": "6",
+     "c": "2",
      "v": 22,
-     "t": "Potem PAN powiedział do Mojżesza:"
+     "t": "Któż jest kłamcą? Czy nie ten, kto zaprzecza, że Jezus jest Chrystusem? Ten jest antychrystem, który wypiera się Ojca i Syna."
     },
     {
-     "c": "6",
+     "c": "2",
      "v": 23,
-     "t": "Powiedz Aaronowi i jego synom: Tak będziecie błogosławić synów Izraela, mówiąc do nich:"
+     "t": "Każdy, kto wypiera się Syna, nie ma i Ojca. Kto zaś wyznaje Syna, ma i Ojca."
     },
     {
-     "c": "6",
+     "c": "2",
      "v": 24,
-     "t": "Niech ci błogosławi PAN i niech cię strzeże;"
+     "t": "[To] więc, co słyszeliście od początku, niech w was pozostanie. Jeśli pozostanie w was to, co słyszeliście od początku, to i wy pozostaniecie w Synu i w Ojcu."
     },
     {
-     "c": "6",
+     "c": "2",
      "v": 25,
-     "t": "Niech PAN rozjaśni nad tobą swoje oblicze i niech ci będzie łaskawy;"
+     "t": "A to jest obietnica, którą on nam dał – życie wieczne."
     },
     {
-     "c": "6",
+     "c": "2",
      "v": 26,
-     "t": "Niech PAN zwróci ku tobie swoje oblicze i niech da ci pokój."
+     "t": "To [wszystko] wam napisałem o tych, którzy was zwodzą."
     },
     {
-     "c": "6",
+     "c": "2",
      "v": 27,
-     "t": "I będą wzywać mojego imienia nad synami Izraela, a ja im będę błogosławił."
+     "t": "Ale to namaszczenie, które otrzymaliście od niego, pozostaje w was i nie potrzebujecie, aby was ktoś uczył. Lecz jak to namaszczenie uczy was o wszystkim, a jest ono prawdziwe i nie jest kłamstwem i jak was nauczyło, [tak] w nim pozostaniecie."
+    },
+    {
+     "c": "2",
+     "v": 28,
+     "t": "A teraz, dzieci, pozostańcie w nim, abyśmy, gdy się ukaże, mieli ufność i nie zostali zawstydzeni przez niego w [czasie] jego przyjścia."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Psalm",
-   "ref": "Ps 67",
+   "ref": "Ps 98",
    "verses": [
     {
-     "c": "67",
+     "c": "98",
      "v": 1,
-     "t": "Przewodnikowi chóru, na Neginot. Psalm i pieśń. Niech Bóg się zmiłuje nad nami i błogosławi nam, niech rozjaśni nad nami swoje oblicze. Sela."
+     "t": "Psalm. Śpiewajcie PANU nową pieśń, bo cudownych rzeczy dokonał, jego prawica i święte ramię przyniosły mu zwycięstwo."
     },
     {
-     "c": "67",
+     "c": "98",
      "v": 2,
-     "t": "Aby poznano na ziemi twoją drogę, wśród wszystkich narodów twoje zbawienie."
+     "t": "PAN objawił swoje zbawienie, okazał swoją sprawiedliwość na oczach pogan."
     },
     {
-     "c": "67",
+     "c": "98",
      "v": 3,
-     "t": "Niech cię wysławiają ludy, o Boże, niech cię wysławiają wszystkie ludy."
+     "t": "Pamiętał o swoim miłosierdziu i swojej prawdzie wobec domu Izraela; wszystkie krańce ziemi ujrzały zbawienie naszego Boga."
     },
     {
-     "c": "67",
+     "c": "98",
      "v": 4,
-     "t": "Niech narody się radują i wykrzykują, bo ty będziesz sądził ludy sprawiedliwie i rządzić będziesz narodami na ziemi. Sela."
+     "t": "[Radośnie] wykrzykuj PANU, cała ziemio; wykrzykujcie, weselcie się i śpiewajcie."
     },
     {
-     "c": "67",
+     "c": "98",
      "v": 5,
-     "t": "Niech cię wysławiają ludy, o Boże, niech cię wysławiają wszystkie ludy."
+     "t": "Grajcie PANU na harfie, na harfie, przy słowach pieśni."
     },
     {
-     "c": "67",
+     "c": "98",
      "v": 6,
-     "t": "[Wtedy] ziemia wyda swój plon i Bóg, nasz Bóg, będzie nam błogosławić."
+     "t": "Przy trąbach i dźwięku kornetów wykrzykujcie [radośnie] przed PANEM, Królem."
     },
     {
-     "c": "67",
+     "c": "98",
      "v": 7,
-     "t": "Niech nam Bóg błogosławi i niech się go boją wszystkie krańce ziemi."
-    }
-   ],
-   "tr": "UBG"
-  },
-  {
-   "label": "Drugie czytanie",
-   "ref": "Ga 4,4-7",
-   "verses": [
-    {
-     "c": "4",
-     "v": 4,
-     "t": "Lecz gdy nadeszła pełnia czasu, Bóg posłał swego Syna, zrodzonego z kobiety, zrodzonego pod prawem;"
+     "t": "Niech zaszumi morze i to, co w nim jest, świat i jego mieszkańcy."
     },
     {
-     "c": "4",
-     "v": 5,
-     "t": "Aby wykupił tych, którzy [byli] pod prawem, abyśmy dostąpili usynowienia."
+     "c": "98",
+     "v": 8,
+     "t": "Niech rzeki klaszczą w dłonie, niech góry radują się wspólnie;"
     },
     {
-     "c": "4",
-     "v": 6,
-     "t": "A ponieważ jesteście synami, Bóg posłał do waszych serc Ducha swego Syna, wołającego: Abba, Ojcze!"
-    },
-    {
-     "c": "4",
-     "v": 7,
-     "t": "Tak więc już nie jesteś sługą, ale synem, a jeśli synem, [to] i dziedzicem Bożym przez Chrystusa."
+     "c": "98",
+     "v": 9,
+     "t": "Przed PANEM, bo przychodzi, by sądzić ziemię. Będzie sądził świat sprawiedliwie i narody według słuszności."
     }
    ],
    "tr": "UBG"
   },
   {
    "label": "Ewangelia",
-   "ref": "Łk 2,16-21",
+   "ref": "J 1,19-28",
    "verses": [
     {
-     "c": "2",
-     "v": 16,
-     "t": "Spiesząc się więc, przyszli i znaleźli Marię, Józefa i niemowlę leżące w żłobie."
-    },
-    {
-     "c": "2",
-     "v": 17,
-     "t": "A ujrzawszy, rozgłosili to, co zostało im powiedziane o tym dziecku."
-    },
-    {
-     "c": "2",
-     "v": 18,
-     "t": "A wszyscy, którzy słyszeli, dziwili się temu, co pasterze im mówili."
-    },
-    {
-     "c": "2",
+     "c": "1",
      "v": 19,
-     "t": "Lecz Maria zachowywała wszystkie te słowa, rozważając je w swoim sercu."
+     "t": "A takie jest świadectwo Jana, gdy Żydzi posłali z Jerozolimy kapłanów i lewitów, aby go zapytali: Kim ty jesteś?"
     },
     {
-     "c": "2",
+     "c": "1",
      "v": 20,
-     "t": "I wrócili pasterze, wielbiąc i chwaląc Boga za wszystko, co słyszeli i widzieli, tak jak im zostało powiedziane."
+     "t": "I wyznał, a nie zaprzeczył, ale wyznał: Ja nie jestem Chrystusem."
     },
     {
-     "c": "2",
+     "c": "1",
      "v": 21,
-     "t": "A gdy minęło osiem dni i [należało] obrzezać dziecko, nadano mu imię Jezus, którym nazwał je anioł, zanim się poczęło w łonie."
+     "t": "I pytali go: Kim więc jesteś? Jesteś Eliaszem? A [on] powiedział: Nie jestem. A [oni]: Jesteś [tym] prorokiem? I odpowiedział: Nie [jestem]."
+    },
+    {
+     "c": "1",
+     "v": 22,
+     "t": "Wtedy go zapytali: Kim jesteś, abyśmy [mogli] dać odpowiedź tym, którzy nas posłali? Co mówisz sam o sobie?"
+    },
+    {
+     "c": "1",
+     "v": 23,
+     "t": "Odpowiedział: Ja [jestem] głosem wołającego na pustyni: Prostujcie drogę Pana, jak powiedział prorok Izajasz."
+    },
+    {
+     "c": "1",
+     "v": 24,
+     "t": "A ci, którzy byli posłani, byli z faryzeuszy."
+    },
+    {
+     "c": "1",
+     "v": 25,
+     "t": "I zapytali go: Czemu więc chrzcisz, jeśli nie jesteś Chrystusem ani Eliaszem, ani tym prorokiem?"
+    },
+    {
+     "c": "1",
+     "v": 26,
+     "t": "Odpowiedział im Jan: Ja chrzczę wodą, ale pośród was stoi ten, którego wy nie znacie."
+    },
+    {
+     "c": "1",
+     "v": 27,
+     "t": "To jest ten, który przyszedłszy po mnie, uprzedził mnie, któremu ja nie jestem godny rozwiązać rzemyka u jego obuwia."
+    },
+    {
+     "c": "1",
+     "v": 28,
+     "t": "Działo się to w Betabarze za Jordanem, gdzie Jan chrzcił."
     }
    ],
    "tr": "UBG"
   }
  ],
- "quote": "A zatem nie jesteś już niewolnikiem, lecz synem. Jeżeli zaś synem, to i dziedzicem z woli Bożej (Ga 4,7)",
+ "quote": "Ktokolwiek nie uznaje Syna, nie ma też i Ojca, kto zaś uznaje Syna, ten ma i Ojca (1J 2,23)",
  "saint_info": [
   {
-   "title": "Obraz Matki Bożej Pocieszenia (Kawnice)",
-   "text": "Obraz Matki Bożej Pocieszenia w Kawnicach – obraz Matki Bożej w Kawnicach, we wsi położonej niedaleko Konina.",
+   "title": "Bazyli Wielki",
+   "text": "Bazyli Wielki, również Bazyli z Cezarei (gr. Μέγας Βασίλειος, cs. святитель Васи́лий Вели́кий; ur. ok. 329 w Cezarei Kapadockiej, zm.",
    "source": "Wikipedia, licencja CC BY-SA 4.0"
   },
   {
-   "title": "Ukrzyżowanie Jezusa Chrystusa",
-   "text": "Ukrzyżowanie Jezusa Chrystusa – najważniejsze, obok zmartwychwstania Jezusa Chrystusa, wydarzenie opisane w Nowym Testamencie, dotyczące ukrzyżowania Jezusa Chrystusa. W chrześcijaństwie jest uważane za wydarzenie o charakterze zbawczym i stanowi (obok zmartwychwstania) główny temat nauki o odkupieniu.",
+   "title": "Pio z Pietrelciny",
+   "text": "Pio z Pietrelciny, właśc. Francesco Forgione, znany jako ojciec Pio – włoski duchowny rzymskokatolicki, prezbiter, kapucyn, stygmatyk i święty Kościoła katolickiego.",
    "source": "Wikipedia, licencja CC BY-SA 4.0"
   }
  ]
